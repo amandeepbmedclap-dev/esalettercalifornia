@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@layer base {
+  :root {
+    --font-sans: var(--font-jakarta), var(--font-fredoka), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+  /* WCAG 2.2 AA: visible keyboard focus everywhere */
+  :focus-visible {
+    outline: 2px solid #595AE4;
+    outline-offset: 2px;
+  }
+}
+
+/* Long-form page body (content/pages/**.md via lib/markdown.tsx) */
+.prose-content { line-height: 1.8; color: #2B1B3D; font-size: 1.0625rem; }
+.prose-content > :first-child { margin-top: 0; }
+.prose-content h2 { font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.1rem); font-weight: 900; line-height: 1.2; margin: 3.25rem 0 1rem; letter-spacing: -0.02em; scroll-margin-top: 1.5rem; }
+.prose-content h2::before { content: ""; display: block; width: 2.75rem; height: 0.35rem; border-radius: 999px; background: #595AE4; margin-bottom: 1rem; }
+.prose-content h3 { font-size: 1.2rem; font-weight: 800; margin: 2rem 0 0.6rem; }
+.prose-content p, .prose-content ul, .prose-content ol { margin: 0 0 1.25rem; color: rgb(43 27 61 / 0.85); }
+.prose-content ul { list-style: none; padding-left: 0; }
+.prose-content ul > li { position: relative; padding-left: 1.6rem; }
+.prose-content ul > li::before { content: ""; position: absolute; left: 0.25rem; top: 0.72em; width: 0.5rem; height: 0.5rem; border-radius: 999px; background: #595AE4; }
+.prose-content ol { list-style: decimal; padding-left: 1.4rem; }
+.prose-content ol > li::marker { font-weight: 800; color: #595AE4; }
+.prose-content li { margin: 0.45rem 0; }
+.prose-content strong { color: #2B1B3D; font-weight: 800; }
+.prose-content a { color: #595AE4; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: rgb(89 90 228 / 0.35); }
+.prose-content a:hover { text-decoration-color: #595AE4; }
+
+.prose-content .md-table { margin: 1.75rem 0; overflow-x: auto; border-radius: 1.5rem; border: 1px solid rgb(43 27 61 / 0.1); background: #fff; box-shadow: 0 8px 24px -14px rgba(43,27,61,0.2); }
+.prose-content table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 32rem; }
+.prose-content th, .prose-content td { padding: 0.85rem 1.1rem; text-align: left; vertical-align: top; border-bottom: 1px solid rgb(43 27 61 / 0.08); }
+.prose-content th { background: #F3E8FF; font-weight: 800; color: #2B1B3D; }
+.prose-content tr:last-child td { border-bottom: 0; }
+.prose-content td:first-child { font-weight: 700; color: #2B1B3D; }
+
+.prose-content .md-box { margin: 2rem 0; border-left-width: 6px; border-radius: 1.5rem; padding: 1.4rem 1.6rem; }
+.prose-content .md-box > :last-child { margin-bottom: 0; }
+.prose-content .md-box-title { display: flex; align-items: center; gap: 0.55rem; font-weight: 900; font-size: 1.05rem; color: #2B1B3D; margin-bottom: 0.6rem; }
+.prose-content .md-check { margin: 0; }
+.prose-content .md-check > li { display: flex; gap: 0.7rem; padding-left: 0; font-weight: 600; color: #2B1B3D; }
+.prose-content .md-check > li::before { display: none; }
+.prose-content .md-check svg { flex-shrink: 0; margin-top: 0.35rem; color: #fff; background: #22A55A; border-radius: 999px; padding: 3px; width: 1.25rem; height: 1.25rem; }
+
+.prose-content .md-steps { list-style: none; padding: 0; margin: 1.75rem 0; display: grid; gap: 1rem; }
+.prose-content .md-steps > li { display: flex; gap: 1.1rem; padding: 1.4rem; margin: 0; border-radius: 1.6rem; background: #fff; box-shadow: 0 8px 24px -14px rgba(43,27,61,0.22); }
+.prose-content .md-steps > li > div > :last-child { margin-bottom: 0; }
+.prose-content .md-step-num { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 2.6rem; height: 2.6rem; border-radius: 0.9rem; background: #595AE4; color: #fff; font-weight: 900; font-size: 1.1rem; }
+.prose-content .md-step-title { font-weight: 900; font-size: 1.1rem; color: #2B1B3D; margin-bottom: 0.35rem; }
+
+/* Custom dashed stitch border for buttons */
+.btn-stitched {
+  position: relative;
+  border: 1.5px dashed rgba(255, 255, 255, 0.75);
+  box-shadow: 0 4px 14px rgba(88, 75, 226, 0.35);
+}
+
+.btn-stitched-dark {
+  position: relative;
+  border: 1.5px dashed rgba(43, 27, 61, 0.4);
+}
+
+/* Deckle / Postage Stamp / Wavy edge card */
+.deckle-card {
+  position: relative;
+  border-radius: 24px;
+  background-color: var(--card-bg, #ffffff);
+  box-shadow: 0 8px 24px -6px rgba(43, 27, 61, 0.08);
+}
+
+/* Organic blob styling */
+.blob-card {
+  border-radius: 42% 58% 65% 35% / 45% 55% 45% 55%;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.blob-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-radius: 50% 50% 45% 55% / 55% 45% 55% 45%;
+}
+
+/* Product card stitched styling */
+.product-card {
+  border: 1.5px dashed #E2D3C4;
+  border-radius: 28px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px -8px rgba(88, 75, 226, 0.12);
+  border-color: #584BE2;
+}

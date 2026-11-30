@@ -1,0 +1,44 @@
+/**
+ * Site-wide constants and client-supplied business details.
+ *
+ * Values marked `null` are the sheet's [CONFIRM] placeholders. While they are
+ * null, the matching JSON-LD properties are omitted (never published with
+ * brackets) and the UI hides the related element. Fill them in to enable.
+ */
+export const SITE_URL = "https://esalettercalifornia.com";
+export const SITE_NAME = "ESA Letter California";
+export const LOCALE = "en-US";
+
+export const business = {
+  /** Customer-support email, e.g. "support@esalettercalifornia.com". [CONFIRM] */
+  email: null as string | null,
+  /** E.164 or display phone, e.g. "+1-213-555-0100". [CONFIRM] */
+  telephone: null as string | null,
+  /** Evaluation prices in USD, e.g. "149". [CONFIRM] */
+  prices: {
+    "ESA evaluation": null as string | null,
+    "Psychiatric service dog evaluation": null as string | null,
+    "ESA + PSD bundle": null as string | null,
+  } as Record<string, string | null>,
+  /** HIPAA-compliant intake/payment URL. "Apply" CTAs link here once set. */
+  intakeUrl: null as string | null,
+  physician: {
+    name: "Robert Clendenin, MD",
+    licenseNumber: "C 36830",
+    /**
+     * The sheet requires the license to be re-verified on the DCA lookup
+     * (https://search.dca.ca.gov/) before it is published. Set to true after
+     * verifying; until then the license number is withheld from JSON-LD/UI.
+     */
+    licenseVerified: false,
+  },
+  address: {
+    streetAddress: "495 Witmer St",
+    addressLocality: "Los Angeles",
+    addressRegion: "CA",
+    postalCode: "90017",
+  },
+  hours: "Mon–Sat, 9:00 AM – 6:00 PM",
+};
+
+export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;

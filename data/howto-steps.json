@@ -1,0 +1,150 @@
+{
+  "/esa-letter/how-to-get-an-esa-letter-in-california/": {
+    "steps": [
+      {
+        "name": "Check whether an ESA fits your situation",
+        "text": "An ESA letter is for someone with a mental or emotional condition that substantially limits a major life activity, where an animal helps ease the symptoms. If you need a dog trained to perform specific tasks, compare it with a psychiatric service dog first."
+      },
+      {
+        "name": "Choose a properly licensed provider",
+        "text": "Work with a health care practitioner who holds a valid, active license and can practice in California. You can confirm any license on the DCA License Search. Avoid sites selling instant letters, registrations or certificates, which do not meet California law."
+      },
+      {
+        "name": "Complete your intake and clinical evaluation",
+        "text": "Share an honest account of your symptoms, how they affect daily life and the role your animal plays. The provider uses this clinical evaluation to decide whether you have a disability-related need for an emotional support animal."
+      },
+      {
+        "name": "Complete the 30-day client relationship",
+        "text": "For an emotional support dog, AB 468 requires the provider to establish a client-provider relationship at least 30 days before issuing documentation. Expect a follow-up during this period, and plan around your lease or move-in dates."
+      },
+      {
+        "name": "Receive your letter and send it to your landlord",
+        "text": "If the provider determines you qualify, your letter includes their license number, effective date, jurisdiction and type, plus the required legal notice. Send it with a written reasonable accommodation request and keep a copy for your records."
+      }
+    ]
+  },
+  "/psychiatric-service-dog/how-to-get-a-psd-letter/": {
+    "steps": [
+      {
+        "name": "Confirm a PSD is the right fit",
+        "text": "A psychiatric service dog is individually trained to perform tasks related to a psychiatric disability, such as interrupting panic attacks or waking you from nightmares. If your animal helps through companionship alone, an ESA letter is the better fit."
+      },
+      {
+        "name": "Get evaluated by a licensed provider",
+        "text": "A licensed health care provider evaluates whether you have a psychiatric disability that substantially limits a major life activity and whether a trained dog would help. Your letter documents that disability-related need without naming your diagnosis."
+      },
+      {
+        "name": "Train your dog to perform specific tasks",
+        "text": "Your dog must be trained to do at least one task directly related to your disability and to behave reliably in public. You can train the dog yourself or work with a trainer; no certification is legally required."
+      },
+      {
+        "name": "Use your letter where documentation helps",
+        "text": "Businesses cannot ask for paperwork under the ADA, but a letter supports reasonable accommodation requests with landlords and employers. For flights, airlines use the DOT Service Animal Air Transportation Form, which you complete yourself."
+      },
+      {
+        "name": "Know your public access rights",
+        "text": "Staff may ask only whether the dog is required because of a disability and what task it performs. Keep your dog leashed, under control and housebroken, and know that vests and ID cards are optional."
+      }
+    ]
+  },
+  "/housing/reasonable-accommodation-request-letter/": {
+    "steps": [
+      {
+        "name": "Understand what a reasonable accommodation request is",
+        "text": "It is a request asking your landlord to make an exception to a rule, such as a no-pets policy, because of your disability. Under the Fair Housing Act and California's FEHA, landlords must grant reasonable requests supported by reliable documentation."
+      },
+      {
+        "name": "Gather what to include",
+        "text": "Include a short statement from you requesting the accommodation for your assistance animal, plus a letter from your licensed provider confirming your disability-related need. You do not need to share your diagnosis or medical records."
+      },
+      {
+        "name": "Structure your request clearly",
+        "text": "State your name and unit, that you are requesting a reasonable accommodation under the FHA and FEHA, which rule you are asking to change, a brief description of your animal, and that your provider's letter is attached. Ask for a written response."
+      },
+      {
+        "name": "Send it and keep proof of delivery",
+        "text": "You can submit the request at any time, before or after moving in. Send it by email or a delivery method with tracking, keep copies of everything, and follow up in writing if you have not received a response within a reasonable time."
+      }
+    ]
+  },
+  "/how-it-works/": {
+    "steps": [
+      {
+        "name": "Complete your confidential intake",
+        "text": "Start by answering questions about your symptoms, how they affect your daily life and your animal. This gives the physician the background needed for your evaluation."
+      },
+      {
+        "name": "Meet the physician by telehealth",
+        "text": "A California-licensed physician conducts a clinical evaluation by telehealth to assess whether you have a disability-related need for an emotional support animal or psychiatric service dog."
+      },
+      {
+        "name": "Complete the 30-day relationship and follow-up",
+        "text": "For emotional support dog letters, AB 468 requires a client-provider relationship of at least 30 days. The physician follows up during this period before making a final determination."
+      },
+      {
+        "name": "Receive your letter if you qualify",
+        "text": "If the physician determines you qualify, your letter is issued with the license details California requires. If you do not qualify, no letter is issued."
+      }
+    ]
+  },
+  "/how-it-works/the-30-day-ab-468-timeline/": {
+    "steps": [
+      {
+        "name": "Why California requires 30 days",
+        "text": "Since January 1, 2022, AB 468 (Health and Safety Code 122318) has required a provider to establish a client-provider relationship at least 30 days before issuing documentation for an emotional support dog. The rule is meant to stop instant, purchased letters."
+      },
+      {
+        "name": "Day 0 to Day 30: intake, evaluation and follow-up",
+        "text": "The relationship begins with your intake and clinical evaluation. A follow-up during the 30 days lets the physician confirm your needs over time. The letter can be issued only after at least 30 days have passed."
+      },
+      {
+        "name": "Plan around lease dates and move-in deadlines",
+        "text": "Count back at least 30 days from the date you need your letter, and add a buffer for scheduling. If a deadline is close, tell your landlord in writing that an accommodation request is in progress."
+      },
+      {
+        "name": "If the physician determines you do not qualify",
+        "text": "A letter is issued only when there is a genuine disability-related need. If the physician determines you do not qualify, no letter is issued, and the physician can discuss other support options with you."
+      }
+    ]
+  },
+  "/how-it-works/telehealth-evaluation-what-to-expect/": {
+    "steps": [
+      {
+        "name": "Before the visit: tech check, quiet space and ID",
+        "text": "Test your device, internet connection, camera and microphone ahead of time. Choose a private, quiet space where you can speak openly, and have a valid photo ID ready to confirm your identity."
+      },
+      {
+        "name": "Typical questions the physician asks",
+        "text": "Expect questions about your symptoms, how they affect sleep, work, relationships and daily routines, any current treatment, and the role your animal plays. Honest, specific answers help the physician make an accurate assessment."
+      },
+      {
+        "name": "During the visit",
+        "text": "The physician reviews your intake, asks follow-up questions and explains next steps. Visit length varies with your situation, so set aside uninterrupted time and have your questions ready."
+      },
+      {
+        "name": "After the visit: follow-up",
+        "text": "For an emotional support dog letter, the physician follows up during the 30-day relationship California requires before making a final determination. If you qualify, your letter is issued after that period."
+      }
+    ]
+  },
+  "/about/verify-our-license/": {
+    "steps": [
+      {
+        "name": "Open the DCA License Search",
+        "text": "Go to the California Department of Consumer Affairs License Search at search.dca.ca.gov. It is free and open to anyone, including tenants and landlords."
+      },
+      {
+        "name": "Choose the Medical Board of California",
+        "text": "Select the Medical Board of California as the licensing board, since physicians and surgeons are licensed there. Other providers, such as therapists, are licensed by different boards."
+      },
+      {
+        "name": "Search by name or license number",
+        "text": "Enter the physician's last name and first name, or the license number if you have it, and run the search to see matching license records."
+      },
+      {
+        "name": "Review the license details",
+        "text": "Open the record and check that the license type is Physician and Surgeon, the status is current and active, the expiration date has not passed, and whether any public record actions are listed."
+      }
+    ]
+  }
+}

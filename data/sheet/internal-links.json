@@ -1,0 +1,2872 @@
+[
+  {
+    "from": "/",
+    "to": "/esa-letter/",
+    "type": "Home -> Hub / key page",
+    "anchor": "ESA Letter",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Service Dog Letter",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/qualifying-conditions/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Qualifying Conditions",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/housing/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Housing Rights",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/travel/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Travel",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/locations/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Locations",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/pricing/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Pricing",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/apply/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Apply Now",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/about/dr-robert-clendenin-md/",
+    "type": "Home -> Hub / key page",
+    "anchor": "Dr. Robert Clendenin, MD",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/esa-vs-psd/",
+    "type": "Home -> Hub / key page",
+    "anchor": "ESA vs Service Dog",
+    "placement": "Body + header nav"
+  },
+  {
+    "from": "/",
+    "to": "/esa-letter/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Down (hub -> child)",
+    "anchor": "Service Dog Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/esa-vs-psd/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA vs Service Dog",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/qualifying-conditions/",
+    "type": "Down (hub -> child)",
+    "anchor": "Qualifying Conditions",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/housing/",
+    "type": "Down (hub -> child)",
+    "anchor": "Housing Rights",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/travel/",
+    "type": "Down (hub -> child)",
+    "anchor": "Travel",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/locations/",
+    "type": "Down (hub -> child)",
+    "anchor": "Locations",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/how-it-works/",
+    "type": "Down (hub -> child)",
+    "anchor": "How It Works",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/pricing/",
+    "type": "Down (hub -> child)",
+    "anchor": "Pricing",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/apply/",
+    "type": "Down (hub -> child)",
+    "anchor": "Apply Now",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/about/",
+    "type": "Down (hub -> child)",
+    "anchor": "About",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/contact/",
+    "type": "Down (hub -> child)",
+    "anchor": "Contact",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/faq/",
+    "type": "Down (hub -> child)",
+    "anchor": "FAQ",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/blog/",
+    "type": "Down (hub -> child)",
+    "anchor": "Blog",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/privacy-policy/",
+    "type": "Down (hub -> child)",
+    "anchor": "Privacy Policy",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/terms-of-use/",
+    "type": "Down (hub -> child)",
+    "anchor": "Terms of Use",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/refund-policy/",
+    "type": "Down (hub -> child)",
+    "anchor": "Refund Policy",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/telehealth-consent/",
+    "type": "Down (hub -> child)",
+    "anchor": "Telehealth Consent",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/hipaa-notice-of-privacy-practices/",
+    "type": "Down (hub -> child)",
+    "anchor": "HIPAA Notice",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/accessibility/",
+    "type": "Down (hub -> child)",
+    "anchor": "Accessibility",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/",
+    "to": "/sitemap/",
+    "type": "Down (hub -> child)",
+    "anchor": "HTML Sitemap",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/california-esa-law-ab-468/",
+    "type": "Down (hub -> child)",
+    "anchor": "California ESA Law (AB 468)",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "type": "Down (hub -> child)",
+    "anchor": "How to Get an ESA Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/who-qualifies-for-an-esa/",
+    "type": "Down (hub -> child)",
+    "anchor": "Who Qualifies for an ESA",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/what-an-esa-letter-must-include/",
+    "type": "Down (hub -> child)",
+    "anchor": "What an ESA Letter Must Include",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "type": "Down (hub -> child)",
+    "anchor": "Spot a Fake ESA Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/esa-letter-renewal/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter Renewal",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/esa-letter-for-dogs/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for Dogs",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/esa-letter-for-cats/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for Cats",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/multiple-emotional-support-animals/",
+    "type": "Down (hub -> child)",
+    "anchor": "Multiple ESAs",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-letter/esa-registration-and-certificate-myths/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Registry & Certificate Myths",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/esa-letter/california-esa-law-ab-468/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/who-qualifies-for-an-esa/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/what-an-esa-letter-must-include/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/esa-letter-renewal/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-dogs/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-cats/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/multiple-emotional-support-animals/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/esa-registration-and-certificate-myths/",
+    "to": "/esa-letter/",
+    "type": "Up (child -> hub)",
+    "anchor": "ESA Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "type": "Down (hub -> child)",
+    "anchor": "ADA & California Service Dog Law",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "type": "Down (hub -> child)",
+    "anchor": "How to Get a PSD Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "type": "Down (hub -> child)",
+    "anchor": "Qualifying Disabilities",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "type": "Down (hub -> child)",
+    "anchor": "PSD Tasks",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "type": "Down (hub -> child)",
+    "anchor": "PSD Training",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/public-access-rights-california/",
+    "type": "Down (hub -> child)",
+    "anchor": "Public Access Rights",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "type": "Down (hub -> child)",
+    "anchor": "Service Dog for Anxiety",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "type": "Down (hub -> child)",
+    "anchor": "Service Dog for PTSD",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/service-dog-for-depression/",
+    "type": "Down (hub -> child)",
+    "anchor": "Service Dog for Depression",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "type": "Down (hub -> child)",
+    "anchor": "Certification & ID Myths",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "type": "Down (hub -> child)",
+    "anchor": "What Businesses Can Ask",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/public-access-rights-california/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-depression/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Up (child -> hub)",
+    "anchor": "Service Dog Letter",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for Anxiety",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/qualifying-conditions/esa-letter-for-depression/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for Depression",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for PTSD",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/qualifying-conditions/esa-letter-for-adhd/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Letter for ADHD",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "to": "/qualifying-conditions/",
+    "type": "Up (child -> hub)",
+    "anchor": "Qualifying Conditions",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-depression/",
+    "to": "/qualifying-conditions/",
+    "type": "Up (child -> hub)",
+    "anchor": "Qualifying Conditions",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "to": "/qualifying-conditions/",
+    "type": "Up (child -> hub)",
+    "anchor": "Qualifying Conditions",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-adhd/",
+    "to": "/qualifying-conditions/",
+    "type": "Up (child -> hub)",
+    "anchor": "Qualifying Conditions",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/fair-housing-act-and-esa-rights/",
+    "type": "Down (hub -> child)",
+    "anchor": "Fair Housing Act & ESAs",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/california-feha-and-emotional-support-animals/",
+    "type": "Down (hub -> child)",
+    "anchor": "California FEHA & ESAs",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/reasonable-accommodation-request-letter/",
+    "type": "Down (hub -> child)",
+    "anchor": "Reasonable Accommodation Request",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/esa-pet-rent-deposits-and-fees/",
+    "type": "Down (hub -> child)",
+    "anchor": "Pet Rent, Deposits & Fees",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/landlord-rejected-esa-letter/",
+    "type": "Down (hub -> child)",
+    "anchor": "Landlord Rejected My ESA Letter",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/esa-in-college-campus-housing/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA in Campus Housing",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/esa-in-hoa-and-condo-communities/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA in HOAs & Condos",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/breed-and-weight-restrictions/",
+    "type": "Down (hub -> child)",
+    "anchor": "Breed & Weight Restrictions",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/landlord-guide-to-esa-requests/",
+    "type": "Down (hub -> child)",
+    "anchor": "Landlord Guide",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/",
+    "to": "/housing/filing-a-housing-discrimination-complaint/",
+    "type": "Down (hub -> child)",
+    "anchor": "File a Housing Complaint",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/housing/fair-housing-act-and-esa-rights/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/california-feha-and-emotional-support-animals/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/reasonable-accommodation-request-letter/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/esa-pet-rent-deposits-and-fees/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/landlord-rejected-esa-letter/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/esa-in-college-campus-housing/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/esa-in-hoa-and-condo-communities/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/breed-and-weight-restrictions/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/landlord-guide-to-esa-requests/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/housing/filing-a-housing-discrimination-complaint/",
+    "to": "/housing/",
+    "type": "Up (child -> hub)",
+    "anchor": "Housing Rights",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/esa-air-travel-rules-after-2021/",
+    "type": "Down (hub -> child)",
+    "anchor": "ESA Air Travel Rules",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/psychiatric-service-dog-air-travel/",
+    "type": "Down (hub -> child)",
+    "anchor": "PSD Air Travel",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/dot-service-animal-air-transportation-form/",
+    "type": "Down (hub -> child)",
+    "anchor": "DOT Service Animal Form",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/esa-hotels-and-short-term-rentals/",
+    "type": "Down (hub -> child)",
+    "anchor": "Hotels & Rentals",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/esa-public-transit-and-rideshare-california/",
+    "type": "Down (hub -> child)",
+    "anchor": "Transit & Rideshare",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/",
+    "to": "/travel/service-dog-travel-checklist/",
+    "type": "Down (hub -> child)",
+    "anchor": "Service Dog Travel Checklist",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/travel/esa-air-travel-rules-after-2021/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/psychiatric-service-dog-air-travel/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/dot-service-animal-air-transportation-form/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/esa-hotels-and-short-term-rentals/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/esa-public-transit-and-rideshare-california/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/travel/service-dog-travel-checklist/",
+    "to": "/travel/",
+    "type": "Up (child -> hub)",
+    "anchor": "Travel",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/los-angeles/",
+    "type": "Down (hub -> child)",
+    "anchor": "Los Angeles",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/san-diego/",
+    "type": "Down (hub -> child)",
+    "anchor": "San Diego",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/san-jose/",
+    "type": "Down (hub -> child)",
+    "anchor": "San Jose",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/san-francisco/",
+    "type": "Down (hub -> child)",
+    "anchor": "San Francisco",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/sacramento/",
+    "type": "Down (hub -> child)",
+    "anchor": "Sacramento",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/fresno/",
+    "type": "Down (hub -> child)",
+    "anchor": "Fresno",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/oakland/",
+    "type": "Down (hub -> child)",
+    "anchor": "Oakland",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/long-beach/",
+    "type": "Down (hub -> child)",
+    "anchor": "Long Beach",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/irvine/",
+    "type": "Down (hub -> child)",
+    "anchor": "Irvine",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/",
+    "to": "/locations/riverside/",
+    "type": "Down (hub -> child)",
+    "anchor": "Riverside",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/locations/",
+    "type": "Up (child -> hub)",
+    "anchor": "Locations",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/how-it-works/",
+    "to": "/how-it-works/the-30-day-ab-468-timeline/",
+    "type": "Down (hub -> child)",
+    "anchor": "30-Day AB 468 Timeline",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/how-it-works/",
+    "to": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "type": "Down (hub -> child)",
+    "anchor": "What to Expect",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/how-it-works/",
+    "to": "/how-it-works/forms-and-documents-we-provide/",
+    "type": "Down (hub -> child)",
+    "anchor": "Forms & Documents",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/how-it-works/the-30-day-ab-468-timeline/",
+    "to": "/how-it-works/",
+    "type": "Up (child -> hub)",
+    "anchor": "How It Works",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "to": "/how-it-works/",
+    "type": "Up (child -> hub)",
+    "anchor": "How It Works",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/how-it-works/forms-and-documents-we-provide/",
+    "to": "/how-it-works/",
+    "type": "Up (child -> hub)",
+    "anchor": "How It Works",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/apply/",
+    "to": "/apply/thank-you/",
+    "type": "Down (hub -> child)",
+    "anchor": "Thank You",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/apply/thank-you/",
+    "to": "/apply/",
+    "type": "Up (child -> hub)",
+    "anchor": "Apply Now",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/about/",
+    "to": "/about/dr-robert-clendenin-md/",
+    "type": "Down (hub -> child)",
+    "anchor": "Dr. Robert Clendenin, MD",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/about/",
+    "to": "/about/medical-review-and-editorial-policy/",
+    "type": "Down (hub -> child)",
+    "anchor": "Editorial Policy",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/about/",
+    "to": "/about/verify-our-license/",
+    "type": "Down (hub -> child)",
+    "anchor": "Verify Our License",
+    "placement": "Hub body card grid"
+  },
+  {
+    "from": "/about/dr-robert-clendenin-md/",
+    "to": "/about/",
+    "type": "Up (child -> hub)",
+    "anchor": "About",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/about/medical-review-and-editorial-policy/",
+    "to": "/about/",
+    "type": "Up (child -> hub)",
+    "anchor": "About",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/about/verify-our-license/",
+    "to": "/about/",
+    "type": "Up (child -> hub)",
+    "anchor": "About",
+    "placement": "Breadcrumb + 'back to hub' link"
+  },
+  {
+    "from": "/esa-letter/california-esa-law-ab-468/",
+    "to": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "How to Get an ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/california-esa-law-ab-468/",
+    "to": "/esa-letter/who-qualifies-for-an-esa/",
+    "type": "Lateral (same silo)",
+    "anchor": "Who Qualifies for an ESA",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "to": "/esa-letter/who-qualifies-for-an-esa/",
+    "type": "Lateral (same silo)",
+    "anchor": "Who Qualifies for an ESA",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "to": "/esa-letter/what-an-esa-letter-must-include/",
+    "type": "Lateral (same silo)",
+    "anchor": "What an ESA Letter Must Include",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/who-qualifies-for-an-esa/",
+    "to": "/esa-letter/what-an-esa-letter-must-include/",
+    "type": "Lateral (same silo)",
+    "anchor": "What an ESA Letter Must Include",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/who-qualifies-for-an-esa/",
+    "to": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Spot a Fake ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/what-an-esa-letter-must-include/",
+    "to": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Spot a Fake ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/what-an-esa-letter-must-include/",
+    "to": "/esa-letter/esa-letter-renewal/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter Renewal",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "to": "/esa-letter/esa-letter-renewal/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter Renewal",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "to": "/esa-letter/esa-letter-for-dogs/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Dogs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-renewal/",
+    "to": "/esa-letter/esa-letter-for-dogs/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Dogs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-renewal/",
+    "to": "/esa-letter/esa-letter-for-cats/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Cats",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-dogs/",
+    "to": "/esa-letter/esa-letter-for-cats/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Cats",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-dogs/",
+    "to": "/esa-letter/multiple-emotional-support-animals/",
+    "type": "Lateral (same silo)",
+    "anchor": "Multiple ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-cats/",
+    "to": "/esa-letter/multiple-emotional-support-animals/",
+    "type": "Lateral (same silo)",
+    "anchor": "Multiple ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-cats/",
+    "to": "/esa-letter/esa-registration-and-certificate-myths/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Registry & Certificate Myths",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/multiple-emotional-support-animals/",
+    "to": "/esa-letter/esa-registration-and-certificate-myths/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Registry & Certificate Myths",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/multiple-emotional-support-animals/",
+    "to": "/esa-letter/california-esa-law-ab-468/",
+    "type": "Lateral (same silo)",
+    "anchor": "California ESA Law (AB 468)",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-registration-and-certificate-myths/",
+    "to": "/esa-letter/california-esa-law-ab-468/",
+    "type": "Lateral (same silo)",
+    "anchor": "California ESA Law (AB 468)",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/esa-registration-and-certificate-myths/",
+    "to": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "How to Get an ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "to": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "How to Get a PSD Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "to": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "type": "Lateral (same silo)",
+    "anchor": "Qualifying Disabilities",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "to": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "type": "Lateral (same silo)",
+    "anchor": "Qualifying Disabilities",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "to": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Tasks",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "to": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Tasks",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "to": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Training",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "to": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Training",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "to": "/psychiatric-service-dog/public-access-rights-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "Public Access Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/public-access-rights-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "Public Access Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "to": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for Anxiety",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/public-access-rights-california/",
+    "to": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for Anxiety",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/public-access-rights-california/",
+    "to": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for PTSD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "to": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for PTSD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "to": "/psychiatric-service-dog/service-dog-for-depression/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for Depression",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "to": "/psychiatric-service-dog/service-dog-for-depression/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog for Depression",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "to": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "type": "Lateral (same silo)",
+    "anchor": "Certification & ID Myths",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-depression/",
+    "to": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "type": "Lateral (same silo)",
+    "anchor": "Certification & ID Myths",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-depression/",
+    "to": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "type": "Lateral (same silo)",
+    "anchor": "What Businesses Can Ask",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "to": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "type": "Lateral (same silo)",
+    "anchor": "What Businesses Can Ask",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "to": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "type": "Lateral (same silo)",
+    "anchor": "ADA & California Service Dog Law",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "to": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "type": "Lateral (same silo)",
+    "anchor": "ADA & California Service Dog Law",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "to": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "How to Get a PSD Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "to": "/qualifying-conditions/esa-letter-for-depression/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Depression",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "to": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for PTSD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-depression/",
+    "to": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for PTSD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-depression/",
+    "to": "/qualifying-conditions/esa-letter-for-adhd/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for ADHD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "to": "/qualifying-conditions/esa-letter-for-adhd/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for ADHD",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "to": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Anxiety",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-adhd/",
+    "to": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Anxiety",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-adhd/",
+    "to": "/qualifying-conditions/esa-letter-for-depression/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Letter for Depression",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/fair-housing-act-and-esa-rights/",
+    "to": "/housing/california-feha-and-emotional-support-animals/",
+    "type": "Lateral (same silo)",
+    "anchor": "California FEHA & ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/fair-housing-act-and-esa-rights/",
+    "to": "/housing/reasonable-accommodation-request-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Reasonable Accommodation Request",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/california-feha-and-emotional-support-animals/",
+    "to": "/housing/reasonable-accommodation-request-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Reasonable Accommodation Request",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/california-feha-and-emotional-support-animals/",
+    "to": "/housing/esa-pet-rent-deposits-and-fees/",
+    "type": "Lateral (same silo)",
+    "anchor": "Pet Rent, Deposits & Fees",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/reasonable-accommodation-request-letter/",
+    "to": "/housing/esa-pet-rent-deposits-and-fees/",
+    "type": "Lateral (same silo)",
+    "anchor": "Pet Rent, Deposits & Fees",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/reasonable-accommodation-request-letter/",
+    "to": "/housing/landlord-rejected-esa-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Landlord Rejected My ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-pet-rent-deposits-and-fees/",
+    "to": "/housing/landlord-rejected-esa-letter/",
+    "type": "Lateral (same silo)",
+    "anchor": "Landlord Rejected My ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-pet-rent-deposits-and-fees/",
+    "to": "/housing/esa-in-college-campus-housing/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA in Campus Housing",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/landlord-rejected-esa-letter/",
+    "to": "/housing/esa-in-college-campus-housing/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA in Campus Housing",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/landlord-rejected-esa-letter/",
+    "to": "/housing/esa-in-hoa-and-condo-communities/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA in HOAs & Condos",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-in-college-campus-housing/",
+    "to": "/housing/esa-in-hoa-and-condo-communities/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA in HOAs & Condos",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-in-college-campus-housing/",
+    "to": "/housing/breed-and-weight-restrictions/",
+    "type": "Lateral (same silo)",
+    "anchor": "Breed & Weight Restrictions",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-in-hoa-and-condo-communities/",
+    "to": "/housing/breed-and-weight-restrictions/",
+    "type": "Lateral (same silo)",
+    "anchor": "Breed & Weight Restrictions",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/esa-in-hoa-and-condo-communities/",
+    "to": "/housing/landlord-guide-to-esa-requests/",
+    "type": "Lateral (same silo)",
+    "anchor": "Landlord Guide",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/breed-and-weight-restrictions/",
+    "to": "/housing/landlord-guide-to-esa-requests/",
+    "type": "Lateral (same silo)",
+    "anchor": "Landlord Guide",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/breed-and-weight-restrictions/",
+    "to": "/housing/filing-a-housing-discrimination-complaint/",
+    "type": "Lateral (same silo)",
+    "anchor": "File a Housing Complaint",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/landlord-guide-to-esa-requests/",
+    "to": "/housing/filing-a-housing-discrimination-complaint/",
+    "type": "Lateral (same silo)",
+    "anchor": "File a Housing Complaint",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/landlord-guide-to-esa-requests/",
+    "to": "/housing/fair-housing-act-and-esa-rights/",
+    "type": "Lateral (same silo)",
+    "anchor": "Fair Housing Act & ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/filing-a-housing-discrimination-complaint/",
+    "to": "/housing/fair-housing-act-and-esa-rights/",
+    "type": "Lateral (same silo)",
+    "anchor": "Fair Housing Act & ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/housing/filing-a-housing-discrimination-complaint/",
+    "to": "/housing/california-feha-and-emotional-support-animals/",
+    "type": "Lateral (same silo)",
+    "anchor": "California FEHA & ESAs",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-air-travel-rules-after-2021/",
+    "to": "/travel/psychiatric-service-dog-air-travel/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Air Travel",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-air-travel-rules-after-2021/",
+    "to": "/travel/dot-service-animal-air-transportation-form/",
+    "type": "Lateral (same silo)",
+    "anchor": "DOT Service Animal Form",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/psychiatric-service-dog-air-travel/",
+    "to": "/travel/dot-service-animal-air-transportation-form/",
+    "type": "Lateral (same silo)",
+    "anchor": "DOT Service Animal Form",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/psychiatric-service-dog-air-travel/",
+    "to": "/travel/esa-hotels-and-short-term-rentals/",
+    "type": "Lateral (same silo)",
+    "anchor": "Hotels & Rentals",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/dot-service-animal-air-transportation-form/",
+    "to": "/travel/esa-hotels-and-short-term-rentals/",
+    "type": "Lateral (same silo)",
+    "anchor": "Hotels & Rentals",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/dot-service-animal-air-transportation-form/",
+    "to": "/travel/esa-public-transit-and-rideshare-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "Transit & Rideshare",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-hotels-and-short-term-rentals/",
+    "to": "/travel/esa-public-transit-and-rideshare-california/",
+    "type": "Lateral (same silo)",
+    "anchor": "Transit & Rideshare",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-hotels-and-short-term-rentals/",
+    "to": "/travel/service-dog-travel-checklist/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog Travel Checklist",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-public-transit-and-rideshare-california/",
+    "to": "/travel/service-dog-travel-checklist/",
+    "type": "Lateral (same silo)",
+    "anchor": "Service Dog Travel Checklist",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/esa-public-transit-and-rideshare-california/",
+    "to": "/travel/esa-air-travel-rules-after-2021/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Air Travel Rules",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/service-dog-travel-checklist/",
+    "to": "/travel/esa-air-travel-rules-after-2021/",
+    "type": "Lateral (same silo)",
+    "anchor": "ESA Air Travel Rules",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/travel/service-dog-travel-checklist/",
+    "to": "/travel/psychiatric-service-dog-air-travel/",
+    "type": "Lateral (same silo)",
+    "anchor": "PSD Air Travel",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/locations/san-diego/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Diego",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/locations/san-jose/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Jose",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/locations/san-jose/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Jose",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/locations/san-francisco/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Francisco",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/locations/san-francisco/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Francisco",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/locations/sacramento/",
+    "type": "Lateral (same silo)",
+    "anchor": "Sacramento",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/locations/sacramento/",
+    "type": "Lateral (same silo)",
+    "anchor": "Sacramento",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/locations/fresno/",
+    "type": "Lateral (same silo)",
+    "anchor": "Fresno",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/locations/fresno/",
+    "type": "Lateral (same silo)",
+    "anchor": "Fresno",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/locations/oakland/",
+    "type": "Lateral (same silo)",
+    "anchor": "Oakland",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/locations/oakland/",
+    "type": "Lateral (same silo)",
+    "anchor": "Oakland",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/locations/long-beach/",
+    "type": "Lateral (same silo)",
+    "anchor": "Long Beach",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/locations/long-beach/",
+    "type": "Lateral (same silo)",
+    "anchor": "Long Beach",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/locations/irvine/",
+    "type": "Lateral (same silo)",
+    "anchor": "Irvine",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/locations/irvine/",
+    "type": "Lateral (same silo)",
+    "anchor": "Irvine",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/locations/riverside/",
+    "type": "Lateral (same silo)",
+    "anchor": "Riverside",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/locations/riverside/",
+    "type": "Lateral (same silo)",
+    "anchor": "Riverside",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/locations/los-angeles/",
+    "type": "Lateral (same silo)",
+    "anchor": "Los Angeles",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/locations/los-angeles/",
+    "type": "Lateral (same silo)",
+    "anchor": "Los Angeles",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/locations/san-diego/",
+    "type": "Lateral (same silo)",
+    "anchor": "San Diego",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/the-30-day-ab-468-timeline/",
+    "to": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "type": "Lateral (same silo)",
+    "anchor": "What to Expect",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/the-30-day-ab-468-timeline/",
+    "to": "/how-it-works/forms-and-documents-we-provide/",
+    "type": "Lateral (same silo)",
+    "anchor": "Forms & Documents",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "to": "/how-it-works/forms-and-documents-we-provide/",
+    "type": "Lateral (same silo)",
+    "anchor": "Forms & Documents",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "to": "/how-it-works/the-30-day-ab-468-timeline/",
+    "type": "Lateral (same silo)",
+    "anchor": "30-Day AB 468 Timeline",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/forms-and-documents-we-provide/",
+    "to": "/how-it-works/the-30-day-ab-468-timeline/",
+    "type": "Lateral (same silo)",
+    "anchor": "30-Day AB 468 Timeline",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/how-it-works/forms-and-documents-we-provide/",
+    "to": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "type": "Lateral (same silo)",
+    "anchor": "What to Expect",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/qualifying-conditions/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Qualifying Conditions",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/housing/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/travel/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Travel",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/esa-letter/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/qualifying-conditions/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Qualifying Conditions",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/housing/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/travel/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Travel",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/esa-letter/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/housing/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/travel/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Travel",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/housing/",
+    "to": "/esa-letter/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/housing/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/housing/",
+    "to": "/qualifying-conditions/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Qualifying Conditions",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/housing/",
+    "to": "/travel/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Travel",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/travel/",
+    "to": "/esa-letter/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/travel/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/travel/",
+    "to": "/qualifying-conditions/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Qualifying Conditions",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/travel/",
+    "to": "/housing/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "'Related topics' block"
+  },
+  {
+    "from": "/locations/",
+    "to": "/esa-letter/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Body"
+  },
+  {
+    "from": "/locations/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Body"
+  },
+  {
+    "from": "/locations/",
+    "to": "/housing/",
+    "type": "Hub -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Body"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/esa-letter/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "ESA Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/psychiatric-service-dog/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Service Dog Letter",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/housing/",
+    "type": "City -> Hub (cross-silo, approved)",
+    "anchor": "Housing Rights",
+    "placement": "Related-guides block"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-dogs/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-adhd/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/travel/esa-air-travel-rules-after-2021/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/housing/",
+    "to": "/esa-vs-psd/",
+    "type": "Cross-silo (bridge page)",
+    "anchor": "ESA vs psychiatric service dog",
+    "placement": "Contextual in-body"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/esa-letter/",
+    "type": "Bridge -> Hub",
+    "anchor": "ESA Letter",
+    "placement": "Body"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/psychiatric-service-dog/",
+    "type": "Bridge -> Hub",
+    "anchor": "Service Dog Letter",
+    "placement": "Body"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/qualifying-conditions/",
+    "type": "Bridge -> Hub",
+    "anchor": "Qualifying Conditions",
+    "placement": "Body"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/housing/",
+    "type": "Bridge -> Hub",
+    "anchor": "Housing Rights",
+    "placement": "Body"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/travel/",
+    "type": "Bridge -> Hub",
+    "anchor": "Travel",
+    "placement": "Body"
+  },
+  {
+    "from": "/housing/california-feha-and-emotional-support-animals/",
+    "to": "/esa-letter/california-esa-law-ab-468/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "AB 468 explained",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/housing/landlord-rejected-esa-letter/",
+    "to": "/esa-letter/what-an-esa-letter-must-include/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "what a valid ESA letter must include",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/california-esa-law-ab-468/",
+    "to": "/how-it-works/the-30-day-ab-468-timeline/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "how the 30-day timeline works",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/how-it-works/the-30-day-ab-468-timeline/",
+    "to": "/esa-letter/california-esa-law-ab-468/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "California ESA law (AB 468)",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "to": "/how-it-works/the-30-day-ab-468-timeline/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "30-day AB 468 timeline",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "to": "/travel/dot-service-animal-air-transportation-form/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "DOT service animal form",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/travel/psychiatric-service-dog-air-travel/",
+    "to": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "how to get a PSD letter",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/housing/reasonable-accommodation-request-letter/",
+    "to": "/how-it-works/forms-and-documents-we-provide/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "forms and documents we provide",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/how-it-works/forms-and-documents-we-provide/",
+    "to": "/housing/reasonable-accommodation-request-letter/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "reasonable accommodation requests",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/about/verify-our-license/",
+    "to": "/housing/landlord-guide-to-esa-requests/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "landlord guide to ESA requests",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/housing/landlord-guide-to-esa-requests/",
+    "to": "/about/verify-our-license/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "verify our physician's license",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "to": "/about/verify-our-license/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "verify a physician's license",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "to": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "service dog for anxiety",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "to": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "ESA letter for anxiety",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "to": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "service dog for PTSD",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "to": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "ESA letter for PTSD",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-depression/",
+    "to": "/psychiatric-service-dog/service-dog-for-depression/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "service dog for depression",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-depression/",
+    "to": "/qualifying-conditions/esa-letter-for-depression/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "ESA letter for depression",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-cats/",
+    "to": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "ADA service animal rules",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/esa-letter-renewal/",
+    "to": "/pricing/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "renewal pricing",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/who-qualifies-for-an-esa/",
+    "to": "/qualifying-conditions/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "qualifying conditions",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "to": "/qualifying-conditions/",
+    "type": "Cross-silo (approved exception)",
+    "anchor": "ESA qualifying conditions",
+    "placement": "Contextual in-body (max 1 per page)"
+  },
+  {
+    "from": "/esa-letter/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/california-esa-law-ab-468/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/who-qualifies-for-an-esa/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/what-an-esa-letter-must-include/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-renewal/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-dogs/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/esa-letter-for-cats/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/multiple-emotional-support-animals/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-letter/esa-registration-and-certificate-myths/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/public-access-rights-california/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-for-depression/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/esa-vs-psd/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/qualifying-conditions/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-depression/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/qualifying-conditions/esa-letter-for-adhd/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/fair-housing-act-and-esa-rights/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/california-feha-and-emotional-support-animals/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/reasonable-accommodation-request-letter/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/esa-pet-rent-deposits-and-fees/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/landlord-rejected-esa-letter/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/esa-in-college-campus-housing/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/esa-in-hoa-and-condo-communities/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/breed-and-weight-restrictions/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/landlord-guide-to-esa-requests/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Verify a letter",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/housing/filing-a-housing-discrimination-complaint/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Contact",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/esa-air-travel-rules-after-2021/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/psychiatric-service-dog-air-travel/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/dot-service-animal-air-transportation-form/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/esa-hotels-and-short-term-rentals/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/esa-public-transit-and-rideshare-california/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/travel/service-dog-travel-checklist/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/los-angeles/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/san-diego/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/san-jose/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/san-francisco/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/sacramento/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/fresno/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/oakland/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/long-beach/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/irvine/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/locations/riverside/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/how-it-works/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/how-it-works/the-30-day-ab-468-timeline/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/how-it-works/forms-and-documents-we-provide/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/pricing/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/about/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/about/dr-robert-clendenin-md/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/about/verify-our-license/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Start evaluation",
+    "placement": "CTA button / end-of-page block"
+  },
+  {
+    "from": "/faq/",
+    "to": "/apply/",
+    "type": "Conversion CTA (allowed sitewide)",
+    "anchor": "Apply",
+    "placement": "CTA button / end-of-page block"
+  }
+]

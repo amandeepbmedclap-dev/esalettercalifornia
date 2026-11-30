@@ -1,0 +1,112 @@
+[
+  {
+    "area": "Rendering",
+    "rule": "Static generation (SSG) for all content pages; ISR (revalidate 86400) for blog index and city pages",
+    "implementation": "export const revalidate = 86400; generateStaticParams for [slug], [city]"
+  },
+  {
+    "area": "Routing",
+    "rule": "Trailing slash on every URL; lowercase only; no query-string URLs indexed",
+    "implementation": "next.config.js: trailingSlash: true; middleware 308 for uppercase/no-slash"
+  },
+  {
+    "area": "Silo enforcement",
+    "rule": "Slug must live under its silo folder; content type controls allowed outbound links",
+    "implementation": "Lint rule / build script reads link matrix; fail build on cross-silo deep link not in whitelist"
+  },
+  {
+    "area": "Metadata",
+    "rule": "Per-page title.absolute, description, canonical, robots, OG, Twitter from the SEO Settings sheet",
+    "implementation": "generateMetadata() reading JSON/CMS; alternates.canonical = absolute URL"
+  },
+  {
+    "area": "Canonicals",
+    "rule": "Self-referencing absolute canonical on every indexable page; filters/pagination canonical to base",
+    "implementation": "metadata.alternates.canonical"
+  },
+  {
+    "area": "Robots.txt",
+    "rule": "Allow all; disallow /apply/thank-you/, /api/, /_next/ (static allowed), preview routes; reference sitemap index",
+    "implementation": "app/robots.ts"
+  },
+  {
+    "area": "XML sitemaps",
+    "rule": "Sitemap index + one sitemap per silo (esa, psd, housing, travel, locations, core) with lastmod from CMS",
+    "implementation": "app/sitemap.ts + generateSitemaps(); exclude noindex pages"
+  },
+  {
+    "area": "noindex pages",
+    "rule": "/apply/thank-you/, /telehealth-consent/, /hipaa-notice-of-privacy-practices/, /sitemap/ (HTML)",
+    "implementation": "robots: {index:false, follow:true}"
+  },
+  {
+    "area": "Breadcrumbs",
+    "rule": "Visible breadcrumb on every non-home page, matching BreadcrumbList JSON-LD",
+    "implementation": "<Breadcrumbs/> component fed by URL Structure data"
+  },
+  {
+    "area": "Structured data",
+    "rule": "JSON-LD injected server-side in layout (global) and page (page-level graph)",
+    "implementation": "<JsonLd data={...}/> using dangerouslySetInnerHTML, one script per graph"
+  },
+  {
+    "area": "Core Web Vitals",
+    "rule": "LCP < 2.5s, INP < 200ms, CLS < 0.1; next/image, next/font, no render-blocking third-party scripts",
+    "implementation": "Self-host fonts; lazy-load map embed and chat widgets; defer analytics"
+  },
+  {
+    "area": "Images",
+    "rule": "WebP/AVIF, explicit width/height, descriptive alt, lazy below the fold",
+    "implementation": "next/image with sizes prop"
+  },
+  {
+    "area": "OG images",
+    "rule": "Auto-generated per page, 1200x630, includes page H1 and brand",
+    "implementation": "app/og/[...slug]/route.tsx using ImageResponse"
+  },
+  {
+    "area": "Internal linking",
+    "rule": "Hub -> child, child -> hub, 2 lateral links, approved cross-silo exceptions only",
+    "implementation": "See Internal Links sheet"
+  },
+  {
+    "area": "Pagination",
+    "rule": "Blog: /blog/page/2/ with self canonical and rel prev/next not required; keep title unique",
+    "implementation": "Blog index only"
+  },
+  {
+    "area": "hreflang",
+    "rule": "Single locale en-US; no hreflang tags needed",
+    "implementation": "html lang='en-US'"
+  },
+  {
+    "area": "Security & trust",
+    "rule": "HTTPS, HSTS, CSP, no mixed content; cookie banner for analytics/marketing",
+    "implementation": "next.config.js headers()"
+  },
+  {
+    "area": "HIPAA / forms",
+    "rule": "Intake and payment on a HIPAA-compliant processor; do not send PHI to analytics or ad pixels",
+    "implementation": "Server-side events only; strip PHI from query strings and GTM"
+  },
+  {
+    "area": "Accessibility",
+    "rule": "WCAG 2.2 AA; skip link, focus states, labelled form fields, color contrast",
+    "implementation": "Run axe in CI"
+  },
+  {
+    "area": "404 / 410",
+    "rule": "Custom 404 with links to hubs; 410 for retired WordPress assets",
+    "implementation": "app/not-found.tsx"
+  },
+  {
+    "area": "Analytics",
+    "rule": "GA4 + Search Console (domain property); conversions: apply_start, apply_submit, call_click",
+    "implementation": "Consent-mode v2"
+  },
+  {
+    "area": "Content freshness",
+    "rule": "Visible 'Last medically/legally reviewed' date on YMYL pages; review every 6 months or on law change",
+    "implementation": "dateModified and lastReviewed in JSON-LD"
+  }
+]

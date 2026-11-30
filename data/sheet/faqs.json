@@ -1,0 +1,1220 @@
+[
+  {
+    "path": "/",
+    "question": "Is an online ESA letter legal in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Home"
+  },
+  {
+    "path": "/",
+    "question": "How long does it take to get an ESA letter in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Home"
+  },
+  {
+    "path": "/",
+    "question": "Do I get a refund if I do not qualify?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Home"
+  },
+  {
+    "path": "/",
+    "question": "What is the difference between an ESA and a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Home"
+  },
+  {
+    "path": "/",
+    "question": "Is my information kept private?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Home"
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Do I need an ESA letter to live with my emotional support animal?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Can any doctor write an ESA letter in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Is there an official ESA registry?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "How long is an ESA letter valid?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Is a same-day ESA letter valid in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Does AB 468 apply to telehealth?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Who can legally write an ESA letter in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "How long does the ESA process take in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "What do I need before my ESA evaluation?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "Can I use my existing therapist?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "Do I need a diagnosis to qualify?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "Can children get ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "What if I do not qualify after my evaluation?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "Does an ESA letter need to name my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "How do landlords verify an ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "Is an ESA letter valid without a license number?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "Can I verify an ESA provider's license?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "What should I do if my letter was rejected?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "Are online ESA letters legitimate?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "How often should I renew my ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "Can a landlord demand an annual letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "Can I renew with a different provider?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Does my ESA dog need training?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Can my dog be any breed?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Can my ESA dog go into restaurants?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Can a landlord refuse an ESA cat?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Do I pay a pet deposit for my ESA cat?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Can a cat be a service animal?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/multiple-emotional-support-animals/",
+    "question": "Can I get one letter for two animals?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/multiple-emotional-support-animals/",
+    "question": "Can a landlord limit me to one ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Do I need to register my ESA online?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Is an ESA vest required?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Does the DMV or any state agency register ESAs?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 1 - ESA Letters"
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Does a PSD need a doctor's letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Can a service dog be any breed?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Are PSDs allowed in stores and restaurants?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Is a psychiatric service dog covered by the ADA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Can a landlord charge a pet deposit for a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Can an employer refuse a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "Is a PSD letter required by law?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "How long does a PSD evaluation take?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "Can my pet become a PSD?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "question": "Can anxiety qualify for a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "question": "Do I need a specialist's diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "question": "Is emotional support a task?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "question": "How many tasks must a service dog perform?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "question": "Do I need a certified trainer?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "question": "How long does it take to train a PSD?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/public-access-rights-california/",
+    "question": "Can a business ask for service dog paperwork?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/public-access-rights-california/",
+    "question": "Does my service dog need a vest?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "question": "Can I get a service dog for anxiety?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "question": "What tasks can a service dog do for anxiety?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "question": "Can I get a service dog for ptsd?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "question": "What tasks can a service dog do for ptsd?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-depression/",
+    "question": "Can I get a service dog for depression?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-depression/",
+    "question": "What tasks can a service dog do for depression?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "question": "Do I have to register my service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "question": "Can a landlord request a service dog certificate?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "question": "Can I be asked for my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "question": "Can staff pet or distract my service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 2 - Psychiatric Service Dogs"
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Is a service dog the same as an ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Bridge page"
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Can an ESA become a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Bridge page"
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Which is easier to qualify for?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Bridge page"
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Is there an official list of conditions that qualify for an ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Do I need a formal diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Can more than one condition support an ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "What if my condition is not listed?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Can I get an ESA letter for anxiety?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Does an ESA replace anxiety treatment?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Can I get an ESA letter for depression?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Does an ESA replace depression treatment?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Can I get an ESA letter for PTSD?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Does an ESA replace PTSD treatment?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Can I get an ESA letter for ADHD?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Does an ESA replace ADHD treatment?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 3 - Qualifying Conditions"
+  },
+  {
+    "path": "/housing/",
+    "question": "Can a landlord say no to an ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/",
+    "question": "Do I have to disclose my diagnosis?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/",
+    "question": "Can I be evicted for having an ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/fair-housing-act-and-esa-rights/",
+    "question": "Does the FHA require an ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/fair-housing-act-and-esa-rights/",
+    "question": "Are all landlords covered by the FHA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/california-feha-and-emotional-support-animals/",
+    "question": "Can a California landlord ask for my medical records?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/california-feha-and-emotional-support-animals/",
+    "question": "How is FEHA different from the FHA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/reasonable-accommodation-request-letter/",
+    "question": "Should I tell my landlord before moving in?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/reasonable-accommodation-request-letter/",
+    "question": "Can a landlord require its own form?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-pet-rent-deposits-and-fees/",
+    "question": "Can my landlord increase my deposit because of my ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-pet-rent-deposits-and-fees/",
+    "question": "Do I pay for damage caused by my ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "Can a landlord reject an online ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "Can a landlord call my doctor?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "What if my letter is from out of state?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-in-college-campus-housing/",
+    "question": "Can a college deny my ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-in-college-campus-housing/",
+    "question": "When should I apply for campus ESA approval?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-in-hoa-and-condo-communities/",
+    "question": "Can an HOA fine me for an ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/esa-in-hoa-and-condo-communities/",
+    "question": "Can an HOA require ESA registration?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/breed-and-weight-restrictions/",
+    "question": "Can my landlord ban my ESA's breed?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/breed-and-weight-restrictions/",
+    "question": "Does weight matter for ESAs?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/landlord-guide-to-esa-requests/",
+    "question": "How can I verify an ESA letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/landlord-guide-to-esa-requests/",
+    "question": "Can I refuse an ESA letter from an online provider?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/filing-a-housing-discrimination-complaint/",
+    "question": "How long do I have to file?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/housing/filing-a-housing-discrimination-complaint/",
+    "question": "Does it cost anything to file?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 4 - Housing Rights"
+  },
+  {
+    "path": "/travel/",
+    "question": "Can I still fly with my ESA?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/",
+    "question": "Do airlines require a doctor's letter for service dogs?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-air-travel-rules-after-2021/",
+    "question": "Do airlines still accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-air-travel-rules-after-2021/",
+    "question": "Can my ESA fly free?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/psychiatric-service-dog-air-travel/",
+    "question": "Does the airline need my doctor's letter?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/psychiatric-service-dog-air-travel/",
+    "question": "Can I fly with a service dog in training?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/dot-service-animal-air-transportation-form/",
+    "question": "Does my doctor sign the DOT form?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/dot-service-animal-air-transportation-form/",
+    "question": "How early must I submit it?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-hotels-and-short-term-rentals/",
+    "question": "Do hotels have to accept ESAs?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-hotels-and-short-term-rentals/",
+    "question": "Can a hotel charge a fee for a service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-public-transit-and-rideshare-california/",
+    "question": "Can I bring my ESA on BART or Metro?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/esa-public-transit-and-rideshare-california/",
+    "question": "Can an Uber driver refuse my service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/service-dog-travel-checklist/",
+    "question": "Do I need vaccination records to travel?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/travel/service-dog-travel-checklist/",
+    "question": "What should I pack for my service dog?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 5 - Travel"
+  },
+  {
+    "path": "/locations/",
+    "question": "Do I need to live near your office?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/",
+    "question": "Is telehealth valid in every California county?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "Can I get an ESA letter online in Los Angeles?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "Do Los Angeles landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "How long does it take to get a letter in Los Angeles?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "Can I get an ESA letter online in San Diego?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "Do San Diego landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "How long does it take to get a letter in San Diego?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "Can I get an ESA letter online in San Jose?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "Do San Jose landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "How long does it take to get a letter in San Jose?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "Can I get an ESA letter online in San Francisco?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "Do San Francisco landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "How long does it take to get a letter in San Francisco?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "Can I get an ESA letter online in Sacramento?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "Do Sacramento landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "How long does it take to get a letter in Sacramento?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "Can I get an ESA letter online in Fresno?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "Do Fresno landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "How long does it take to get a letter in Fresno?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "Can I get an ESA letter online in Oakland?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "Do Oakland landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "How long does it take to get a letter in Oakland?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "Can I get an ESA letter online in Long Beach?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "Do Long Beach landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "How long does it take to get a letter in Long Beach?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "Can I get an ESA letter online in Irvine?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "Do Irvine landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "How long does it take to get a letter in Irvine?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "Can I get an ESA letter online in Riverside?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "Do Riverside landlords have to accept ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "How long does it take to get a letter in Riverside?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 6 - Locations"
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "How long does the process take?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "Do I need to be on camera?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "What if I need the letter urgently?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/the-30-day-ab-468-timeline/",
+    "question": "Can the timeline be shortened?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/the-30-day-ab-468-timeline/",
+    "question": "Do I need multiple appointments?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "question": "Do I need to share my full medical history?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "question": "Is the video visit recorded?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/forms-and-documents-we-provide/",
+    "question": "Will I get a PDF copy?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/how-it-works/forms-and-documents-we-provide/",
+    "question": "Can you complete my landlord's form?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/pricing/",
+    "question": "How much does an ESA letter cost?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/pricing/",
+    "question": "Is the fee refundable?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/pricing/",
+    "question": "Do you charge extra for landlord forms?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/apply/",
+    "question": "Is my information secure?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/apply/",
+    "question": "What if I do not qualify?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 7 - How It Works & Pricing"
+  },
+  {
+    "path": "/about/",
+    "question": "Who writes your ESA letters?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  },
+  {
+    "path": "/about/",
+    "question": "Are you HIPAA compliant?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  },
+  {
+    "path": "/about/dr-robert-clendenin-md/",
+    "question": "Is Dr. Clendenin licensed in California?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  },
+  {
+    "path": "/about/dr-robert-clendenin-md/",
+    "question": "Where can I verify the license?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  },
+  {
+    "path": "/about/verify-our-license/",
+    "question": "How do I look up a doctor's license?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  },
+  {
+    "path": "/about/verify-our-license/",
+    "question": "What does an active license status mean?",
+    "answer": null,
+    "status": "Not started",
+    "silo": "Silo 8 - About & Trust"
+  }
+]

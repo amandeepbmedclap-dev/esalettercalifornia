@@ -1,0 +1,882 @@
+[
+  {
+    "path": "/",
+    "question": "Is an online ESA letter legal in California?",
+    "answer": "Yes. California allows ESA letters from licensed providers who evaluate you by telehealth. For an emotional support dog, AB 468 requires the provider to hold an active license, include their license details, have a client relationship with you for at least 30 days, complete a clinical evaluation, and give the required legal notice."
+  },
+  {
+    "path": "/",
+    "question": "How long does it take to get an ESA letter in California?",
+    "answer": "For an emotional support dog, plan on at least 30 days. California's AB 468 requires the provider to establish a client relationship with you at least 30 days before issuing the letter. Any service promising a same-day ESA dog letter in California is not following state law."
+  },
+  {
+    "path": "/",
+    "question": "Do I get a refund if I do not qualify?",
+    "answer": "Yes. If the physician determines after your evaluation that you do not have a disability-related need for an animal, no letter is issued and your evaluation fee is refunded in full. You do not need to ask; the refund is processed when the determination is made. See our refund policy for details."
+  },
+  {
+    "path": "/",
+    "question": "What is the difference between an ESA and a service dog?",
+    "answer": "An emotional support animal helps through companionship and is protected mainly in housing. A psychiatric service dog is individually trained to perform specific tasks related to a disability, such as interrupting panic attacks, and may accompany you in public places like stores and restaurants under the ADA."
+  },
+  {
+    "path": "/",
+    "question": "Is my information kept private?",
+    "answer": "[CONFIRM] Your health information is protected under HIPAA and handled only on [NAME OF HIPAA-COMPLIANT INTAKE PLATFORM]. Your letter states that you have a disability-related need for an animal; it does not need to name your diagnosis.",
+    "hold": "Business claim: confirm HIPAA compliance and the intake platform before publishing."
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Do I need an ESA letter to live with my emotional support animal?",
+    "answer": "If your disability or need for the animal is not obvious, a landlord may ask for reliable documentation before approving an exception to a no-pets policy. An ESA letter from a licensed provider who knows your condition is the standard way to supply it under the Fair Housing Act and California's FEHA."
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Can any doctor write an ESA letter in California?",
+    "answer": "Any licensed health care practitioner treating you within their scope of practice can, including physicians, psychologists, LMFTs, LCSWs and LPCCs. For emotional support dogs, AB 468 adds rules: an active license, license details on the letter, a 30-day client relationship, a clinical evaluation, and a required legal notice."
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "Is there an official ESA registry?",
+    "answer": "No. There is no official federal or California registry for emotional support animals. Online registrations, certificates and ID cards give you no legal rights and are not what landlords are entitled to ask for. What matters is a letter from a licensed provider documenting your disability-related need."
+  },
+  {
+    "path": "/esa-letter/",
+    "question": "How long is an ESA letter valid?",
+    "answer": "No federal or California law sets an expiration date for an ESA letter. In practice, many landlords and housing offices prefer a letter dated within the past 12 months, so most people renew yearly, often around lease renewal or a move, to avoid delays."
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Is a same-day ESA letter valid in California?",
+    "answer": "Not for an emotional support dog. Since January 1, 2022, AB 468 (Health and Safety Code 122318) has required the provider to establish a client-provider relationship at least 30 days before issuing documentation. A same-day or instant ESA dog letter does not meet California law."
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Does AB 468 apply to telehealth?",
+    "answer": "Yes. AB 468 does not ban telehealth; it applies the same rules whether you are seen in person or online. A telehealth provider must still be properly licensed, maintain a client relationship of at least 30 days, complete a clinical evaluation, and include the required license information and notice."
+  },
+  {
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "question": "Who can legally write an ESA letter in California?",
+    "answer": "A health care practitioner with a valid, active license who is authorized to provide services within their scope of practice. For an emotional support dog, AB 468 also requires the letter to show the license's effective date, number, jurisdiction and type, after a 30-day relationship and a clinical evaluation."
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "How long does the ESA process take in California?",
+    "answer": "Expect at least 30 days for an emotional support dog letter. AB 468 requires a client-provider relationship of at least 30 days before documentation is issued. The process typically includes an intake, a clinical evaluation, follow-up, and then the letter if the provider determines you qualify."
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "What do I need before my ESA evaluation?",
+    "answer": "Have a valid ID, your California address, details about your animal, and an honest account of your symptoms and how they affect daily life. Notes on current treatment or medications help. Know your move-in or lease dates too, since a dog letter requires a 30-day relationship first."
+  },
+  {
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "question": "Can I use my existing therapist?",
+    "answer": "Yes, and it is often the best option. A licensed therapist who already knows your condition can write your letter if they agree you have a disability-related need. If you have seen them for at least 30 days, the AB 468 relationship requirement is already met."
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "Do I need a diagnosis to qualify?",
+    "answer": "You need a mental or emotional disability: a condition that substantially limits one or more major life activities, such as sleeping, working or concentrating. You do not need a prior diagnosis before your evaluation; the licensed provider assesses your condition and your need for the animal during the clinical evaluation."
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "Can children get ESA letters?",
+    "answer": "A child with a qualifying mental or emotional disability can benefit from an ESA, and fair housing protections apply to household members. A parent or guardian must consent to the evaluation, and the evaluating provider should be qualified to assess minors. The letter typically supports the household's housing request."
+  },
+  {
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "question": "What if I do not qualify after my evaluation?",
+    "answer": "If the provider determines you do not have a disability-related need for an emotional support animal, they will not issue a letter. Writing one anyway would be unethical and could put their license at risk. The provider can discuss other support options with you, and our refund policy explains any refund."
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "Does an ESA letter need to name my diagnosis?",
+    "answer": "No. The letter only needs to confirm that you have a disability and a disability-related need for the animal. Under HUD guidance and California's fair housing regulations, a landlord cannot require your specific diagnosis, medical records or detailed information about your condition."
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "How do landlords verify an ESA letter?",
+    "answer": "Landlords typically check the provider's license on the California DCA License Search and confirm the letter includes the license details AB 468 requires. They may contact the provider to confirm the letter is authentic, but they cannot ask for your diagnosis or medical records."
+  },
+  {
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "question": "Is an ESA letter valid without a license number?",
+    "answer": "For an emotional support dog in California, no. AB 468 requires the documentation to include the provider's license number, effective date, jurisdiction and license type. A letter missing these details does not comply with state law and gives a landlord a reasonable basis to question it."
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "Can I verify an ESA provider's license?",
+    "answer": "Yes. Search the provider's name or license number on the California Department of Consumer Affairs License Search at search.dca.ca.gov. Check that the license is current and active, that the license type matches the letter, and whether any public disciplinary actions are listed."
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "What should I do if my letter was rejected?",
+    "answer": "Ask the landlord to explain the reason in writing. If the letter lacked required information, ask your provider for a corrected version. If you believe the rejection was unlawful, you can submit a reasonable accommodation request in writing and file a complaint with the California Civil Rights Department or HUD."
+  },
+  {
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "question": "Are online ESA letters legitimate?",
+    "answer": "They can be. HUD recognizes that licensed professionals legitimately treat patients remotely. What makes a letter legitimate is a licensed provider, a real clinical evaluation and, for California dogs, the 30-day relationship. Instant letters, registrations and certificates sold online are red flags."
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "How often should I renew my ESA letter?",
+    "answer": "Most people renew once a year. No law sets an expiration date, but landlords and housing offices often prefer documentation from the past 12 months. Renewing before a lease renewal or move avoids delays and reflects your provider's current assessment of your needs."
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "Can a landlord demand an annual letter?",
+    "answer": "Once your accommodation is approved, a landlord generally should not demand new documentation on a fixed schedule without a legitimate reason, such as a new lease or a change in circumstances. Practices vary, so many tenants provide an updated letter at lease renewal to avoid disputes."
+  },
+  {
+    "path": "/esa-letter/esa-letter-renewal/",
+    "question": "Can I renew with a different provider?",
+    "answer": "Yes. You can use any properly licensed provider. For an emotional support dog in California, a new provider must establish their own client relationship of at least 30 days and complete their own clinical evaluation before issuing documentation, so plan ahead."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Does my ESA dog need training?",
+    "answer": "ESAs do not need task training, but your dog must be under control, housebroken and not a nuisance or threat. A landlord can deny or remove an animal that poses a direct threat or causes substantial damage based on its actual behavior, so basic obedience matters."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Can my dog be any breed?",
+    "answer": "Yes. Under HUD guidance, breed, size and weight restrictions do not apply to assistance animals in housing. A landlord may only exclude a specific animal based on its own behavior, such as a history of aggression, not on stereotypes about its breed."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "question": "Can my ESA dog go into restaurants?",
+    "answer": "No. ESA protections cover housing, not public places. Restaurants, stores and other businesses must admit trained service dogs under the ADA, but they can refuse emotional support animals. Some California restaurants allow pet dogs on outdoor patios at their discretion."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Can a landlord refuse an ESA cat?",
+    "answer": "Generally no, if you provide reliable documentation of your disability-related need. A landlord may deny only in narrow cases, such as when the specific cat poses a direct threat, the request is an undue burden, or the housing is exempt from fair housing laws."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Do I pay a pet deposit for my ESA cat?",
+    "answer": "No. An approved emotional support animal is not a pet, so landlords cannot charge pet deposits, pet fees or pet rent for it. You still pay the standard security deposit all tenants pay, and you are responsible for any damage your cat causes."
+  },
+  {
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "question": "Can a cat be a service animal?",
+    "answer": "No. Under the ADA, only dogs (and, in some cases, miniature horses) can be service animals. A cat can be an emotional support animal with housing protections, but it does not have public access rights to stores, restaurants or airplane cabins as a service animal."
+  },
+  {
+    "path": "/esa-letter/multiple-emotional-support-animals/",
+    "question": "Can I get one letter for two animals?",
+    "answer": "Yes, if your provider determines each animal meets a disability-related need and the letter explains that need for each one. A landlord may evaluate each animal separately, so a single letter that clearly names and addresses both animals makes the approval process smoother and avoids follow-up requests."
+  },
+  {
+    "path": "/esa-letter/multiple-emotional-support-animals/",
+    "question": "Can a landlord limit me to one ESA?",
+    "answer": "Not with a blanket rule. Fair housing law requires landlords to consider each request individually. They may ask for documentation of the need for each animal and can deny one if it poses a direct threat or creates an undue burden, such as an animal the unit cannot reasonably house."
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Do I need to register my ESA online?",
+    "answer": "No. No law requires ESA registration, and online registries have no legal standing. California's AB 468 even requires sellers of ESA certificates to disclose that they do not give a dog service animal rights. A letter from a licensed provider is what matters."
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Is an ESA vest required?",
+    "answer": "No. Vests, harnesses and ID cards are optional and grant no legal rights. A landlord cannot require them, and wearing one does not give an emotional support animal access to stores, restaurants or other public places where pets are not allowed."
+  },
+  {
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "question": "Does the DMV or any state agency register ESAs?",
+    "answer": "No. Neither the DMV nor any other California agency registers emotional support animals. Your ESA dog still needs the regular dog license and rabies vaccination your city or county requires for all dogs, but that is not an ESA registration."
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Does a PSD need a doctor's letter?",
+    "answer": "Not for public access. Under the ADA, businesses cannot require documentation for a service dog. A letter can still help in housing when your disability is not obvious, and it can support workplace accommodation requests. What legally makes a PSD is its task training."
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Can a service dog be any breed?",
+    "answer": "Yes. The ADA does not restrict service dog breeds, and the Department of Justice says local breed bans cannot be used to exclude a service dog. A dog can only be excluded based on its own behavior, such as being out of control or not housebroken."
+  },
+  {
+    "path": "/psychiatric-service-dog/",
+    "question": "Are PSDs allowed in stores and restaurants?",
+    "answer": "Yes. Under the ADA and California law, psychiatric service dogs may go wherever the public is allowed, including stores, restaurants and hotels. The dog must be under your control, usually on a leash, and housebroken. Staff may ask only two limited questions."
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Is a psychiatric service dog covered by the ADA?",
+    "answer": "Yes. The ADA defines a service animal as a dog individually trained to do work or perform tasks for a person with a disability, including psychiatric disabilities. California law, including Civil Code 54.1 and 54.2, provides similar or broader protections."
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Can a landlord charge a pet deposit for a service dog?",
+    "answer": "No. Under the Fair Housing Act and California's FEHA, service animals are not pets, so landlords cannot charge pet deposits, pet fees or pet rent. You can still be charged for actual damage the dog causes, as any tenant would be."
+  },
+  {
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "question": "Can an employer refuse a service dog?",
+    "answer": "A service dog at work is a reasonable accommodation request. Employers may ask for documentation and discuss the request with you, and may refuse only for undue hardship or safety reasons. California's FEHA regulations cover assistive animals at work, including some support animals."
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "Is a PSD letter required by law?",
+    "answer": "No law requires a PSD letter for public access, and businesses cannot demand one. A letter documenting your disability-related need is useful for housing requests and workplace accommodations. Your dog qualifies as a service dog because of its task training, not because of paperwork."
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "How long does a PSD evaluation take?",
+    "answer": "AB 468's 30-day relationship rule applies to emotional support dog documentation, not psychiatric service dogs. Timing depends on the physician's clinical evaluation and any follow-up needed. Training your dog to perform tasks, which is your responsibility, usually takes much longer than the evaluation."
+  },
+  {
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "question": "Can my pet become a PSD?",
+    "answer": "Yes, if your dog has the right temperament and health and is trained to perform specific tasks related to your disability and to behave reliably in public. Many handlers owner-train their dogs. Not every dog is suited to the work, so a trainer's assessment can help."
+  },
+  {
+    "path": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "question": "Can anxiety qualify for a service dog?",
+    "answer": "Yes, if your anxiety substantially limits a major life activity and your dog is trained to perform tasks that address it, such as interrupting panic attacks or providing deep pressure therapy. A dog that only provides comfort by being present is an ESA, not a service dog."
+  },
+  {
+    "path": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "question": "Do I need a specialist's diagnosis?",
+    "answer": "No. The ADA does not require a diagnosis from a psychiatrist or any particular specialist. A licensed health care provider, such as a physician, can evaluate whether you have a psychiatric disability. For public access, no documentation is required at all."
+  },
+  {
+    "path": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "question": "Is emotional support a task?",
+    "answer": "No. Under the ADA, providing comfort or emotional support simply by being present is not a task. A trained response to a specific symptom is. For example, a dog trained to apply deep pressure when it detects rising panic is performing a task."
+  },
+  {
+    "path": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "question": "How many tasks must a service dog perform?",
+    "answer": "The ADA does not set a minimum number. The dog must be individually trained to do at least one task or work directly related to your disability. Many psychiatric service dogs are trained in several tasks, but a single reliable task is legally enough."
+  },
+  {
+    "path": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "question": "Do I need a certified trainer?",
+    "answer": "No. The ADA does not require professional training or certification, and you can train your own service dog. Many handlers still work with an experienced trainer to build reliable task skills and public behavior, which are what legally define a service dog."
+  },
+  {
+    "path": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "question": "How long does it take to train a PSD?",
+    "answer": "Usually one to two years. A commonly cited benchmark from the International Association of Assistance Dog Partners is at least 120 hours over six months or more, including at least 30 hours in public settings. Your dog's age and temperament affect the timeline."
+  },
+  {
+    "path": "/psychiatric-service-dog/public-access-rights-california/",
+    "question": "Can a business ask for service dog paperwork?",
+    "answer": "No. Under the ADA, businesses cannot require documentation, certification or ID for a service dog. When the dog's role is not obvious, staff may ask only two questions: whether the dog is required because of a disability, and what task it is trained to perform."
+  },
+  {
+    "path": "/psychiatric-service-dog/public-access-rights-california/",
+    "question": "Does my service dog need a vest?",
+    "answer": "No. Neither the ADA nor California law requires a vest, harness, patch or ID for a service dog. Many handlers use one because it can reduce questions and distractions from the public, but a business cannot deny access because your dog is not wearing one."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "question": "Can I get a service dog for anxiety?",
+    "answer": "Yes, if your anxiety is a disability that substantially limits a major life activity and your dog is individually trained to perform tasks that help with it. The training is what qualifies the dog. Without task training, the dog may still qualify as an emotional support animal."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "question": "What tasks can a service dog do for anxiety?",
+    "answer": "Common trained tasks include detecting rising anxiety and alerting you before a panic attack, applying deep pressure therapy, interrupting repetitive or self-harming behaviors, guiding you out of a crowded area, and retrieving medication or a phone during an episode. Each task must be trained, not just natural comfort."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "question": "Can I get a service dog for ptsd?",
+    "answer": "Yes. PTSD is one of the most common reasons for a psychiatric service dog. If your PTSD substantially limits daily activities and your dog is trained to perform tasks that mitigate symptoms, it qualifies as a service dog under the ADA and California law."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "question": "What tasks can a service dog do for ptsd?",
+    "answer": "Trained tasks for PTSD include waking you from nightmares, interrupting flashbacks or dissociation, grounding you with deep pressure, creating space between you and others in public, turning on lights, and leading you to a safe exit during a panic response."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-depression/",
+    "question": "Can I get a service dog for depression?",
+    "answer": "Yes, if your depression substantially limits major life activities and your dog is individually trained to perform specific tasks that help, such as medication reminders. A dog that offers comfort without trained tasks is an emotional support animal, which still has housing protections but not public access rights."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-for-depression/",
+    "question": "What tasks can a service dog do for depression?",
+    "answer": "Trained tasks for depression include medication reminders, waking you and encouraging you out of bed, applying deep pressure during distress, interrupting self-harm behaviors, retrieving a phone in a crisis, and getting help from another person when needed. The dog must reliably perform each task on cue or in response to symptoms."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "question": "Do I have to register my service dog?",
+    "answer": "No. There is no official federal or California service dog registry, and online certificates or ID cards have no legal effect. Some California counties issue optional assistance dog tags, but businesses cannot require them. Your dog still needs the standard dog license your area requires."
+  },
+  {
+    "path": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "question": "Can a landlord request a service dog certificate?",
+    "answer": "No, because no official certificate exists. If it is not obvious that your dog is a service animal, a landlord may ask whether it is required because of a disability and what task it performs. In some cases they may request reliable documentation of the disability-related need."
+  },
+  {
+    "path": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "question": "Can I be asked for my diagnosis?",
+    "answer": "No. Businesses cannot ask about your disability, diagnosis or medical history. They may ask only whether the dog is required because of a disability and what task it has been trained to perform. They cannot ask the dog to demonstrate the task."
+  },
+  {
+    "path": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "question": "Can staff pet or distract my service dog?",
+    "answer": "They should not. Distracting a working dog can interfere with its tasks. In California, intentionally interfering with a service dog's work by obstructing or intimidating it is a misdemeanor under Penal Code 365.6. You can politely ask staff not to touch your dog."
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Is a service dog the same as an ESA?",
+    "answer": "No. A psychiatric service dog is trained to perform tasks related to a disability and may go into public places under the ADA. An emotional support animal helps through companionship, needs no task training, and is protected mainly in housing, not in stores or restaurants."
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Can an ESA become a service dog?",
+    "answer": "Yes. If your emotional support dog is individually trained to perform tasks related to your disability and to behave reliably in public, it can become a psychiatric service dog. The change comes from training, not a new letter or registration."
+  },
+  {
+    "path": "/esa-vs-psd/",
+    "question": "Which is easier to qualify for?",
+    "answer": "An ESA is usually easier: you need a disability-related need documented by a licensed provider, with no task training required. A psychiatric service dog requires the same kind of disability, plus months of training so the dog reliably performs tasks and behaves in public."
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Is there an official list of conditions that qualify for an ESA?",
+    "answer": "No. Federal and California law do not list qualifying conditions. What matters is whether a mental or emotional condition substantially limits a major life activity and whether an animal helps with it. Anxiety, depression, PTSD and ADHD are common examples, but not the only ones."
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Do I need a formal diagnosis?",
+    "answer": "You do not need a diagnosis before your evaluation. The licensed provider assesses your symptoms and their impact on your daily life during the clinical evaluation. Your letter confirms a disability-related need, and a landlord cannot ask which condition you have."
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "Can more than one condition support an ESA letter?",
+    "answer": "Yes. Many people live with more than one condition, such as anxiety alongside depression. The provider considers your overall functioning. The letter does not list your conditions; it confirms that you have a disability and a disability-related need for the animal."
+  },
+  {
+    "path": "/qualifying-conditions/",
+    "question": "What if my condition is not listed?",
+    "answer": "You may still qualify. The conditions listed are examples, not a complete list. Any mental or emotional condition that substantially limits a major life activity can qualify, such as OCD, bipolar disorder, panic disorder or phobias. A clinical evaluation determines whether you qualify."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Can I get an ESA letter for anxiety?",
+    "answer": "Yes, if your anxiety substantially limits a major life activity, such as sleep, work or social interaction, and your animal helps ease your symptoms. A licensed provider determines this through a clinical evaluation. Generalized anxiety, panic disorder and social anxiety are common qualifying conditions."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": "No. Your letter confirms that you have a disability and a disability-related need for your animal without naming anxiety or any other diagnosis. Landlords cannot require your diagnosis, the severity of your symptoms or your medical records, so your specific condition stays private between you and your provider."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "question": "Does an ESA replace anxiety treatment?",
+    "answer": "No. An emotional support animal complements treatment but does not replace therapy, medication or other care from your health care providers. Many people find their ESA helps with daily symptoms while they continue treatment. Talk to your provider before changing any treatment."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Can I get an ESA letter for depression?",
+    "answer": "Yes, if your depression substantially limits a major life activity, such as getting out of bed, working or caring for yourself, and your animal helps with your symptoms. A licensed provider evaluates this during your clinical assessment before deciding whether to issue a letter."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": "No. The letter states that you have a disability and a disability-related need for the animal, not that you have depression. Under federal and California fair housing rules, a landlord cannot require your diagnosis, treatment details or medical records, so this information stays between you and your provider."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "question": "Does an ESA replace depression treatment?",
+    "answer": "No. An ESA can help with routine, motivation and companionship, but it is not a substitute for therapy, medication or crisis care. Keep working with your health care providers. If you are in crisis, call or text 988 to reach the Suicide and Crisis Lifeline."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Can I get an ESA letter for PTSD?",
+    "answer": "Yes, if your PTSD substantially limits major life activities, such as sleeping or feeling safe at home, and your animal helps ease your symptoms. A licensed provider determines this through a clinical evaluation. If you need trained tasks, consider a psychiatric service dog instead."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": "No. Your ESA letter confirms a disability and a disability-related need for your animal without naming PTSD. Landlords are not entitled to your diagnosis, trauma history or medical records, and you do not need to discuss them. If a landlord asks for these details, you can decline and refer them to your letter."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "question": "Does an ESA replace PTSD treatment?",
+    "answer": "No. An emotional support animal can provide comfort and a sense of safety, but it does not replace evidence-based PTSD treatment such as trauma-focused therapy or medication. Continue working with your health care providers. Veterans can also contact the Veterans Crisis Line by dialing 988, then pressing 1."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Can I get an ESA letter for ADHD?",
+    "answer": "Yes, if your ADHD substantially limits major life activities, such as concentrating, managing daily routines or regulating emotions, and your animal helps. Having ADHD alone is not enough; a licensed provider evaluates how it affects your life and whether an ESA meets a real need."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Will my letter list my diagnosis?",
+    "answer": "No. The letter confirms a disability and a disability-related need for your animal without naming ADHD. Your landlord cannot require your diagnosis, medication list or medical records under federal and California fair housing rules. If asked for these details, you can politely decline and point to the letter itself."
+  },
+  {
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "question": "Does an ESA replace ADHD treatment?",
+    "answer": "No. An ESA may help with structure, routine and emotional regulation, but it does not replace ADHD treatment such as medication, therapy or coaching. Continue working with your health care providers, and talk with them before changing any part of your treatment plan."
+  },
+  {
+    "path": "/housing/",
+    "question": "Can a landlord say no to an ESA?",
+    "answer": "Only in limited cases. With reliable documentation, a landlord must make a reasonable accommodation even under a no-pets policy. They may deny if the specific animal poses a direct threat or would cause substantial damage, the request is an undue burden, or the housing is exempt."
+  },
+  {
+    "path": "/housing/",
+    "question": "Do I have to disclose my diagnosis?",
+    "answer": "No. You only need to show that you have a disability and a disability-related need for the animal. Under HUD guidance and California's fair housing regulations, a landlord cannot ask for your diagnosis, the severity of your condition or your medical records."
+  },
+  {
+    "path": "/housing/",
+    "question": "Can I be evicted for having an ESA?",
+    "answer": "Not for having an approved ESA, which is a reasonable accommodation. You can still face consequences for lease violations, such as serious damage or disturbances caused by the animal. You can request an accommodation at any time, including after a notice is served."
+  },
+  {
+    "path": "/housing/fair-housing-act-and-esa-rights/",
+    "question": "Does the FHA require an ESA letter?",
+    "answer": "The FHA does not require a letter in every case. If your disability and need for the animal are not obvious, a housing provider may request reliable documentation. A letter from a licensed provider with personal knowledge of your condition is the most common way to provide it."
+  },
+  {
+    "path": "/housing/fair-housing-act-and-esa-rights/",
+    "question": "Are all landlords covered by the FHA?",
+    "answer": "Most are. The FHA exempts owner-occupied buildings with four or fewer units, some single-family homes rented by the owner without an agent, and certain religious and private club housing. In California, FEHA covers many of these exempt properties, so most tenants are still protected."
+  },
+  {
+    "path": "/housing/california-feha-and-emotional-support-animals/",
+    "question": "Can a California landlord ask for my medical records?",
+    "answer": "No. California's fair housing regulations let a landlord request reliable information that you have a disability and a disability-related need for the animal, but not your medical records, diagnosis or details about the severity of your condition. A letter from your licensed provider is usually enough to answer these questions."
+  },
+  {
+    "path": "/housing/california-feha-and-emotional-support-animals/",
+    "question": "How is FEHA different from the FHA?",
+    "answer": "California's FEHA covers more housing than the federal FHA, with fewer exemptions; it largely exempts only an owner-occupied home renting to a single roomer. Its regulations address support animals in detail, and the California Civil Rights Department enforces it alongside HUD's federal enforcement."
+  },
+  {
+    "path": "/housing/reasonable-accommodation-request-letter/",
+    "question": "Should I tell my landlord before moving in?",
+    "answer": "You can request an accommodation at any time, before or after moving in. Requesting before move-in avoids surprises and lets the landlord process it before your animal arrives. A landlord cannot reject your rental application because you need a reasonable accommodation."
+  },
+  {
+    "path": "/housing/reasonable-accommodation-request-letter/",
+    "question": "Can a landlord require its own form?",
+    "answer": "A landlord may offer a form, but under HUD guidance cannot deny your request because you or your provider did not use it. They also cannot require notarized statements or statements under penalty of perjury. Reliable documentation in another format must be considered."
+  },
+  {
+    "path": "/housing/esa-pet-rent-deposits-and-fees/",
+    "question": "Can my landlord increase my deposit because of my ESA?",
+    "answer": "No. Assistance animals are not pets, so landlords cannot charge an extra deposit, pet fee or pet rent for an approved ESA. You pay the same security deposit as any other tenant, which can be used for damage under normal rules."
+  },
+  {
+    "path": "/housing/esa-pet-rent-deposits-and-fees/",
+    "question": "Do I pay for damage caused by my ESA?",
+    "answer": "Yes. You are responsible for damage your ESA causes beyond normal wear and tear, just as you would be for damage you caused yourself. Your landlord can deduct repair costs from your standard security deposit, following California's normal deposit rules."
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "Can a landlord reject an online ESA letter?",
+    "answer": "Not just because it came from a telehealth provider. HUD recognizes that licensed professionals treat patients remotely. A landlord may question letters that look like purchased certificates, or, for California dogs, letters that do not meet AB 468's license and 30-day requirements."
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "Can a landlord call my doctor?",
+    "answer": "A landlord may contact your provider to confirm that the letter is genuine. Because of privacy laws, providers generally share information only with your permission, and they will not discuss your diagnosis. The landlord cannot demand your medical records or treatment details."
+  },
+  {
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "question": "What if my letter is from out of state?",
+    "answer": "A California landlord may question a letter from a provider who is not licensed to practice where you live. For emotional support dogs, AB 468 requires the provider to be licensed in the jurisdiction where the documentation is provided, so a California-licensed provider is the safest choice."
+  },
+  {
+    "path": "/housing/esa-in-college-campus-housing/",
+    "question": "Can a college deny my ESA?",
+    "answer": "Rarely. Fair housing law applies to college and university housing, so schools must consider ESA requests as reasonable accommodations, usually through the disability services office. They may deny only for direct threat, undue burden or an incomplete request. ESAs are not allowed in classrooms."
+  },
+  {
+    "path": "/housing/esa-in-college-campus-housing/",
+    "question": "When should I apply for campus ESA approval?",
+    "answer": "As early as possible, ideally when you apply for housing or at least one to two months before move-in. Many schools set deadlines and review requests through disability services. For an emotional support dog, remember AB 468 requires 30 days before your letter can be issued."
+  },
+  {
+    "path": "/housing/esa-in-hoa-and-condo-communities/",
+    "question": "Can an HOA fine me for an ESA?",
+    "answer": "Not for keeping an ESA approved as a reasonable accommodation, even under a no-pets rule. HOAs and condo associations are covered by the FHA and FEHA. They can still enforce rules that apply to all residents, such as leash and waste rules."
+  },
+  {
+    "path": "/housing/esa-in-hoa-and-condo-communities/",
+    "question": "Can an HOA require ESA registration?",
+    "answer": "An HOA cannot require registration with an online ESA registry, which has no legal meaning. If your need is not obvious, it may request reliable documentation, and it can apply the same rules all owners follow, such as city dog licensing."
+  },
+  {
+    "path": "/housing/breed-and-weight-restrictions/",
+    "question": "Can my landlord ban my ESA's breed?",
+    "answer": "No. Breed restrictions do not apply to assistance animals under HUD guidance. A landlord must assess your specific animal's actual behavior, not its breed. Insurance concerns rarely justify a denial, and only after the landlord confirms comparable coverage is unavailable."
+  },
+  {
+    "path": "/housing/breed-and-weight-restrictions/",
+    "question": "Does weight matter for ESAs?",
+    "answer": "No. Size and weight limits in pet policies do not apply to approved assistance animals. A landlord can deny a specific animal only if it poses a direct threat or would cause substantial damage based on its own behavior, or if the request creates an undue burden."
+  },
+  {
+    "path": "/housing/landlord-guide-to-esa-requests/",
+    "question": "How can I verify an ESA letter?",
+    "answer": "Check the provider's license on the California DCA License Search, confirm a dog letter includes the license details AB 468 requires, and contact the provider to confirm authenticity if needed. Do not ask for the tenant's diagnosis or medical records, or require a specific form."
+  },
+  {
+    "path": "/housing/landlord-guide-to-esa-requests/",
+    "question": "Can I refuse an ESA letter from an online provider?",
+    "answer": "Not because it came from a telehealth provider. HUD recognizes that licensed professionals treat patients remotely. You may question documentation that appears purchased without a real evaluation or, for dogs, lacks the license details and 30-day relationship California's AB 468 requires."
+  },
+  {
+    "path": "/housing/filing-a-housing-discrimination-complaint/",
+    "question": "How long do I have to file?",
+    "answer": "Generally one year from the last discriminatory act to file with the California Civil Rights Department or HUD. You usually have two years to file a lawsuit in court under the Fair Housing Act. Deadlines can vary, so file promptly and keep copies of your communications."
+  },
+  {
+    "path": "/housing/filing-a-housing-discrimination-complaint/",
+    "question": "Does it cost anything to file?",
+    "answer": "No. Filing a housing discrimination complaint with the California Civil Rights Department or HUD is free, and you do not need a lawyer. The agency investigates at no cost to you. Free help is also available from local fair housing organizations and legal aid groups throughout California."
+  },
+  {
+    "path": "/travel/",
+    "question": "Can I still fly with my ESA?",
+    "answer": "Yes, but not as a service animal. Since the U.S. Department of Transportation's rule took effect in January 2021, airlines may treat emotional support animals as pets. That usually means pet fees, a carrier that fits under the seat, and the airline's pet limits."
+  },
+  {
+    "path": "/travel/",
+    "question": "Do airlines require a doctor's letter for service dogs?",
+    "answer": "No. Under DOT rules, airlines cannot require a doctor's letter or medical records for a service dog. They may require the DOT Service Animal Air Transportation Form, which you complete yourself to attest to your dog's health, training and behavior."
+  },
+  {
+    "path": "/travel/esa-air-travel-rules-after-2021/",
+    "question": "Do airlines still accept ESA letters?",
+    "answer": "Most no longer do. Since January 11, 2021, DOT rules have not required airlines to accept emotional support animals, and major U.S. airlines now treat them as pets. An ESA letter remains valuable for housing but generally will not get your animal into the cabin for free."
+  },
+  {
+    "path": "/travel/esa-air-travel-rules-after-2021/",
+    "question": "Can my ESA fly free?",
+    "answer": "Usually not. Airlines that treat ESAs as pets charge their pet fee, and small animals typically travel in a carrier under the seat. Only trained service dogs fly free in the cabin under DOT rules. Check your airline's pet policy before booking."
+  },
+  {
+    "path": "/travel/psychiatric-service-dog-air-travel/",
+    "question": "Does the airline need my doctor's letter?",
+    "answer": "No. Under the 2021 DOT rule, psychiatric service dogs are treated like all other service dogs, and airlines cannot require medical documentation. They may require the DOT Service Animal Air Transportation Form, plus a relief attestation for flights of eight hours or more."
+  },
+  {
+    "path": "/travel/psychiatric-service-dog-air-travel/",
+    "question": "Can I fly with a service dog in training?",
+    "answer": "Airlines are not required to accept service dogs in training, because DOT rules cover only fully trained service dogs. Most airlines treat dogs in training as pets, subject to pet fees, size limits and carrier rules. Check your airline's policy before booking, and consider driving for early training trips."
+  },
+  {
+    "path": "/travel/dot-service-animal-air-transportation-form/",
+    "question": "Does my doctor sign the DOT form?",
+    "answer": "No. You, the handler, complete and sign the DOT Service Animal Air Transportation Form, attesting to your dog's training, behavior and health. It asks for your veterinarian's contact information, but no doctor or veterinarian signature is required. Giving false information on the form can carry federal penalties, so answer accurately."
+  },
+  {
+    "path": "/travel/dot-service-animal-air-transportation-form/",
+    "question": "How early must I submit it?",
+    "answer": "If you book more than 48 hours before your flight, an airline may require the form up to 48 hours before departure. If you book within 48 hours, the airline must accept it at the gate or check-in. Many airlines also accept it online in advance."
+  },
+  {
+    "path": "/travel/esa-hotels-and-short-term-rentals/",
+    "question": "Do hotels have to accept ESAs?",
+    "answer": "No. Hotels are public accommodations under the ADA, which covers trained service dogs but not emotional support animals. A hotel may allow your ESA under its pet policy, which can include fees. Short-term rental hosts generally follow their platform's rules and their own pet policies."
+  },
+  {
+    "path": "/travel/esa-hotels-and-short-term-rentals/",
+    "question": "Can a hotel charge a fee for a service dog?",
+    "answer": "No. Under the ADA, hotels cannot charge pet fees, deposits or surcharges for a service dog, even if they charge them for pets. A hotel can charge for actual damage your dog causes if it normally charges guests for damage they cause."
+  },
+  {
+    "path": "/travel/esa-public-transit-and-rideshare-california/",
+    "question": "Can I bring my ESA on BART or Metro?",
+    "answer": "ESAs do not have the access rights of service animals on public transit, so they are generally treated as pets. Transit agencies usually allow small pets only in an enclosed carrier. Trained service dogs may ride under the ADA. Check BART or LA Metro's current animal policy."
+  },
+  {
+    "path": "/travel/esa-public-transit-and-rideshare-california/",
+    "question": "Can an Uber driver refuse my service dog?",
+    "answer": "No. Under the ADA and Uber's and Lyft's own policies, drivers must transport service animals, even if they have allergies or a no-pets preference. If a driver refuses, report it through the app right away. Drivers may refuse emotional support animals."
+  },
+  {
+    "path": "/travel/service-dog-travel-checklist/",
+    "question": "Do I need vaccination records to travel?",
+    "answer": "Domestic airlines rely on the DOT form rather than vaccination records, but carry your dog's rabies certificate and health records anyway. They help at hotels, at destinations with stricter rules and in emergencies. International travel often requires more, so check the destination's requirements early."
+  },
+  {
+    "path": "/travel/service-dog-travel-checklist/",
+    "question": "What should I pack for my service dog?",
+    "answer": "Pack food and collapsible bowls, water, waste bags, a leash and harness, any medications, a rabies certificate and health records, completed DOT forms, a towel or mat, and your veterinarian's contact details. Add a portable relief pad for long flights or travel days."
+  },
+  {
+    "path": "/locations/",
+    "question": "Do I need to live near your office?",
+    "answer": "No. Evaluations take place by telehealth, so you can be anywhere in California, from major cities to rural towns. You need to be located in California during your visits, because the physician is licensed to provide care to patients in this state. You never need to visit an office in person."
+  },
+  {
+    "path": "/locations/",
+    "question": "Is telehealth valid in every California county?",
+    "answer": "Yes. California's telehealth law applies statewide, so a California-licensed physician can evaluate you by telehealth whether you live in a large city or a rural county. The same AB 468 requirements, including the 30-day relationship for emotional support dogs, apply everywhere in the state, with no county-specific rules."
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "Can I get an ESA letter online in Los Angeles?",
+    "answer": "Yes. Residents across Los Angeles, from the Valley to the Westside, can be evaluated by telehealth by a California-licensed physician. If the physician determines you have a disability-related need, your letter is issued following AB 468, including the 30-day client relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "Do Los Angeles landlords have to accept ESA letters?",
+    "answer": "In most cases, yes. Los Angeles landlords, including owners of rent-stabilized units, must follow the federal Fair Housing Act and California's FEHA. With reliable documentation, they must allow your ESA as a reasonable accommodation, without pet fees, unless a narrow exception applies."
+  },
+  {
+    "path": "/locations/los-angeles/",
+    "question": "How long does it take to get a letter in Los Angeles?",
+    "answer": "For an emotional support dog, at least 30 days. AB 468 applies across California, including Los Angeles, and requires a 30-day client-provider relationship before a letter is issued. In a fast-moving rental market, start well before your lease signing or move-in date so the letter is ready when you need it."
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "Can I get an ESA letter online in San Diego?",
+    "answer": "Yes. Residents throughout San Diego County can complete their evaluation by telehealth with a California-licensed physician, without visiting an office. If you qualify, your letter follows AB 468, including the 30-day relationship required before documentation for an emotional support dog can be issued."
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "Do San Diego landlords have to accept ESA letters?",
+    "answer": "Generally, yes. San Diego landlords are bound by the Fair Housing Act and California's FEHA, so they must consider an ESA a reasonable accommodation when you provide reliable documentation. They cannot charge pet rent or deposits for it, though narrow exceptions exist."
+  },
+  {
+    "path": "/locations/san-diego/",
+    "question": "How long does it take to get a letter in San Diego?",
+    "answer": "Plan on at least 30 days for an emotional support dog. California's AB 468 requires a client-provider relationship of at least 30 days before documentation is issued, and that rule applies in San Diego like everywhere else in the state."
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "Can I get an ESA letter online in San Jose?",
+    "answer": "Yes. San Jose and Santa Clara County residents can be evaluated by telehealth by a California-licensed physician, without visiting an office. If you qualify, your letter is issued in line with AB 468, including the 30-day client relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "Do San Jose landlords have to accept ESA letters?",
+    "answer": "In most cases, yes. San Jose landlords, including those with apartments under the city's rent ordinance, must comply with the Fair Housing Act and California's FEHA. With reliable documentation, your ESA must be allowed without pet fees unless a narrow exception applies."
+  },
+  {
+    "path": "/locations/san-jose/",
+    "question": "How long does it take to get a letter in San Jose?",
+    "answer": "At least 30 days for an emotional support dog. AB 468 requires a 30-day client-provider relationship before a provider can issue documentation anywhere in California, including San Jose. Begin early if you have a move-in deadline, and let your landlord know a request is in progress."
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "Can I get an ESA letter online in San Francisco?",
+    "answer": "Yes. San Francisco residents in every neighborhood can be evaluated by telehealth by a California-licensed physician, with no office visit needed. If the physician finds a disability-related need, your letter follows AB 468, including the 30-day client relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "Do San Francisco landlords have to accept ESA letters?",
+    "answer": "Generally, yes. San Francisco landlords, including those with rent-controlled units, must follow the Fair Housing Act and California's FEHA. With reliable documentation, they must allow your ESA as a reasonable accommodation, without pet rent, fees or deposits, unless a narrow exception applies to your specific situation."
+  },
+  {
+    "path": "/locations/san-francisco/",
+    "question": "How long does it take to get a letter in San Francisco?",
+    "answer": "For an emotional support dog, plan on at least 30 days. California's AB 468 requires the provider to establish a client relationship at least 30 days before issuing documentation. With San Francisco's competitive rental market, start the process early so your letter is ready when you apply."
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "Can I get an ESA letter online in Sacramento?",
+    "answer": "Yes. Residents of Sacramento and the surrounding county can complete a telehealth evaluation with a California-licensed physician, with no office visit required. If you qualify, your letter is issued under AB 468, including the 30-day relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "Do Sacramento landlords have to accept ESA letters?",
+    "answer": "In most cases, yes. Sacramento landlords must comply with the Fair Housing Act and California's FEHA. With reliable documentation of your disability-related need, they must allow your ESA as a reasonable accommodation and cannot charge pet rent or pet deposits."
+  },
+  {
+    "path": "/locations/sacramento/",
+    "question": "How long does it take to get a letter in Sacramento?",
+    "answer": "At least 30 days for an emotional support dog. AB 468 requires a client-provider relationship of at least 30 days before documentation is issued, statewide. Start early if you are applying for a new apartment or your lease is up for renewal."
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "Can I get an ESA letter online in Fresno?",
+    "answer": "Yes. Fresno and Central Valley residents can be evaluated by telehealth by a California-licensed physician, with no need to travel to an office. If you qualify, your letter follows AB 468, including the 30-day relationship required before documentation for an emotional support dog."
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "Do Fresno landlords have to accept ESA letters?",
+    "answer": "Generally, yes. Fresno landlords are covered by the Fair Housing Act and California's FEHA. When you provide reliable documentation, they must allow your ESA as a reasonable accommodation, even with a no-pets policy, and cannot charge pet fees for it."
+  },
+  {
+    "path": "/locations/fresno/",
+    "question": "How long does it take to get a letter in Fresno?",
+    "answer": "Plan on at least 30 days for an emotional support dog. California's AB 468 requires a 30-day client-provider relationship before documentation is issued, and it applies in Fresno just as it does everywhere else in the state. Start early if you have a lease or move-in date coming up."
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "Can I get an ESA letter online in Oakland?",
+    "answer": "Yes. Oakland and Alameda County residents can be evaluated by telehealth by a California-licensed physician, without visiting an office. If the physician determines you qualify, your letter is issued following AB 468, including the 30-day relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "Do Oakland landlords have to accept ESA letters?",
+    "answer": "In most cases, yes. Oakland landlords, including owners of units covered by the city's rent program, must follow the Fair Housing Act and California's FEHA. With reliable documentation, they must allow your ESA without pet fees unless a narrow exception applies."
+  },
+  {
+    "path": "/locations/oakland/",
+    "question": "How long does it take to get a letter in Oakland?",
+    "answer": "At least 30 days for an emotional support dog. AB 468 requires the provider to establish a client relationship at least 30 days before issuing documentation anywhere in California, including Oakland. Start before your move-in or lease date, and keep your landlord informed while the process is underway."
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "Can I get an ESA letter online in Long Beach?",
+    "answer": "Yes. Long Beach residents can complete a telehealth evaluation with a California-licensed physician from home, with no office visit needed. If you qualify, your letter is issued in line with AB 468, including the 30-day client relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "Do Long Beach landlords have to accept ESA letters?",
+    "answer": "Generally, yes. Long Beach landlords must comply with the Fair Housing Act and California's FEHA. With reliable documentation of your disability-related need, they must allow your ESA as a reasonable accommodation and cannot charge pet rent, fees or deposits for it."
+  },
+  {
+    "path": "/locations/long-beach/",
+    "question": "How long does it take to get a letter in Long Beach?",
+    "answer": "For an emotional support dog, at least 30 days. California's AB 468 requires a 30-day client-provider relationship before documentation is issued, and it applies in Long Beach as everywhere in the state. Plan around your lease dates and start early so your letter is ready in time."
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "Can I get an ESA letter online in Irvine?",
+    "answer": "Yes. Irvine and Orange County residents can be evaluated by telehealth by a California-licensed physician, with no office visit needed. If you qualify, your letter follows AB 468, including the 30-day relationship required before documentation for an emotional support dog can be issued."
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "Do Irvine landlords have to accept ESA letters?",
+    "answer": "In most cases, yes. Irvine landlords and the large apartment communities common in the city must follow the Fair Housing Act and California's FEHA. With reliable documentation, they must allow your ESA without pet fees unless a narrow exception applies."
+  },
+  {
+    "path": "/locations/irvine/",
+    "question": "How long does it take to get a letter in Irvine?",
+    "answer": "Plan on at least 30 days for an emotional support dog. AB 468 requires the provider to establish a client relationship of at least 30 days before issuing documentation, statewide. Start early, especially before a fall move-in, when demand for apartments and student housing peaks."
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "Can I get an ESA letter online in Riverside?",
+    "answer": "Yes. Riverside and Inland Empire residents can complete a telehealth evaluation with a California-licensed physician, without driving to an office. If you qualify, your letter is issued under AB 468, including the 30-day client relationship required for emotional support dogs."
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "Do Riverside landlords have to accept ESA letters?",
+    "answer": "Generally, yes. Riverside landlords are covered by the Fair Housing Act and California's FEHA. When you provide reliable documentation, they must allow your ESA as a reasonable accommodation, even under a no-pets policy, without charging pet rent, fees or deposits, unless a narrow exception applies."
+  },
+  {
+    "path": "/locations/riverside/",
+    "question": "How long does it take to get a letter in Riverside?",
+    "answer": "At least 30 days for an emotional support dog. California's AB 468 requires a client-provider relationship of at least 30 days before documentation is issued, and that applies in Riverside like the rest of the state. Start early if you have a lease signing or move-in date approaching."
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "How long does the process take?",
+    "answer": "For an emotional support dog letter, at least 30 days, because AB 468 requires a 30-day client-provider relationship. The process runs from intake and a telehealth evaluation through follow-up to the letter, issued only if the physician determines you qualify."
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "Do I need to be on camera?",
+    "answer": "[CONFIRM] Describe whether evaluations are by video, audio-only or either, and any exceptions.",
+    "hold": "Business policy: confirm the visit format before publishing."
+  },
+  {
+    "path": "/how-it-works/",
+    "question": "What if I need the letter urgently?",
+    "answer": "For an emotional support dog, California law does not allow the 30-day relationship to be skipped, even in urgent situations. Start as soon as possible and tell your landlord a request is in progress. Avoid any service offering instant letters, which do not comply with AB 468."
+  },
+  {
+    "path": "/how-it-works/the-30-day-ab-468-timeline/",
+    "question": "Can the timeline be shortened?",
+    "answer": "Not for an emotional support dog. AB 468 requires a client-provider relationship of at least 30 days before a California provider issues documentation. If you already have a licensed therapist you have seen for 30 days or more, they may be able to provide a letter sooner."
+  },
+  {
+    "path": "/how-it-works/the-30-day-ab-468-timeline/",
+    "question": "Do I need multiple appointments?",
+    "answer": "Usually, yes. A 30-day relationship typically includes an initial intake and evaluation, a follow-up during the 30 days, and a final check before the letter is issued. This lets the physician complete the clinical evaluation AB 468 requires and confirm your need over time, not from a single conversation."
+  },
+  {
+    "path": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "question": "Do I need to share my full medical history?",
+    "answer": "No. The physician needs enough information to evaluate your mental or emotional health and how it affects your daily life, including current symptoms, treatment and medications. Be honest and complete about what is relevant, but you do not need to provide records for unrelated care."
+  },
+  {
+    "path": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "question": "Is the video visit recorded?",
+    "answer": "[CONFIRM] State whether telehealth visits are recorded and how any records are stored.",
+    "hold": "Business policy: confirm recording practice before publishing."
+  },
+  {
+    "path": "/how-it-works/forms-and-documents-we-provide/",
+    "question": "Will I get a PDF copy?",
+    "answer": "[CONFIRM] Describe how the letter is delivered (for example a signed PDF by email or patient portal) and whether hard copies are available.",
+    "hold": "Business policy: confirm delivery format before publishing."
+  },
+  {
+    "path": "/how-it-works/forms-and-documents-we-provide/",
+    "question": "Can you complete my landlord's form?",
+    "answer": "[CONFIRM] State whether the physician completes landlord or housing office forms, any fee, and turnaround. Note: landlords cannot require a specific form under HUD guidance.",
+    "hold": "Business policy: confirm form-completion service before publishing."
+  },
+  {
+    "path": "/pricing/",
+    "question": "How much does an ESA letter cost?",
+    "answer": "[CONFIRM PRICES] List the ESA evaluation, PSD evaluation and bundle prices and what each includes.",
+    "hold": "Business policy: confirm prices before publishing."
+  },
+  {
+    "path": "/pricing/",
+    "question": "Is the fee refundable?",
+    "answer": "You receive a full refund if you cancel before your first telehealth visit or if the physician determines you do not qualify. If you withdraw during the 30-day period for a dog letter, we refund the portion of the fee for services not yet provided. Once a letter is issued, the fee is not refundable. Our refund policy has the full details."
+  },
+  {
+    "path": "/pricing/",
+    "question": "Do you charge extra for landlord forms?",
+    "answer": "[CONFIRM] State whether landlord form completion costs extra and how much.",
+    "hold": "Business policy: confirm form fees before publishing."
+  },
+  {
+    "path": "/apply/",
+    "question": "Is my information secure?",
+    "answer": "[CONFIRM] Describe the HIPAA-compliant intake and payment platform, encryption, and that health information is never shared with analytics or advertising tools.",
+    "hold": "Business claim: confirm security and HIPAA details before publishing."
+  },
+  {
+    "path": "/apply/",
+    "question": "What if I do not qualify?",
+    "answer": "If the physician determines after your evaluation that you do not have a disability-related need for an animal, no letter is issued. A licensed provider cannot ethically write one without a clinical basis. See our refund policy for how fees are handled in that case."
+  },
+  {
+    "path": "/about/",
+    "question": "Who writes your ESA letters?",
+    "answer": "Evaluations and letters are completed by Dr. Robert Clendenin, MD, a California-licensed physician. He conducts the telehealth evaluation, maintains the client relationship California requires, and issues a letter only when he determines you have a disability-related need. Letters are never issued by non-clinical staff."
+  },
+  {
+    "path": "/about/",
+    "question": "Are you HIPAA compliant?",
+    "answer": "[CONFIRM] Describe HIPAA compliance: covered-entity status, business associate agreements with intake and telehealth vendors, and the Notice of Privacy Practices.",
+    "hold": "Business claim: confirm HIPAA compliance before publishing."
+  },
+  {
+    "path": "/about/dr-robert-clendenin-md/",
+    "question": "Is Dr. Clendenin licensed in California?",
+    "answer": "Yes. Dr. Robert Clendenin, MD holds a California medical license (C 36830) issued by the Medical Board of California. You can confirm its current status yourself on the California DCA License Search.",
+    "hold": "Verify license C 36830 is active on search.dca.ca.gov before publishing (README requirement)."
+  },
+  {
+    "path": "/about/dr-robert-clendenin-md/",
+    "question": "Where can I verify the license?",
+    "answer": "Use the California Department of Consumer Affairs License Search at search.dca.ca.gov. Select the Medical Board of California, then search by Dr. Clendenin's name or license number to see the license status, expiration date and any public record actions. The search is free and open to anyone, including landlords."
+  },
+  {
+    "path": "/about/verify-our-license/",
+    "question": "How do I look up a doctor's license?",
+    "answer": "Go to the California DCA License Search at search.dca.ca.gov, choose the licensing board, such as the Medical Board of California or the Board of Behavioral Sciences, and search by name or license number. Results show the license type, status, expiration and any disciplinary actions."
+  },
+  {
+    "path": "/about/verify-our-license/",
+    "question": "What does an active license status mean?",
+    "answer": "A current, active license means the professional is authorized to practice in California right now. The DCA search also shows the expiration date and any public record actions, such as discipline or probation. An expired, suspended or revoked license means they cannot legally practice."
+  }
+]

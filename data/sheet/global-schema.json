@@ -1,0 +1,136 @@
+[
+  {
+    "entity": "Organization",
+    "where": "Root layout, every page",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://esalettercalifornia.com/#organization",
+      "name": "ESA Letter California",
+      "url": "https://esalettercalifornia.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://esalettercalifornia.com/images/logo.png",
+        "width": 498,
+        "height": 259
+      },
+      "sameAs": [
+        "https://www.instagram.com/esalettercalifornia/",
+        "https://www.linkedin.com/in/robert-clendenin-md-9345a3bb/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "[CONFIRM]",
+        "telephone": "[CONFIRM]",
+        "areaServed": "US-CA",
+        "availableLanguage": "English"
+      }
+    }
+  },
+  {
+    "entity": "WebSite",
+    "where": "Root layout, every page",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://esalettercalifornia.com/#website",
+      "url": "https://esalettercalifornia.com/",
+      "name": "ESA Letter California",
+      "publisher": {
+        "@id": "https://esalettercalifornia.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  },
+  {
+    "entity": "MedicalBusiness",
+    "where": "Root layout; fuller version on /contact/ and /about/",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": [
+        "MedicalBusiness",
+        "LocalBusiness"
+      ],
+      "@id": "https://esalettercalifornia.com/#medicalbusiness",
+      "name": "ESA Letter California",
+      "url": "https://esalettercalifornia.com/",
+      "image": "https://esalettercalifornia.com/images/logo.png",
+      "telephone": "[CONFIRM]",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "495 Witmer St",
+        "addressLocality": "Los Angeles",
+        "addressRegion": "CA",
+        "postalCode": "90017",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.0563,
+        "longitude": -118.268
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "State",
+        "name": "California"
+      },
+      "parentOrganization": {
+        "@id": "https://esalettercalifornia.com/#organization"
+      },
+      "employee": {
+        "@id": "https://esalettercalifornia.com/#dr-robert-clendenin"
+      }
+    }
+  },
+  {
+    "entity": "Person (Physician)",
+    "where": "Root layout; fuller version on bio page; referenced as author/reviewedBy",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@type": [
+        "Person",
+        "Physician"
+      ],
+      "@id": "https://esalettercalifornia.com/#dr-robert-clendenin",
+      "name": "Robert Clendenin, MD",
+      "honorificSuffix": "MD",
+      "jobTitle": "Physician",
+      "url": "https://esalettercalifornia.com/about/dr-robert-clendenin-md/",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "California Medical License",
+        "value": "C 36830 [VERIFY ON DCA]"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "license",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Medical Board of California"
+        }
+      },
+      "worksFor": {
+        "@id": "https://esalettercalifornia.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/robert-clendenin-md-9345a3bb/"
+      ]
+    }
+  }
+]

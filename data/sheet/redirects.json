@@ -1,0 +1,110 @@
+[
+  {
+    "from": "/about-me/",
+    "to": "/about/dr-robert-clendenin-md/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/blog/",
+    "to": "/blog/",
+    "status": 301,
+    "action": "Keep"
+  },
+  {
+    "from": "/cost/",
+    "to": "/pricing/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/emotional-support-animal-letter-los-angeles/",
+    "to": "/locations/los-angeles/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/emotional-support-animal-letter-san-jose/",
+    "to": "/locations/san-jose/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/esa-in-campus-housing/",
+    "to": "/housing/esa-in-college-campus-housing/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/esa-letter-for-housing/",
+    "to": "/housing/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/esa-letter-for-travel-2/",
+    "to": "/travel/esa-air-travel-rules-after-2021/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/what-if-my-accommodation-letter-is-rejected/",
+    "to": "/housing/landlord-rejected-esa-letter/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/faq/",
+    "to": "/faq/",
+    "status": 301,
+    "action": "Keep"
+  },
+  {
+    "from": "/how-i-help-process/",
+    "to": "/how-it-works/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/los-angeles/",
+    "to": "/locations/los-angeles/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/psychiatric-service-dog-in-california/",
+    "to": "/psychiatric-service-dog/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/sacramento/",
+    "to": "/locations/sacramento/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/san-diego/",
+    "to": "/locations/san-diego/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/san-francisco/",
+    "to": "/locations/san-francisco/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/san-jose/",
+    "to": "/locations/san-jose/",
+    "status": 301,
+    "action": "Redirect"
+  },
+  {
+    "from": "/the-difference-between-an-esa-and-a-psd/",
+    "to": "/esa-vs-psd/",
+    "status": 301,
+    "action": "Redirect"
+  }
+]

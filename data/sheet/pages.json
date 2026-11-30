@@ -1,0 +1,4537 @@
+[
+  {
+    "id": "P001",
+    "path": "/",
+    "url": "https://esalettercalifornia.com/",
+    "silo": "Home",
+    "depth": 0,
+    "pageType": "Home",
+    "navLabel": "Home",
+    "parent": null,
+    "breadcrumb": [
+      "Home"
+    ],
+    "childCount": 21,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/page.tsx",
+    "indexable": true,
+    "targetWords": 1400,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "California ESA Letter Online | Licensed Telehealth Doctor",
+      "description": "Get evaluated online by a California-licensed physician. AB 468-compliant ESA and psychiatric service dog letters. See the process and apply today.",
+      "h1": "Legitimate ESA & Psychiatric Service Dog Letters in California",
+      "primaryKeyword": "esa letter california",
+      "secondaryKeywords": [
+        "emotional support animal letter california",
+        "california esa letter online",
+        "psychiatric service dog letter california",
+        "esa doctor california"
+      ],
+      "intent": "Commercial / Navigational",
+      "canonical": "https://esalettercalifornia.com/",
+      "robots": "index,follow",
+      "ogTitle": "California ESA Letter Online | Licensed Telehealth Doctor",
+      "ogDescription": "Get evaluated online by a California-licensed physician. AB 468-compliant ESA and psychiatric service dog letters. See the process and apply today.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/home.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 1,
+      "changefreq": "weekly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "Organization",
+        "MedicalBusiness",
+        "Person (Physician)",
+        "WebSite",
+        "FAQPage"
+      ],
+      "breadcrumbList": false,
+      "faqPage": true,
+      "faqCount": 5,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P002",
+    "path": "/esa-letter/",
+    "url": "https://esalettercalifornia.com/esa-letter/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "ESA Letter",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter"
+    ],
+    "childCount": 10,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/esa-letter/page.tsx",
+    "indexable": true,
+    "targetWords": 2000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letters in California: Laws, Eligibility & Process",
+      "description": "Everything California residents need to know about ESA letters: AB 468 rules, who qualifies, what a valid letter includes and how to get one legally.",
+      "h1": "Emotional Support Animal (ESA) Letters in California",
+      "primaryKeyword": "emotional support animal letter california",
+      "secondaryKeywords": [
+        "emotional support animal letter",
+        "esa letters guide",
+        "esa letter requirements california",
+        "legit esa letter"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/esa-letter/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letters in California: Laws, Eligibility & Process",
+      "ogDescription": "Everything California residents need to know about ESA letters: AB 468 rules, who qualifies, what a valid letter includes and how to get one legally.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 4,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P003",
+    "path": "/esa-letter/california-esa-law-ab-468/",
+    "url": "https://esalettercalifornia.com/esa-letter/california-esa-law-ab-468/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "California ESA Law (AB 468)",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "California ESA Law (AB 468)"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1800,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "California ESA Law Explained: AB 468 Rules for 2026",
+      "description": "A plain-English guide to AB 468 (Health & Safety Code 122318): the 30-day relationship rule, provider requirements and the disclosures California requires.",
+      "h1": "California ESA Law: What AB 468 Requires",
+      "primaryKeyword": "california esa law",
+      "secondaryKeywords": [
+        "ab 468 esa",
+        "california esa letter 30 day rule",
+        "health and safety code 122318",
+        "esa letter requirements california"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/california-esa-law-ab-468/",
+      "robots": "index,follow",
+      "ogTitle": "California ESA Law Explained: AB 468 Rules for 2026",
+      "ogDescription": "A plain-English guide to AB 468 (Health & Safety Code 122318): the 30-day relationship rule, provider requirements and the disclosures California requires.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/california-esa-law-ab-468.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P004",
+    "path": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "url": "https://esalettercalifornia.com/esa-letter/how-to-get-an-esa-letter-in-california/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "How to Get an ESA Letter",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "How to Get an ESA Letter"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1700,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "How to Get an ESA Letter in California (Step by Step)",
+      "description": "Follow the compliant path to an ESA letter in California: choose a licensed provider, complete your evaluation, meet the 30-day rule and receive your letter.",
+      "h1": "How to Get an ESA Letter in California",
+      "primaryKeyword": "how to get an esa letter in california",
+      "secondaryKeywords": [
+        "get esa letter california online",
+        "esa letter process",
+        "esa evaluation california"
+      ],
+      "intent": "Informational / Transactional",
+      "canonical": "https://esalettercalifornia.com/esa-letter/how-to-get-an-esa-letter-in-california/",
+      "robots": "index,follow",
+      "ogTitle": "How to Get an ESA Letter in California (Step by Step)",
+      "ogDescription": "Follow the compliant path to an ESA letter in California: choose a licensed provider, complete your evaluation, meet the 30-day rule and receive your letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/how-to-get-an-esa-letter-in-california.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": true,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P005",
+    "path": "/esa-letter/who-qualifies-for-an-esa/",
+    "url": "https://esalettercalifornia.com/esa-letter/who-qualifies-for-an-esa/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Who Qualifies for an ESA",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "Who Qualifies for an ESA"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Who Qualifies for an ESA in California? Eligibility Guide",
+      "description": "Learn how California clinicians decide ESA eligibility: the disability definition, common qualifying conditions and what the evaluation looks at.",
+      "h1": "Who Qualifies for an Emotional Support Animal in California?",
+      "primaryKeyword": "who qualifies for an esa",
+      "secondaryKeywords": [
+        "esa eligibility california",
+        "esa eligibility requirements",
+        "do i qualify for an esa"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/who-qualifies-for-an-esa/",
+      "robots": "index,follow",
+      "ogTitle": "Who Qualifies for an ESA in California? Eligibility Guide",
+      "ogDescription": "Learn how California clinicians decide ESA eligibility: the disability definition, common qualifying conditions and what the evaluation looks at.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/who-qualifies-for-an-esa.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P006",
+    "path": "/esa-letter/what-an-esa-letter-must-include/",
+    "url": "https://esalettercalifornia.com/esa-letter/what-an-esa-letter-must-include/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "What an ESA Letter Must Include",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "What an ESA Letter Must Include"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "What a Valid California ESA Letter Must Include",
+      "description": "Checklist of the elements a legitimate California ESA letter should contain, from license details to the practitioner's statement and signature.",
+      "h1": "What a Valid ESA Letter Includes in California",
+      "primaryKeyword": "valid esa letter california",
+      "secondaryKeywords": [
+        "esa letter requirements",
+        "what should an esa letter say",
+        "esa letter template california",
+        "legit esa letter"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/what-an-esa-letter-must-include/",
+      "robots": "index,follow",
+      "ogTitle": "What a Valid California ESA Letter Must Include",
+      "ogDescription": "Checklist of the elements a legitimate California ESA letter should contain, from license details to the practitioner's statement and signature.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/what-an-esa-letter-must-include.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P007",
+    "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "url": "https://esalettercalifornia.com/esa-letter/how-to-spot-a-fake-esa-letter/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Spot a Fake ESA Letter",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "Spot a Fake ESA Letter"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "How to Spot a Fake ESA Letter or ESA Scam in California",
+      "description": "Warning signs of ESA letter mills in California: instant approval, no live evaluation, fake registries and missing license numbers. Verify before you pay.",
+      "h1": "How to Spot a Fake ESA Letter and Avoid Scams",
+      "primaryKeyword": "fake esa letter",
+      "secondaryKeywords": [
+        "esa letter scam",
+        "esa letter mill",
+        "how to verify esa letter provider",
+        "is my esa letter legit"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/how-to-spot-a-fake-esa-letter/",
+      "robots": "index,follow",
+      "ogTitle": "How to Spot a Fake ESA Letter or ESA Scam in California",
+      "ogDescription": "Warning signs of ESA letter mills in California: instant approval, no live evaluation, fake registries and missing license numbers. Verify before you pay.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/how-to-spot-a-fake-esa-letter.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P008",
+    "path": "/esa-letter/esa-letter-renewal/",
+    "url": "https://esalettercalifornia.com/esa-letter/esa-letter-renewal/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA Letter Renewal",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "ESA Letter Renewal"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter Renewal in California: When and How to Renew",
+      "description": "Do ESA letters expire in California? Learn when landlords ask for updated letters, how renewals work and what a re-evaluation involves.",
+      "h1": "ESA Letter Renewal in California",
+      "primaryKeyword": "esa letter renewal",
+      "secondaryKeywords": [
+        "do esa letters expire",
+        "renew esa letter california",
+        "esa letter validity"
+      ],
+      "intent": "Informational / Transactional",
+      "canonical": "https://esalettercalifornia.com/esa-letter/esa-letter-renewal/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter Renewal in California: When and How to Renew",
+      "ogDescription": "Do ESA letters expire in California? Learn when landlords ask for updated letters, how renewals work and what a re-evaluation involves.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/esa-letter-renewal.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P009",
+    "path": "/esa-letter/esa-letter-for-dogs/",
+    "url": "https://esalettercalifornia.com/esa-letter/esa-letter-for-dogs/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA Letter for Dogs",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "ESA Letter for Dogs"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1200,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for Dogs in California: Rights & Requirements",
+      "description": "How ESA letters apply to dogs in California housing: breed and size rules, behavior expectations, owner responsibilities and what a letter covers.",
+      "h1": "ESA Letter for Your Dog in California",
+      "primaryKeyword": "esa letter for dog",
+      "secondaryKeywords": [
+        "emotional support dog california",
+        "esa dog housing rights",
+        "esa dog requirements"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/esa-letter/esa-letter-for-dogs/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for Dogs in California: Rights & Requirements",
+      "ogDescription": "How ESA letters apply to dogs in California housing: breed and size rules, behavior expectations, owner responsibilities and what a letter covers.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/esa-letter-for-dogs.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P010",
+    "path": "/esa-letter/esa-letter-for-cats/",
+    "url": "https://esalettercalifornia.com/esa-letter/esa-letter-for-cats/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA Letter for Cats",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "ESA Letter for Cats"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for Cats in California: What Renters Should Know",
+      "description": "Can a cat be an emotional support animal in California? Learn how letters apply to cats, landlord rules and how to document your need.",
+      "h1": "ESA Letter for Your Cat in California",
+      "primaryKeyword": "esa letter for cat",
+      "secondaryKeywords": [
+        "emotional support cat california",
+        "esa cat housing",
+        "can a cat be an esa"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/esa-letter/esa-letter-for-cats/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for Cats in California: What Renters Should Know",
+      "ogDescription": "Can a cat be an emotional support animal in California? Learn how letters apply to cats, landlord rules and how to document your need.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/esa-letter-for-cats.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P011",
+    "path": "/esa-letter/multiple-emotional-support-animals/",
+    "url": "https://esalettercalifornia.com/esa-letter/multiple-emotional-support-animals/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Multiple ESAs",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "Multiple ESAs"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Can You Have More Than One ESA in California?",
+      "description": "Learn when more than one ESA may be reasonable in California housing, how clinicians document the need and how landlords evaluate requests.",
+      "h1": "Multiple Emotional Support Animals in California",
+      "primaryKeyword": "multiple emotional support animals",
+      "secondaryKeywords": [
+        "two esa animals",
+        "more than one esa california",
+        "esa letter for two pets"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/multiple-emotional-support-animals/",
+      "robots": "index,follow",
+      "ogTitle": "Can You Have More Than One ESA in California?",
+      "ogDescription": "Learn when more than one ESA may be reasonable in California housing, how clinicians document the need and how landlords evaluate requests.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/multiple-emotional-support-animals.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P012",
+    "path": "/esa-letter/esa-registration-and-certificate-myths/",
+    "url": "https://esalettercalifornia.com/esa-letter/esa-registration-and-certificate-myths/",
+    "silo": "Silo 1 - ESA Letters",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA Registry & Certificate Myths",
+    "parent": "/esa-letter/",
+    "breadcrumb": [
+      "Home",
+      "ESA Letter",
+      "ESA Registry & Certificate Myths"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/esa-letter/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Registration & Certificates: Myths vs. California Law",
+      "description": "There is no official ESA registry in the U.S. Learn why certificates, vests and ID cards are not legal proof and what California law says about them.",
+      "h1": "ESA Registration, Certificates and ID Cards: The Facts",
+      "primaryKeyword": "esa registration",
+      "secondaryKeywords": [
+        "esa registry",
+        "esa certificate",
+        "esa vest california",
+        "esa id card"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/esa-letter/esa-registration-and-certificate-myths/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Registration & Certificates: Myths vs. California Law",
+      "ogDescription": "There is no official ESA registry in the U.S. Learn why certificates, vests and ID cards are not legal proof and what California law says about them.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-letter/esa-registration-and-certificate-myths.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P013",
+    "path": "/psychiatric-service-dog/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "Service Dog Letter",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter"
+    ],
+    "childCount": 11,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/psychiatric-service-dog/page.tsx",
+    "indexable": true,
+    "targetWords": 2000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Psychiatric Service Dogs in California: Letters & Rights",
+      "description": "Guide to psychiatric service dogs in California: ADA and state law, qualifying disabilities, trained tasks, public access and how to get a PSD letter.",
+      "h1": "Psychiatric Service Dogs (PSDs) in California",
+      "primaryKeyword": "psychiatric service dog california",
+      "secondaryKeywords": [
+        "psd letter california",
+        "psychiatric service dog letter",
+        "service dog for mental health california",
+        "psd requirements"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/",
+      "robots": "index,follow",
+      "ogTitle": "Psychiatric Service Dogs in California: Letters & Rights",
+      "ogDescription": "Guide to psychiatric service dogs in California: ADA and state law, qualifying disabilities, trained tasks, public access and how to get a PSD letter.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P014",
+    "path": "/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/ada-and-california-service-dog-law/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ADA & California Service Dog Law",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "ADA & California Service Dog Law"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1700,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog Laws in California: ADA, Civil Code & Rights",
+      "description": "Understand how the ADA, California Civil Code and fair housing laws protect psychiatric service dog handlers, and where the protections end.",
+      "h1": "ADA and California Law for Psychiatric Service Dogs",
+      "primaryKeyword": "california service dog laws",
+      "secondaryKeywords": [
+        "ada service animal definition",
+        "psychiatric service dog law",
+        "civil code 54.1 service dog"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/ada-and-california-service-dog-law/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog Laws in California: ADA, Civil Code & Rights",
+      "ogDescription": "Understand how the ADA, California Civil Code and fair housing laws protect psychiatric service dog handlers, and where the protections end.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/ada-and-california-service-dog-law.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P015",
+    "path": "/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/how-to-get-a-psd-letter/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "How to Get a PSD Letter",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "How to Get a PSD Letter"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1600,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "How to Get a Psychiatric Service Dog Letter in California",
+      "description": "Step-by-step guide to a PSD letter in California: eligibility, what the evaluation covers and how the letter supports your handler rights.",
+      "h1": "How to Get a Psychiatric Service Dog Letter",
+      "primaryKeyword": "psychiatric service dog letter",
+      "secondaryKeywords": [
+        "how to get a psd letter",
+        "psd evaluation california",
+        "service dog letter online"
+      ],
+      "intent": "Informational / Transactional",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/how-to-get-a-psd-letter/",
+      "robots": "index,follow",
+      "ogTitle": "How to Get a Psychiatric Service Dog Letter in California",
+      "ogDescription": "Step-by-step guide to a PSD letter in California: eligibility, what the evaluation covers and how the letter supports your handler rights.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/how-to-get-a-psd-letter.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": true,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P016",
+    "path": "/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Qualifying Disabilities",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Qualifying Disabilities"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Psychiatric Disabilities That May Qualify for a Service Dog",
+      "description": "Which psychiatric conditions may qualify for a service dog under the ADA? Learn how substantial limitation and task linkage are evaluated.",
+      "h1": "Psychiatric Disabilities That May Qualify for a Service Dog",
+      "primaryKeyword": "psychiatric disabilities service dog",
+      "secondaryKeywords": [
+        "mental illness service dog",
+        "conditions that qualify for psychiatric service dog",
+        "psd eligibility"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/qualifying-psychiatric-disabilities/",
+      "robots": "index,follow",
+      "ogTitle": "Psychiatric Disabilities That May Qualify for a Service Dog",
+      "ogDescription": "Which psychiatric conditions may qualify for a service dog under the ADA? Learn how substantial limitation and task linkage are evaluated.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/qualifying-psychiatric-disabilities.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P017",
+    "path": "/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "PSD Tasks",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "PSD Tasks"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1400,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Psychiatric Service Dog Tasks: Examples That Qualify",
+      "description": "Examples of trained tasks for psychiatric service dogs, from interrupting panic to medication reminders, and why comfort alone is not a task.",
+      "h1": "Tasks a Psychiatric Service Dog Can Perform",
+      "primaryKeyword": "psychiatric service dog tasks",
+      "secondaryKeywords": [
+        "service dog tasks for anxiety",
+        "ptsd service dog tasks",
+        "service dog task examples"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/",
+      "robots": "index,follow",
+      "ogTitle": "Psychiatric Service Dog Tasks: Examples That Qualify",
+      "ogDescription": "Examples of trained tasks for psychiatric service dogs, from interrupting panic to medication reminders, and why comfort alone is not a task.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P018",
+    "path": "/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "PSD Training",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "PSD Training"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Psychiatric Service Dog Training: Rules & Skills",
+      "description": "What training does a psychiatric service dog need? Owner-training, program-training, public access behavior standards and common mistakes.",
+      "h1": "Training a Psychiatric Service Dog",
+      "primaryKeyword": "psychiatric service dog training",
+      "secondaryKeywords": [
+        "owner trained service dog california",
+        "service dog public access test",
+        "how to train a psychiatric service dog"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/training-a-psychiatric-service-dog/",
+      "robots": "index,follow",
+      "ogTitle": "Psychiatric Service Dog Training: Rules & Skills",
+      "ogDescription": "What training does a psychiatric service dog need? Owner-training, program-training, public access behavior standards and common mistakes.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/training-a-psychiatric-service-dog.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P019",
+    "path": "/psychiatric-service-dog/public-access-rights-california/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/public-access-rights-california/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Public Access Rights",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Public Access Rights"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog Public Access Rights in California",
+      "description": "Where psychiatric service dogs may go in California, the two questions businesses can ask and your rights if you are denied entry.",
+      "h1": "Public Access Rights for Service Dog Handlers in California",
+      "primaryKeyword": "service dog public access california",
+      "secondaryKeywords": [
+        "can service dogs go in restaurants california",
+        "what can businesses ask about a service dog",
+        "service dog denied entry"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/public-access-rights-california/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog Public Access Rights in California",
+      "ogDescription": "Where psychiatric service dogs may go in California, the two questions businesses can ask and your rights if you are denied entry.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/public-access-rights-california.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P020",
+    "path": "/psychiatric-service-dog/service-dog-for-anxiety/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-anxiety/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "Service Dog for Anxiety",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Service Dog for Anxiety"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog for Anxiety in California | PSD Eligibility",
+      "description": "How psychiatric service dogs assist people with Anxiety, the tasks involved and how to start a PSD evaluation in California.",
+      "h1": "Psychiatric Service Dog for Anxiety in California",
+      "primaryKeyword": "service dog for anxiety",
+      "secondaryKeywords": [
+        "psychiatric service dog for anxiety",
+        "anxiety service dog tasks",
+        "anxiety service dog letter"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-anxiety/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog for Anxiety in California | PSD Eligibility",
+      "ogDescription": "How psychiatric service dogs assist people with Anxiety, the tasks involved and how to start a PSD evaluation in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/service-dog-for-anxiety.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P021",
+    "path": "/psychiatric-service-dog/service-dog-for-ptsd/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-ptsd/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "Service Dog for PTSD",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Service Dog for PTSD"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog for PTSD in California | PSD Eligibility",
+      "description": "How psychiatric service dogs assist people with PTSD, the tasks involved and how to start a PSD evaluation in California.",
+      "h1": "Psychiatric Service Dog for PTSD in California",
+      "primaryKeyword": "service dog for ptsd",
+      "secondaryKeywords": [
+        "psychiatric service dog for ptsd",
+        "ptsd service dog tasks",
+        "ptsd service dog letter"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-ptsd/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog for PTSD in California | PSD Eligibility",
+      "ogDescription": "How psychiatric service dogs assist people with PTSD, the tasks involved and how to start a PSD evaluation in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/service-dog-for-ptsd.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P022",
+    "path": "/psychiatric-service-dog/service-dog-for-depression/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-depression/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "Service Dog for Depression",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Service Dog for Depression"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog for Depression in California | PSD Eligibility",
+      "description": "How psychiatric service dogs assist people with Depression, the tasks involved and how to start a PSD evaluation in California.",
+      "h1": "Psychiatric Service Dog for Depression in California",
+      "primaryKeyword": "service dog for depression",
+      "secondaryKeywords": [
+        "psychiatric service dog for depression",
+        "depression service dog tasks",
+        "depression service dog letter"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-for-depression/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog for Depression in California | PSD Eligibility",
+      "ogDescription": "How psychiatric service dogs assist people with Depression, the tasks involved and how to start a PSD evaluation in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/service-dog-for-depression.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P023",
+    "path": "/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Certification & ID Myths",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "Certification & ID Myths"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog Certification & Registry Myths in California",
+      "description": "No certification or registry is required for a service dog under the ADA. Learn what vests and IDs do (and do not) mean in California.",
+      "h1": "Service Dog Certification, Registries and ID: What Is Real",
+      "primaryKeyword": "service dog certification",
+      "secondaryKeywords": [
+        "service dog registry",
+        "do service dogs need certification",
+        "service dog id card"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/service-dog-certification-and-id-myths/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog Certification & Registry Myths in California",
+      "ogDescription": "No certification or registry is required for a service dog under the ADA. Learn what vests and IDs do (and do not) mean in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/service-dog-certification-and-id-myths.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P024",
+    "path": "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "url": "https://esalettercalifornia.com/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+    "silo": "Silo 2 - Psychiatric Service Dogs",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "What Businesses Can Ask",
+    "parent": "/psychiatric-service-dog/",
+    "breadcrumb": [
+      "Home",
+      "Service Dog Letter",
+      "What Businesses Can Ask"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/psychiatric-service-dog/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "What Can Businesses Ask About a Service Dog? (California)",
+      "description": "Learn the two questions businesses may ask about a service dog, and what landlords and employers may request in California.",
+      "h1": "What Businesses and Landlords Can Ask Service Dog Handlers",
+      "primaryKeyword": "what can you ask about a service dog",
+      "secondaryKeywords": [
+        "service dog questions allowed",
+        "can a landlord ask for service dog proof"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/",
+      "robots": "index,follow",
+      "ogTitle": "What Can Businesses Ask About a Service Dog? (California)",
+      "ogDescription": "Learn the two questions businesses may ask about a service dog, and what landlords and employers may request in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P025",
+    "path": "/esa-vs-psd/",
+    "url": "https://esalettercalifornia.com/esa-vs-psd/",
+    "silo": "Bridge page",
+    "depth": 1,
+    "pageType": "Comparison",
+    "navLabel": "ESA vs Service Dog",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "ESA vs Service Dog"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/esa-vs-psd/page.tsx",
+    "indexable": true,
+    "targetWords": 1600,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA vs Psychiatric Service Dog: Key Differences (CA)",
+      "description": "Compare ESAs and psychiatric service dogs: training, legal protection, housing, public access and travel. Find which fits your situation in California.",
+      "h1": "Emotional Support Animal vs Psychiatric Service Dog",
+      "primaryKeyword": "esa vs service dog",
+      "secondaryKeywords": [
+        "difference between esa and psychiatric service dog",
+        "esa vs psd",
+        "emotional support animal vs service animal"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/esa-vs-psd/",
+      "robots": "index,follow",
+      "ogTitle": "ESA vs Psychiatric Service Dog: Key Differences (CA)",
+      "ogDescription": "Compare ESAs and psychiatric service dogs: training, legal protection, housing, public access and travel. Find which fits your situation in California.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/esa-vs-psd.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P026",
+    "path": "/qualifying-conditions/",
+    "url": "https://esalettercalifornia.com/qualifying-conditions/",
+    "silo": "Silo 3 - Qualifying Conditions",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "Qualifying Conditions",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Qualifying Conditions"
+    ],
+    "childCount": 4,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/qualifying-conditions/page.tsx",
+    "indexable": true,
+    "targetWords": 1800,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Conditions That May Qualify for an ESA in California",
+      "description": "Which mental health conditions may qualify for an ESA in California? See how clinicians evaluate eligibility and explore guides by condition.",
+      "h1": "Qualifying Conditions for an Emotional Support Animal in California",
+      "primaryKeyword": "conditions that qualify for an esa",
+      "secondaryKeywords": [
+        "qualifying conditions for esa california",
+        "mental health conditions esa",
+        "esa letter by condition",
+        "disabilities that qualify for an esa"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/qualifying-conditions/",
+      "robots": "index,follow",
+      "ogTitle": "Conditions That May Qualify for an ESA in California",
+      "ogDescription": "Which mental health conditions may qualify for an ESA in California? See how clinicians evaluate eligibility and explore guides by condition.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/qualifying-conditions.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 4,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P027",
+    "path": "/qualifying-conditions/esa-letter-for-anxiety/",
+    "url": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-anxiety/",
+    "silo": "Silo 3 - Qualifying Conditions",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "ESA Letter for Anxiety",
+    "parent": "/qualifying-conditions/",
+    "breadcrumb": [
+      "Home",
+      "Qualifying Conditions",
+      "ESA Letter for Anxiety"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/qualifying-conditions/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for anxiety in California | Eligibility",
+      "description": "How an emotional support animal can help with anxiety, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "h1": "Emotional Support Animal Letter for anxiety in California",
+      "primaryKeyword": "esa letter for anxiety",
+      "secondaryKeywords": [
+        "emotional support animal for anxiety",
+        "anxiety esa california",
+        "can i get an esa for anxiety"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-anxiety/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for anxiety in California | Eligibility",
+      "ogDescription": "How an emotional support animal can help with anxiety, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/qualifying-conditions/esa-letter-for-anxiety.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P028",
+    "path": "/qualifying-conditions/esa-letter-for-depression/",
+    "url": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-depression/",
+    "silo": "Silo 3 - Qualifying Conditions",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "ESA Letter for Depression",
+    "parent": "/qualifying-conditions/",
+    "breadcrumb": [
+      "Home",
+      "Qualifying Conditions",
+      "ESA Letter for Depression"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/qualifying-conditions/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for depression in California | Eligibility",
+      "description": "How an emotional support animal can help with depression, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "h1": "Emotional Support Animal Letter for depression in California",
+      "primaryKeyword": "esa letter for depression",
+      "secondaryKeywords": [
+        "emotional support animal for depression",
+        "depression esa california",
+        "can i get an esa for depression"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-depression/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for depression in California | Eligibility",
+      "ogDescription": "How an emotional support animal can help with depression, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/qualifying-conditions/esa-letter-for-depression.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P029",
+    "path": "/qualifying-conditions/esa-letter-for-ptsd/",
+    "url": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-ptsd/",
+    "silo": "Silo 3 - Qualifying Conditions",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "ESA Letter for PTSD",
+    "parent": "/qualifying-conditions/",
+    "breadcrumb": [
+      "Home",
+      "Qualifying Conditions",
+      "ESA Letter for PTSD"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/qualifying-conditions/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for PTSD in California | Eligibility",
+      "description": "How an emotional support animal can help with PTSD, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "h1": "Emotional Support Animal Letter for PTSD in California",
+      "primaryKeyword": "esa letter for ptsd",
+      "secondaryKeywords": [
+        "emotional support animal for ptsd",
+        "ptsd esa california",
+        "can i get an esa for ptsd"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-ptsd/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for PTSD in California | Eligibility",
+      "ogDescription": "How an emotional support animal can help with PTSD, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/qualifying-conditions/esa-letter-for-ptsd.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P030",
+    "path": "/qualifying-conditions/esa-letter-for-adhd/",
+    "url": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-adhd/",
+    "silo": "Silo 3 - Qualifying Conditions",
+    "depth": 2,
+    "pageType": "Condition",
+    "navLabel": "ESA Letter for ADHD",
+    "parent": "/qualifying-conditions/",
+    "breadcrumb": [
+      "Home",
+      "Qualifying Conditions",
+      "ESA Letter for ADHD"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/qualifying-conditions/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter for ADHD in California | Eligibility",
+      "description": "How an emotional support animal can help with ADHD, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "h1": "Emotional Support Animal Letter for ADHD in California",
+      "primaryKeyword": "esa letter for adhd",
+      "secondaryKeywords": [
+        "emotional support animal for adhd",
+        "adhd esa california",
+        "can i get an esa for adhd"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/qualifying-conditions/esa-letter-for-adhd/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter for ADHD in California | Eligibility",
+      "ogDescription": "How an emotional support animal can help with ADHD, how California clinicians evaluate eligibility and how to request a compliant ESA letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/qualifying-conditions/esa-letter-for-adhd.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "MedicalCondition (about)",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P031",
+    "path": "/housing/",
+    "url": "https://esalettercalifornia.com/housing/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "Housing Rights",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights"
+    ],
+    "childCount": 10,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/housing/page.tsx",
+    "indexable": true,
+    "targetWords": 1900,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA & Service Dog Housing Rights in California",
+      "description": "Your rights to live with an ESA or service dog in California: FHA, FEHA, reasonable accommodation requests, fees, denials and campus housing.",
+      "h1": "ESA and Service Dog Housing Rights in California",
+      "primaryKeyword": "esa housing rights california",
+      "secondaryKeywords": [
+        "emotional support animal housing california",
+        "esa no pet apartment",
+        "esa landlord rights"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/housing/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & Service Dog Housing Rights in California",
+      "ogDescription": "Your rights to live with an ESA or service dog in California: FHA, FEHA, reasonable accommodation requests, fees, denials and campus housing.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/housing.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "WebPage",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P032",
+    "path": "/housing/fair-housing-act-and-esa-rights/",
+    "url": "https://esalettercalifornia.com/housing/fair-housing-act-and-esa-rights/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Fair Housing Act & ESAs",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Fair Housing Act & ESAs"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Fair Housing Act & ESAs: Your Federal Rights Explained",
+      "description": "How the federal Fair Housing Act protects tenants with ESAs, HUD guidance on assistance animals and the limits of those protections.",
+      "h1": "The Fair Housing Act and Emotional Support Animals",
+      "primaryKeyword": "fair housing act emotional support animal",
+      "secondaryKeywords": [
+        "fha esa rules",
+        "hud assistance animal guidance",
+        "fair housing esa no pets"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/fair-housing-act-and-esa-rights/",
+      "robots": "index,follow",
+      "ogTitle": "Fair Housing Act & ESAs: Your Federal Rights Explained",
+      "ogDescription": "How the federal Fair Housing Act protects tenants with ESAs, HUD guidance on assistance animals and the limits of those protections.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/fair-housing-act-and-esa-rights.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P033",
+    "path": "/housing/california-feha-and-emotional-support-animals/",
+    "url": "https://esalettercalifornia.com/housing/california-feha-and-emotional-support-animals/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "California FEHA & ESAs",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "California FEHA & ESAs"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "California FEHA & ESAs: State Housing Protections",
+      "description": "How California's Fair Employment and Housing Act and the Civil Rights Department treat ESAs and service animals in rental housing.",
+      "h1": "California FEHA and Emotional Support Animals",
+      "primaryKeyword": "california feha emotional support animal",
+      "secondaryKeywords": [
+        "california fair housing esa",
+        "crd esa housing",
+        "2 ccr 12005 support animal"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/california-feha-and-emotional-support-animals/",
+      "robots": "index,follow",
+      "ogTitle": "California FEHA & ESAs: State Housing Protections",
+      "ogDescription": "How California's Fair Employment and Housing Act and the Civil Rights Department treat ESAs and service animals in rental housing.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/california-feha-and-emotional-support-animals.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P034",
+    "path": "/housing/reasonable-accommodation-request-letter/",
+    "url": "https://esalettercalifornia.com/housing/reasonable-accommodation-request-letter/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Reasonable Accommodation Request",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Reasonable Accommodation Request"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "How to Request a Reasonable Accommodation for an ESA",
+      "description": "Step-by-step guide and sample wording to request a reasonable accommodation for an ESA or service dog from your California landlord.",
+      "h1": "How to Make a Reasonable Accommodation Request for Your ESA",
+      "primaryKeyword": "reasonable accommodation request esa",
+      "secondaryKeywords": [
+        "esa accommodation request letter",
+        "esa request to landlord sample",
+        "reasonable accommodation form california"
+      ],
+      "intent": "Informational / Transactional",
+      "canonical": "https://esalettercalifornia.com/housing/reasonable-accommodation-request-letter/",
+      "robots": "index,follow",
+      "ogTitle": "How to Request a Reasonable Accommodation for an ESA",
+      "ogDescription": "Step-by-step guide and sample wording to request a reasonable accommodation for an ESA or service dog from your California landlord.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/reasonable-accommodation-request-letter.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": true,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P035",
+    "path": "/housing/esa-pet-rent-deposits-and-fees/",
+    "url": "https://esalettercalifornia.com/housing/esa-pet-rent-deposits-and-fees/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Pet Rent, Deposits & Fees",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Pet Rent, Deposits & Fees"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1200,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Pet Rent, Deposits & Fees in California Rentals",
+      "description": "Assistance animals are not pets under fair housing law. Learn what landlords can and cannot charge and when damage costs can be recovered.",
+      "h1": "Can Landlords Charge ESA Pet Rent, Deposits or Fees in California?",
+      "primaryKeyword": "esa pet fees california",
+      "secondaryKeywords": [
+        "esa pet deposit",
+        "can landlord charge pet rent for esa",
+        "esa damage deposit"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/esa-pet-rent-deposits-and-fees/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Pet Rent, Deposits & Fees in California Rentals",
+      "ogDescription": "Assistance animals are not pets under fair housing law. Learn what landlords can and cannot charge and when damage costs can be recovered.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/esa-pet-rent-deposits-and-fees.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P036",
+    "path": "/housing/landlord-rejected-esa-letter/",
+    "url": "https://esalettercalifornia.com/housing/landlord-rejected-esa-letter/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Landlord Rejected My ESA Letter",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Landlord Rejected My ESA Letter"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Landlord Rejected Your ESA Letter? What to Do in CA",
+      "description": "A step-by-step response plan if a California landlord denies or questions your ESA letter, including when to escalate to the CRD or HUD.",
+      "h1": "What to Do If Your Landlord Rejects Your ESA Letter",
+      "primaryKeyword": "landlord rejected esa letter",
+      "secondaryKeywords": [
+        "landlord denied esa",
+        "esa letter not accepted",
+        "esa denial california"
+      ],
+      "intent": "Informational / Transactional",
+      "canonical": "https://esalettercalifornia.com/housing/landlord-rejected-esa-letter/",
+      "robots": "index,follow",
+      "ogTitle": "Landlord Rejected Your ESA Letter? What to Do in CA",
+      "ogDescription": "A step-by-step response plan if a California landlord denies or questions your ESA letter, including when to escalate to the CRD or HUD.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/landlord-rejected-esa-letter.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P037",
+    "path": "/housing/esa-in-college-campus-housing/",
+    "url": "https://esalettercalifornia.com/housing/esa-in-college-campus-housing/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA in Campus Housing",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "ESA in Campus Housing"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA in California College Housing: UC, CSU & Private",
+      "description": "How to request an ESA in California university housing: disability services process, documentation, deadlines and common denials.",
+      "h1": "Emotional Support Animals in California Campus Housing",
+      "primaryKeyword": "esa in college dorm california",
+      "secondaryKeywords": [
+        "esa campus housing",
+        "esa uc csu dorm",
+        "university emotional support animal policy"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/esa-in-college-campus-housing/",
+      "robots": "index,follow",
+      "ogTitle": "ESA in California College Housing: UC, CSU & Private",
+      "ogDescription": "How to request an ESA in California university housing: disability services process, documentation, deadlines and common denials.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/esa-in-college-campus-housing.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P038",
+    "path": "/housing/esa-in-hoa-and-condo-communities/",
+    "url": "https://esalettercalifornia.com/housing/esa-in-hoa-and-condo-communities/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA in HOAs & Condos",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "ESA in HOAs & Condos"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1200,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA in an HOA or Condo in California: Your Rights",
+      "description": "HOA bylaws vs fair housing law: when an ESA can live in a California condo or HOA community and how to submit a request.",
+      "h1": "ESAs in HOA and Condominium Communities in California",
+      "primaryKeyword": "esa hoa california",
+      "secondaryKeywords": [
+        "esa condo rules",
+        "hoa deny esa",
+        "emotional support animal condo california"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/esa-in-hoa-and-condo-communities/",
+      "robots": "index,follow",
+      "ogTitle": "ESA in an HOA or Condo in California: Your Rights",
+      "ogDescription": "HOA bylaws vs fair housing law: when an ESA can live in a California condo or HOA community and how to submit a request.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/esa-in-hoa-and-condo-communities.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P039",
+    "path": "/housing/breed-and-weight-restrictions/",
+    "url": "https://esalettercalifornia.com/housing/breed-and-weight-restrictions/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Breed & Weight Restrictions",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Breed & Weight Restrictions"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Breed & Weight Restrictions: What Landlords Can Do",
+      "description": "Learn why breed and weight limits generally do not apply to assistance animals and when an individualized assessment is allowed.",
+      "h1": "ESA Breed and Weight Restrictions in California Housing",
+      "primaryKeyword": "esa breed restrictions",
+      "secondaryKeywords": [
+        "esa weight limit",
+        "pit bull esa california",
+        "breed restriction emotional support animal"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/breed-and-weight-restrictions/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Breed & Weight Restrictions: What Landlords Can Do",
+      "ogDescription": "Learn why breed and weight limits generally do not apply to assistance animals and when an individualized assessment is allowed.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/breed-and-weight-restrictions.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "MedicalWebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P040",
+    "path": "/housing/landlord-guide-to-esa-requests/",
+    "url": "https://esalettercalifornia.com/housing/landlord-guide-to-esa-requests/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Landlord Guide",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "Landlord Guide"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Verify a letter",
+    "seo": {
+      "title": "Landlord Guide to ESA Requests & Letters in California",
+      "description": "How California landlords and property managers can evaluate ESA letters lawfully: AB 468 checklist, permitted questions and documentation to avoid.",
+      "h1": "A Landlord's Guide to ESA and Service Dog Requests",
+      "primaryKeyword": "landlord esa guide california",
+      "secondaryKeywords": [
+        "verify esa letter",
+        "landlord esa requirements",
+        "property manager esa policy"
+      ],
+      "intent": "Informational (secondary audience)",
+      "canonical": "https://esalettercalifornia.com/housing/landlord-guide-to-esa-requests/",
+      "robots": "index,follow",
+      "ogTitle": "Landlord Guide to ESA Requests & Letters in California",
+      "ogDescription": "How California landlords and property managers can evaluate ESA letters lawfully: AB 468 checklist, permitted questions and documentation to avoid.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/landlord-guide-to-esa-requests.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P041",
+    "path": "/housing/filing-a-housing-discrimination-complaint/",
+    "url": "https://esalettercalifornia.com/housing/filing-a-housing-discrimination-complaint/",
+    "silo": "Silo 4 - Housing Rights",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "File a Housing Complaint",
+    "parent": "/housing/",
+    "breadcrumb": [
+      "Home",
+      "Housing Rights",
+      "File a Housing Complaint"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/housing/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1200,
+    "primaryCta": "Contact",
+    "seo": {
+      "title": "File a Housing Discrimination Complaint (CRD & HUD)",
+      "description": "How to file with the California Civil Rights Department and HUD if you were denied an ESA or service dog accommodation. Deadlines and documents.",
+      "h1": "How to File a Housing Discrimination Complaint in California",
+      "primaryKeyword": "esa housing discrimination complaint",
+      "secondaryKeywords": [
+        "file complaint crd esa",
+        "hud complaint esa denial",
+        "california civil rights department housing complaint"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/housing/filing-a-housing-discrimination-complaint/",
+      "robots": "index,follow",
+      "ogTitle": "File a Housing Discrimination Complaint (CRD & HUD)",
+      "ogDescription": "How to file with the California Civil Rights Department and HUD if you were denied an ESA or service dog accommodation. Deadlines and documents.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/housing/filing-a-housing-discrimination-complaint.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P042",
+    "path": "/travel/",
+    "url": "https://esalettercalifornia.com/travel/",
+    "silo": "Silo 5 - Travel",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "Travel",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Travel"
+    ],
+    "childCount": 6,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/travel/page.tsx",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Traveling With an ESA or Service Dog: California Guide",
+      "description": "What changed for ESAs on airlines, what psychiatric service dog handlers must file, and how to stay legal at hotels, rentals and on public transit.",
+      "h1": "Traveling With an ESA or Psychiatric Service Dog",
+      "primaryKeyword": "traveling with esa",
+      "secondaryKeywords": [
+        "esa air travel rules",
+        "psychiatric service dog flying",
+        "esa hotel rules"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/",
+      "robots": "index,follow",
+      "ogTitle": "Traveling With an ESA or Service Dog: California Guide",
+      "ogDescription": "What changed for ESAs on airlines, what psychiatric service dog handlers must file, and how to stay legal at hotels, rentals and on public transit.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/travel.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "WebPage",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P043",
+    "path": "/travel/esa-air-travel-rules-after-2021/",
+    "url": "https://esalettercalifornia.com/travel/esa-air-travel-rules-after-2021/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "ESA Air Travel Rules",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "ESA Air Travel Rules"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1300,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Can You Fly With an ESA? Airline Rules Since 2021",
+      "description": "DOT rules now treat ESAs as pets on flights. Learn the change, airline pet policies and what remains protected for psychiatric service dogs.",
+      "h1": "Flying With an Emotional Support Animal: Current Airline Rules",
+      "primaryKeyword": "flying with emotional support animal",
+      "secondaryKeywords": [
+        "airline esa policy",
+        "dot esa rule 2021",
+        "esa airline letter"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/esa-air-travel-rules-after-2021/",
+      "robots": "index,follow",
+      "ogTitle": "Can You Fly With an ESA? Airline Rules Since 2021",
+      "ogDescription": "DOT rules now treat ESAs as pets on flights. Learn the change, airline pet policies and what remains protected for psychiatric service dogs.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/esa-air-travel-rules-after-2021.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P044",
+    "path": "/travel/psychiatric-service-dog-air-travel/",
+    "url": "https://esalettercalifornia.com/travel/psychiatric-service-dog-air-travel/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "PSD Air Travel",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "PSD Air Travel"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1400,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Flying With a Psychiatric Service Dog: DOT Rules",
+      "description": "Understand DOT rules for psychiatric service dogs on U.S. flights: required forms, advance notice, seating, behavior and international limits.",
+      "h1": "Flying With a Psychiatric Service Dog",
+      "primaryKeyword": "flying with a psychiatric service dog",
+      "secondaryKeywords": [
+        "psychiatric service dog airline rules",
+        "service dog flight requirements",
+        "dot service dog form"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/psychiatric-service-dog-air-travel/",
+      "robots": "index,follow",
+      "ogTitle": "Flying With a Psychiatric Service Dog: DOT Rules",
+      "ogDescription": "Understand DOT rules for psychiatric service dogs on U.S. flights: required forms, advance notice, seating, behavior and international limits.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/psychiatric-service-dog-air-travel.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P045",
+    "path": "/travel/dot-service-animal-air-transportation-form/",
+    "url": "https://esalettercalifornia.com/travel/dot-service-animal-air-transportation-form/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "DOT Service Animal Form",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "DOT Service Animal Form"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "DOT Service Animal Air Transportation Form Explained",
+      "description": "How the U.S. DOT Service Animal Air Transportation Form works, who completes it, when to submit it and how it relates to a PSD letter.",
+      "h1": "DOT Service Animal Air Transportation Form: How It Works",
+      "primaryKeyword": "dot service animal form",
+      "secondaryKeywords": [
+        "service animal air transportation form",
+        "dot form service dog",
+        "airline service dog form"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/dot-service-animal-air-transportation-form/",
+      "robots": "index,follow",
+      "ogTitle": "DOT Service Animal Air Transportation Form Explained",
+      "ogDescription": "How the U.S. DOT Service Animal Air Transportation Form works, who completes it, when to submit it and how it relates to a PSD letter.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/dot-service-animal-air-transportation-form.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P046",
+    "path": "/travel/esa-hotels-and-short-term-rentals/",
+    "url": "https://esalettercalifornia.com/travel/esa-hotels-and-short-term-rentals/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Hotels & Rentals",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "Hotels & Rentals"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA at Hotels & Airbnb Rentals in California",
+      "description": "Learn what hotels and vacation rentals in California must allow for service dogs and what they may charge or refuse for ESAs.",
+      "h1": "Staying at Hotels and Short-Term Rentals With an ESA or Service Dog",
+      "primaryKeyword": "esa hotel california",
+      "secondaryKeywords": [
+        "esa airbnb",
+        "emotional support animal hotel",
+        "service dog hotel rules california"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/esa-hotels-and-short-term-rentals/",
+      "robots": "index,follow",
+      "ogTitle": "ESA at Hotels & Airbnb Rentals in California",
+      "ogDescription": "Learn what hotels and vacation rentals in California must allow for service dogs and what they may charge or refuse for ESAs.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/esa-hotels-and-short-term-rentals.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P047",
+    "path": "/travel/esa-public-transit-and-rideshare-california/",
+    "url": "https://esalettercalifornia.com/travel/esa-public-transit-and-rideshare-california/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Transit & Rideshare",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "Transit & Rideshare"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA & Service Dogs on Transit & Rideshare in California",
+      "description": "Rules for bringing an ESA or psychiatric service dog on California buses, trains, rideshare and taxis, and what to do if refused.",
+      "h1": "ESAs and Service Dogs on Public Transit and Rideshare",
+      "primaryKeyword": "service dog on public transit california",
+      "secondaryKeywords": [
+        "esa amtrak",
+        "esa rideshare",
+        "esa bart muni"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/esa-public-transit-and-rideshare-california/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & Service Dogs on Transit & Rideshare in California",
+      "ogDescription": "Rules for bringing an ESA or psychiatric service dog on California buses, trains, rideshare and taxis, and what to do if refused.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/esa-public-transit-and-rideshare-california.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P048",
+    "path": "/travel/service-dog-travel-checklist/",
+    "url": "https://esalettercalifornia.com/travel/service-dog-travel-checklist/",
+    "silo": "Silo 5 - Travel",
+    "depth": 2,
+    "pageType": "Article",
+    "navLabel": "Service Dog Travel Checklist",
+    "parent": "/travel/",
+    "breadcrumb": [
+      "Home",
+      "Travel",
+      "Service Dog Travel Checklist"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/travel/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 900,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "Service Dog & ESA Travel Checklist (Printable)",
+      "description": "A practical checklist for trips with a psychiatric service dog or ESA: documents, health records, relief plans, packing and etiquette.",
+      "h1": "Travel Checklist for Service Dog and ESA Owners",
+      "primaryKeyword": "service dog travel checklist",
+      "secondaryKeywords": [
+        "esa travel checklist",
+        "traveling with a service dog tips"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/travel/service-dog-travel-checklist/",
+      "robots": "index,follow",
+      "ogTitle": "Service Dog & ESA Travel Checklist (Printable)",
+      "ogDescription": "A practical checklist for trips with a psychiatric service dog or ESA: documents, health records, relief plans, packing and etiquette.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/travel/service-dog-travel-checklist.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "MedicalWebPage",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": "Yes"
+    }
+  },
+  {
+    "id": "P049",
+    "path": "/locations/",
+    "url": "https://esalettercalifornia.com/locations/",
+    "silo": "Silo 6 - Locations",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "Locations",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Locations"
+    ],
+    "childCount": 10,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/locations/page.tsx",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA & PSD Letters Across California | Cities We Serve",
+      "description": "Online ESA and psychiatric service dog evaluations for residents across California, with local housing context for major cities.",
+      "h1": "ESA and Psychiatric Service Dog Evaluations Across California",
+      "primaryKeyword": "esa letter california cities",
+      "secondaryKeywords": [
+        "online esa letter near me",
+        "esa evaluation los angeles",
+        "telehealth esa california"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & PSD Letters Across California | Cities We Serve",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for residents across California, with local housing context for major cities.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/locations.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "CollectionPage",
+        "MedicalBusiness",
+        "BreadcrumbList",
+        "ItemList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P050",
+    "path": "/locations/los-angeles/",
+    "url": "https://esalettercalifornia.com/locations/los-angeles/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Los Angeles",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Los Angeles"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Los Angeles, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Los Angeles residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Los Angeles, California",
+      "primaryKeyword": "esa letter los angeles",
+      "secondaryKeywords": [
+        "emotional support animal letter los angeles",
+        "esa doctor los angeles",
+        "psychiatric service dog los angeles"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/los-angeles/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Los Angeles, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Los Angeles residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/los-angeles.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P051",
+    "path": "/locations/san-diego/",
+    "url": "https://esalettercalifornia.com/locations/san-diego/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "San Diego",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "San Diego"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in San Diego, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for San Diego residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in San Diego, California",
+      "primaryKeyword": "esa letter san diego",
+      "secondaryKeywords": [
+        "emotional support animal letter san diego",
+        "esa doctor san diego",
+        "psychiatric service dog san diego"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/san-diego/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in San Diego, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for San Diego residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/san-diego.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P052",
+    "path": "/locations/san-jose/",
+    "url": "https://esalettercalifornia.com/locations/san-jose/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "San Jose",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "San Jose"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in San Jose, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for San Jose residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in San Jose, California",
+      "primaryKeyword": "esa letter san jose",
+      "secondaryKeywords": [
+        "emotional support animal letter san jose",
+        "esa doctor san jose",
+        "psychiatric service dog san jose"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/san-jose/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in San Jose, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for San Jose residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/san-jose.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P053",
+    "path": "/locations/san-francisco/",
+    "url": "https://esalettercalifornia.com/locations/san-francisco/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "San Francisco",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "San Francisco"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in San Francisco, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for San Francisco residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in San Francisco, California",
+      "primaryKeyword": "esa letter san francisco",
+      "secondaryKeywords": [
+        "emotional support animal letter san francisco",
+        "esa doctor san francisco",
+        "psychiatric service dog san francisco"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/san-francisco/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in San Francisco, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for San Francisco residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/san-francisco.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P054",
+    "path": "/locations/sacramento/",
+    "url": "https://esalettercalifornia.com/locations/sacramento/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Sacramento",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Sacramento"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Sacramento, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Sacramento residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Sacramento, California",
+      "primaryKeyword": "esa letter sacramento",
+      "secondaryKeywords": [
+        "emotional support animal letter sacramento",
+        "esa doctor sacramento",
+        "psychiatric service dog sacramento"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/sacramento/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Sacramento, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Sacramento residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/sacramento.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P055",
+    "path": "/locations/fresno/",
+    "url": "https://esalettercalifornia.com/locations/fresno/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Fresno",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Fresno"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Fresno, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Fresno residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Fresno, California",
+      "primaryKeyword": "esa letter fresno",
+      "secondaryKeywords": [
+        "emotional support animal letter fresno",
+        "esa doctor fresno",
+        "psychiatric service dog fresno"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/fresno/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Fresno, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Fresno residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/fresno.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P056",
+    "path": "/locations/oakland/",
+    "url": "https://esalettercalifornia.com/locations/oakland/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Oakland",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Oakland"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Oakland, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Oakland residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Oakland, California",
+      "primaryKeyword": "esa letter oakland",
+      "secondaryKeywords": [
+        "emotional support animal letter oakland",
+        "esa doctor oakland",
+        "psychiatric service dog oakland"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/oakland/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Oakland, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Oakland residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/oakland.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P057",
+    "path": "/locations/long-beach/",
+    "url": "https://esalettercalifornia.com/locations/long-beach/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Long Beach",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Long Beach"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Long Beach, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Long Beach residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Long Beach, California",
+      "primaryKeyword": "esa letter long beach",
+      "secondaryKeywords": [
+        "emotional support animal letter long beach",
+        "esa doctor long beach",
+        "psychiatric service dog long beach"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/long-beach/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Long Beach, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Long Beach residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/long-beach.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P058",
+    "path": "/locations/irvine/",
+    "url": "https://esalettercalifornia.com/locations/irvine/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Irvine",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Irvine"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Irvine, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Irvine residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Irvine, California",
+      "primaryKeyword": "esa letter irvine",
+      "secondaryKeywords": [
+        "emotional support animal letter irvine",
+        "esa doctor irvine",
+        "psychiatric service dog irvine"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/irvine/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Irvine, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Irvine residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/irvine.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P059",
+    "path": "/locations/riverside/",
+    "url": "https://esalettercalifornia.com/locations/riverside/",
+    "silo": "Silo 6 - Locations",
+    "depth": 2,
+    "pageType": "City",
+    "navLabel": "Riverside",
+    "parent": "/locations/",
+    "breadcrumb": [
+      "Home",
+      "Locations",
+      "Riverside"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/locations/[city]/page.tsx (generateStaticParams)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA Letter in Riverside, CA | Online Evaluation",
+      "description": "Online ESA and psychiatric service dog evaluations for Riverside residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "h1": "ESA & Psychiatric Service Dog Letters in Riverside, California",
+      "primaryKeyword": "esa letter riverside",
+      "secondaryKeywords": [
+        "emotional support animal letter riverside",
+        "esa doctor riverside",
+        "psychiatric service dog riverside"
+      ],
+      "intent": "Local / Commercial",
+      "canonical": "https://esalettercalifornia.com/locations/riverside/",
+      "robots": "index,follow",
+      "ogTitle": "ESA Letter in Riverside, CA | Online Evaluation",
+      "ogDescription": "Online ESA and psychiatric service dog evaluations for Riverside residents with a California-licensed physician. AB 468 compliant. Apply online.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/locations/riverside.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.8,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "MedicalBusiness / LocalBusiness (areaServed)",
+        "Service",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P060",
+    "path": "/how-it-works/",
+    "url": "https://esalettercalifornia.com/how-it-works/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 1,
+    "pageType": "Hub",
+    "navLabel": "How It Works",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "How It Works"
+    ],
+    "childCount": 3,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/how-it-works/page.tsx",
+    "indexable": true,
+    "targetWords": 1500,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "How Your California ESA Evaluation Works | Step by Step",
+      "description": "See each step of a California telehealth ESA or psychiatric service dog evaluation: intake, physician visit, 30-day relationship and letter delivery.",
+      "h1": "How Your ESA or PSD Evaluation Works",
+      "primaryKeyword": "esa evaluation process california",
+      "secondaryKeywords": [
+        "how telehealth esa evaluation works",
+        "esa letter process",
+        "online esa evaluation steps"
+      ],
+      "intent": "Commercial / Informational",
+      "canonical": "https://esalettercalifornia.com/how-it-works/",
+      "robots": "index,follow",
+      "ogTitle": "How Your California ESA Evaluation Works | Step by Step",
+      "ogDescription": "See each step of a California telehealth ESA or psychiatric service dog evaluation: intake, physician visit, 30-day relationship and letter delivery.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/how-it-works.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "CollectionPage",
+      "types": [
+        "WebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": true,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P061",
+    "path": "/how-it-works/the-30-day-ab-468-timeline/",
+    "url": "https://esalettercalifornia.com/how-it-works/the-30-day-ab-468-timeline/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 2,
+    "pageType": "Howto",
+    "navLabel": "30-Day AB 468 Timeline",
+    "parent": "/how-it-works/",
+    "breadcrumb": [
+      "Home",
+      "How It Works",
+      "30-Day AB 468 Timeline"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/how-it-works/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "The 30-Day AB 468 ESA Timeline: What Happens When",
+      "description": "A day-by-day look at the California 30-day client-provider relationship and how we schedule evaluation, follow-up and letter issuance.",
+      "h1": "The 30-Day AB 468 Timeline, Explained",
+      "primaryKeyword": "30 day esa rule california",
+      "secondaryKeywords": [
+        "ab 468 timeline",
+        "esa letter 30 days",
+        "how long for esa letter california"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/how-it-works/the-30-day-ab-468-timeline/",
+      "robots": "index,follow",
+      "ogTitle": "The 30-Day AB 468 ESA Timeline: What Happens When",
+      "ogDescription": "A day-by-day look at the California 30-day client-provider relationship and how we schedule evaluation, follow-up and letter issuance.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/how-it-works/the-30-day-ab-468-timeline.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": true,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P062",
+    "path": "/how-it-works/telehealth-evaluation-what-to-expect/",
+    "url": "https://esalettercalifornia.com/how-it-works/telehealth-evaluation-what-to-expect/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 2,
+    "pageType": "Howto",
+    "navLabel": "What to Expect",
+    "parent": "/how-it-works/",
+    "breadcrumb": [
+      "Home",
+      "How It Works",
+      "What to Expect"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/how-it-works/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 1000,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "What to Expect at Your ESA Telehealth Evaluation",
+      "description": "Prepare for your California telehealth ESA or PSD evaluation: technology needs, the questions asked, privacy and how long the visit lasts.",
+      "h1": "What to Expect at Your Telehealth Evaluation",
+      "primaryKeyword": "esa telehealth evaluation",
+      "secondaryKeywords": [
+        "esa evaluation questions",
+        "online esa appointment",
+        "esa evaluation what to expect"
+      ],
+      "intent": "Informational / Commercial",
+      "canonical": "https://esalettercalifornia.com/how-it-works/telehealth-evaluation-what-to-expect/",
+      "robots": "index,follow",
+      "ogTitle": "What to Expect at Your ESA Telehealth Evaluation",
+      "ogDescription": "Prepare for your California telehealth ESA or PSD evaluation: technology needs, the questions asked, privacy and how long the visit lasts.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/how-it-works/telehealth-evaluation-what-to-expect.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "HowTo",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": true,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P063",
+    "path": "/how-it-works/forms-and-documents-we-provide/",
+    "url": "https://esalettercalifornia.com/how-it-works/forms-and-documents-we-provide/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 2,
+    "pageType": "Howto",
+    "navLabel": "Forms & Documents",
+    "parent": "/how-it-works/",
+    "breadcrumb": [
+      "Home",
+      "How It Works",
+      "Forms & Documents"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/how-it-works/[slug]/page.tsx (content from MDX/CMS)",
+    "indexable": true,
+    "targetWords": 900,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA & PSD Documents We Provide: Letters & Forms",
+      "description": "See which documents are included after a successful evaluation: ESA or PSD letter, accommodation form support and renewal options.",
+      "h1": "Letters and Forms You Receive",
+      "primaryKeyword": "esa letter documents",
+      "secondaryKeywords": [
+        "psd letter documents",
+        "reasonable accommodation form help",
+        "esa letter delivery"
+      ],
+      "intent": "Commercial",
+      "canonical": "https://esalettercalifornia.com/how-it-works/forms-and-documents-we-provide/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & PSD Documents We Provide: Letters & Forms",
+      "ogDescription": "See which documents are included after a successful evaluation: ESA or PSD letter, accommodation form support and renewal options.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/how-it-works/forms-and-documents-we-provide.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P064",
+    "path": "/pricing/",
+    "url": "https://esalettercalifornia.com/pricing/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 1,
+    "pageType": "Pricing",
+    "navLabel": "Pricing",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Pricing"
+    ],
+    "childCount": 0,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/pricing/page.tsx",
+    "indexable": true,
+    "targetWords": 1100,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "ESA & PSD Letter Pricing in California | Transparent Fees",
+      "description": "Clear pricing for California ESA and PSD evaluations: what is included, optional form support, renewals and our policy if you do not qualify.",
+      "h1": "ESA and Psychiatric Service Dog Letter Pricing",
+      "primaryKeyword": "esa letter cost california",
+      "secondaryKeywords": [
+        "how much is an esa letter",
+        "psd letter cost",
+        "esa evaluation price california"
+      ],
+      "intent": "Commercial / Transactional",
+      "canonical": "https://esalettercalifornia.com/pricing/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & PSD Letter Pricing in California | Transparent Fees",
+      "ogDescription": "Clear pricing for California ESA and PSD evaluations: what is included, optional form support, renewals and our policy if you do not qualify.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/pricing.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "Service",
+        "OfferCatalog / Offer",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 3,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P065",
+    "path": "/apply/",
+    "url": "https://esalettercalifornia.com/apply/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 1,
+    "pageType": "Apply",
+    "navLabel": "Apply Now",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Apply Now"
+    ],
+    "childCount": 1,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/apply/page.tsx",
+    "indexable": true,
+    "targetWords": 500,
+    "primaryCta": "Submit",
+    "seo": {
+      "title": "Apply for Your ESA or PSD Evaluation | Start Today",
+      "description": "Begin your California telehealth ESA or psychiatric service dog evaluation. Secure, HIPAA-compliant intake with a licensed physician.",
+      "h1": "Start Your ESA or Psychiatric Service Dog Evaluation",
+      "primaryKeyword": "esa evaluation online california",
+      "secondaryKeywords": [
+        "apply for esa letter",
+        "book esa evaluation",
+        "start esa evaluation"
+      ],
+      "intent": "Transactional",
+      "canonical": "https://esalettercalifornia.com/apply/",
+      "robots": "index,follow",
+      "ogTitle": "Apply for Your ESA or PSD Evaluation | Start Today",
+      "ogDescription": "Begin your California telehealth ESA or psychiatric service dog evaluation. Secure, HIPAA-compliant intake with a licensed physician.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/apply.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.9,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "Service",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P066",
+    "path": "/apply/thank-you/",
+    "url": "https://esalettercalifornia.com/apply/thank-you/",
+    "silo": "Silo 7 - How It Works & Pricing",
+    "depth": 2,
+    "pageType": "Utility",
+    "navLabel": "Thank You",
+    "parent": "/apply/",
+    "breadcrumb": [
+      "Home",
+      "Apply Now",
+      "Thank You"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/apply/thank-you/page.tsx",
+    "indexable": false,
+    "targetWords": 150,
+    "primaryCta": null,
+    "seo": {
+      "title": "Thank You | ESA Letter California",
+      "description": "Confirmation page for completed intake.",
+      "h1": "Thank You - Your Request Was Received",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/apply/thank-you/",
+      "robots": "noindex,nofollow",
+      "ogTitle": "Thank You | ESA Letter California",
+      "ogDescription": "Confirmation page for completed intake.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/apply/thank-you.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0,
+      "changefreq": "never",
+      "inSitemap": false
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P067",
+    "path": "/about/",
+    "url": "https://esalettercalifornia.com/about/",
+    "silo": "Silo 8 - About & Trust",
+    "depth": 1,
+    "pageType": "About",
+    "navLabel": "About",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "About"
+    ],
+    "childCount": 3,
+    "inHeaderNav": true,
+    "inFooter": true,
+    "routeFile": "app/about/page.tsx",
+    "indexable": true,
+    "targetWords": 900,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "About ESA Letter California | Licensed Telehealth Care",
+      "description": "Meet the licensed California physician behind ESA Letter California and learn our evaluation standards, privacy practices and mission.",
+      "h1": "About ESA Letter California",
+      "primaryKeyword": "about esa letter california",
+      "secondaryKeywords": [
+        "esa letter california company",
+        "licensed esa provider",
+        "california esa doctor"
+      ],
+      "intent": "Trust / Navigational",
+      "canonical": "https://esalettercalifornia.com/about/",
+      "robots": "index,follow",
+      "ogTitle": "About ESA Letter California | Licensed Telehealth Care",
+      "ogDescription": "Meet the licensed California physician behind ESA Letter California and learn our evaluation standards, privacy practices and mission.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/about.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.6,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "AboutPage",
+      "types": [
+        "AboutPage",
+        "Organization",
+        "MedicalBusiness",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P068",
+    "path": "/about/dr-robert-clendenin-md/",
+    "url": "https://esalettercalifornia.com/about/dr-robert-clendenin-md/",
+    "silo": "Silo 8 - About & Trust",
+    "depth": 2,
+    "pageType": "About",
+    "navLabel": "Dr. Robert Clendenin, MD",
+    "parent": "/about/",
+    "breadcrumb": [
+      "Home",
+      "About",
+      "Dr. Robert Clendenin, MD"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/about/dr-robert-clendenin-md/page.tsx",
+    "indexable": true,
+    "targetWords": 800,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "Dr. Robert Clendenin, MD | California-Licensed Physician",
+      "description": "Credentials, California medical license verification, clinical experience and approach of Dr. Robert Clendenin, MD, who conducts our evaluations.",
+      "h1": "Dr. Robert Clendenin, MD",
+      "primaryKeyword": "dr robert clendenin md",
+      "secondaryKeywords": [
+        "california esa doctor",
+        "robert clendenin md license"
+      ],
+      "intent": "Trust / Navigational",
+      "canonical": "https://esalettercalifornia.com/about/dr-robert-clendenin-md/",
+      "robots": "index,follow",
+      "ogTitle": "Dr. Robert Clendenin, MD | California-Licensed Physician",
+      "ogDescription": "Credentials, California medical license verification, clinical experience and approach of Dr. Robert Clendenin, MD, who conducts our evaluations.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/about/dr-robert-clendenin-md.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.7,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "AboutPage",
+      "types": [
+        "ProfilePage",
+        "Person (Physician)",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P069",
+    "path": "/about/medical-review-and-editorial-policy/",
+    "url": "https://esalettercalifornia.com/about/medical-review-and-editorial-policy/",
+    "silo": "Silo 8 - About & Trust",
+    "depth": 2,
+    "pageType": "About",
+    "navLabel": "Editorial Policy",
+    "parent": "/about/",
+    "breadcrumb": [
+      "Home",
+      "About",
+      "Editorial Policy"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/about/medical-review-and-editorial-policy/page.tsx",
+    "indexable": true,
+    "targetWords": 700,
+    "primaryCta": null,
+    "seo": {
+      "title": "Editorial & Medical Review Policy | ESA Letter California",
+      "description": "How ESA Letter California researches, writes, medically reviews and updates content, including legal sourcing and correction procedures.",
+      "h1": "Editorial and Medical Review Policy",
+      "primaryKeyword": "editorial policy",
+      "secondaryKeywords": [],
+      "intent": "Trust",
+      "canonical": "https://esalettercalifornia.com/about/medical-review-and-editorial-policy/",
+      "robots": "index,follow",
+      "ogTitle": "Editorial & Medical Review Policy | ESA Letter California",
+      "ogDescription": "How ESA Letter California researches, writes, medically reviews and updates content, including legal sourcing and correction procedures.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/about/medical-review-and-editorial-policy.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.4,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "AboutPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P070",
+    "path": "/about/verify-our-license/",
+    "url": "https://esalettercalifornia.com/about/verify-our-license/",
+    "silo": "Silo 8 - About & Trust",
+    "depth": 2,
+    "pageType": "About",
+    "navLabel": "Verify Our License",
+    "parent": "/about/",
+    "breadcrumb": [
+      "Home",
+      "About",
+      "Verify Our License"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": false,
+    "routeFile": "app/about/verify-our-license/page.tsx",
+    "indexable": true,
+    "targetWords": 600,
+    "primaryCta": "Start evaluation",
+    "seo": {
+      "title": "Verify Our California Physician License | ESA Letter CA",
+      "description": "Use the Department of Consumer Affairs lookup to confirm our physician's California license before you book. Step-by-step instructions.",
+      "h1": "How to Verify Our Physician's California License",
+      "primaryKeyword": "verify physician license california",
+      "secondaryKeywords": [
+        "dca license lookup",
+        "check doctor license california"
+      ],
+      "intent": "Trust / Informational",
+      "canonical": "https://esalettercalifornia.com/about/verify-our-license/",
+      "robots": "index,follow",
+      "ogTitle": "Verify Our California Physician License | ESA Letter CA",
+      "ogDescription": "Use the Department of Consumer Affairs lookup to confirm our physician's California license before you book. Step-by-step instructions.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/about/verify-our-license.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.5,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "AboutPage",
+      "types": [
+        "WebPage",
+        "HowTo",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": true,
+      "faqCount": 2,
+      "howTo": true,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P071",
+    "path": "/contact/",
+    "url": "https://esalettercalifornia.com/contact/",
+    "silo": "Silo 8 - About & Trust",
+    "depth": 1,
+    "pageType": "Contact",
+    "navLabel": "Contact",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Contact"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/contact/page.tsx",
+    "indexable": true,
+    "targetWords": 300,
+    "primaryCta": "Submit",
+    "seo": {
+      "title": "Contact ESA Letter California | Support & Questions",
+      "description": "Contact our team with questions about ESA letters, psychiatric service dog evaluations, landlord verification or billing. Hours and location listed.",
+      "h1": "Contact ESA Letter California",
+      "primaryKeyword": "contact esa letter california",
+      "secondaryKeywords": [
+        "esa letter support",
+        "contact esa doctor california"
+      ],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/contact/",
+      "robots": "index,follow",
+      "ogTitle": "Contact ESA Letter California | Support & Questions",
+      "ogDescription": "Contact our team with questions about ESA letters, psychiatric service dog evaluations, landlord verification or billing. Hours and location listed.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/contact.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.5,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "ContactPage",
+      "types": [
+        "ContactPage",
+        "MedicalBusiness",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P072",
+    "path": "/faq/",
+    "url": "https://esalettercalifornia.com/faq/",
+    "silo": "Utility",
+    "depth": 1,
+    "pageType": "Faq",
+    "navLabel": "FAQ",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "FAQ"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/faq/page.tsx",
+    "indexable": true,
+    "targetWords": 1800,
+    "primaryCta": "Apply",
+    "seo": {
+      "title": "ESA & Service Dog FAQ for California | Answers",
+      "description": "Answers to common California ESA and psychiatric service dog questions on eligibility, AB 468, housing, travel, privacy and pricing.",
+      "h1": "Frequently Asked Questions About ESA and Service Dog Letters",
+      "primaryKeyword": "esa letter faq",
+      "secondaryKeywords": [
+        "esa letter questions california",
+        "service dog faq california"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/faq/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & Service Dog FAQ for California | Answers",
+      "ogDescription": "Answers to common California ESA and psychiatric service dog questions on eligibility, AB 468, housing, travel, privacy and pricing.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/faq.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.6,
+      "changefreq": "monthly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "FAQPage",
+      "types": [
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P073",
+    "path": "/blog/",
+    "url": "https://esalettercalifornia.com/blog/",
+    "silo": "Utility",
+    "depth": 1,
+    "pageType": "Blog",
+    "navLabel": "Blog",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Blog"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/blog/page.tsx",
+    "indexable": true,
+    "targetWords": 400,
+    "primaryCta": null,
+    "seo": {
+      "title": "ESA & Service Dog Blog | California Law & Guides",
+      "description": "News and guides on California ESA law, psychiatric service dogs, housing rights and travel. Written and reviewed for accuracy.",
+      "h1": "ESA and Service Dog Resource Blog",
+      "primaryKeyword": "esa blog california",
+      "secondaryKeywords": [
+        "esa news california",
+        "service dog blog"
+      ],
+      "intent": "Informational",
+      "canonical": "https://esalettercalifornia.com/blog/",
+      "robots": "index,follow",
+      "ogTitle": "ESA & Service Dog Blog | California Law & Guides",
+      "ogDescription": "News and guides on California ESA law, psychiatric service dogs, housing rights and travel. Written and reviewed for accuracy.",
+      "ogType": "article",
+      "ogImage": "https://esalettercalifornia.com/og/blog.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.5,
+      "changefreq": "weekly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "Blog",
+      "types": [
+        "Blog",
+        "CollectionPage",
+        "ItemList",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P074",
+    "path": "/privacy-policy/",
+    "url": "https://esalettercalifornia.com/privacy-policy/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "Privacy Policy",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Privacy Policy"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/privacy-policy/page.tsx",
+    "indexable": true,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "Privacy Policy | ESA Letter California",
+      "description": "How ESA Letter California collects, uses and protects personal and health information, including cookies, analytics and your privacy rights.",
+      "h1": "Privacy Policy",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/privacy-policy/",
+      "robots": "index,follow",
+      "ogTitle": "Privacy Policy | ESA Letter California",
+      "ogDescription": "How ESA Letter California collects, uses and protects personal and health information, including cookies, analytics and your privacy rights.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/privacy-policy.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P075",
+    "path": "/terms-of-use/",
+    "url": "https://esalettercalifornia.com/terms-of-use/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "Terms of Use",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Terms of Use"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/terms-of-use/page.tsx",
+    "indexable": true,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "Terms of Use | ESA Letter California",
+      "description": "Terms governing use of the ESA Letter California website and telehealth services, including eligibility, payments and limitations.",
+      "h1": "Terms of Use",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/terms-of-use/",
+      "robots": "index,follow",
+      "ogTitle": "Terms of Use | ESA Letter California",
+      "ogDescription": "Terms governing use of the ESA Letter California website and telehealth services, including eligibility, payments and limitations.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/terms-of-use.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P076",
+    "path": "/refund-policy/",
+    "url": "https://esalettercalifornia.com/refund-policy/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "Refund Policy",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Refund Policy"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/refund-policy/page.tsx",
+    "indexable": true,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "Refund Policy | ESA Letter California",
+      "description": "Our refund policy for ESA and psychiatric service dog evaluations, including the policy if you are found not to qualify.",
+      "h1": "Refund Policy",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/refund-policy/",
+      "robots": "index,follow",
+      "ogTitle": "Refund Policy | ESA Letter California",
+      "ogDescription": "Our refund policy for ESA and psychiatric service dog evaluations, including the policy if you are found not to qualify.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/refund-policy.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P077",
+    "path": "/telehealth-consent/",
+    "url": "https://esalettercalifornia.com/telehealth-consent/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "Telehealth Consent",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Telehealth Consent"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/telehealth-consent/page.tsx",
+    "indexable": false,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "Telehealth Informed Consent | ESA Letter California",
+      "description": "Informed consent for telehealth evaluations: how video visits work, risks, privacy and your rights as a patient.",
+      "h1": "Telehealth Informed Consent",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/telehealth-consent/",
+      "robots": "noindex,follow",
+      "ogTitle": "Telehealth Informed Consent | ESA Letter California",
+      "ogDescription": "Informed consent for telehealth evaluations: how video visits work, risks, privacy and your rights as a patient.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/telehealth-consent.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": false
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P078",
+    "path": "/hipaa-notice-of-privacy-practices/",
+    "url": "https://esalettercalifornia.com/hipaa-notice-of-privacy-practices/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "HIPAA Notice",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "HIPAA Notice"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/hipaa-notice-of-privacy-practices/page.tsx",
+    "indexable": false,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "HIPAA Notice of Privacy Practices | ESA Letter California",
+      "description": "Notice of how medical information about you may be used and disclosed and how you can access it.",
+      "h1": "HIPAA Notice of Privacy Practices",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/hipaa-notice-of-privacy-practices/",
+      "robots": "noindex,follow",
+      "ogTitle": "HIPAA Notice of Privacy Practices | ESA Letter California",
+      "ogDescription": "Notice of how medical information about you may be used and disclosed and how you can access it.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/hipaa-notice-of-privacy-practices.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": false
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P079",
+    "path": "/accessibility/",
+    "url": "https://esalettercalifornia.com/accessibility/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "Accessibility",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "Accessibility"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/accessibility/page.tsx",
+    "indexable": true,
+    "targetWords": 800,
+    "primaryCta": null,
+    "seo": {
+      "title": "Accessibility Statement | ESA Letter California",
+      "description": "Our commitment to WCAG 2.2 AA accessibility and how to request accommodations or report problems on this website.",
+      "h1": "Accessibility Statement",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/accessibility/",
+      "robots": "index,follow",
+      "ogTitle": "Accessibility Statement | ESA Letter California",
+      "ogDescription": "Our commitment to WCAG 2.2 AA accessibility and how to request accommodations or report problems on this website.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/accessibility.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": true
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  },
+  {
+    "id": "P080",
+    "path": "/sitemap/",
+    "url": "https://esalettercalifornia.com/sitemap/",
+    "silo": "Legal",
+    "depth": 1,
+    "pageType": "Legal",
+    "navLabel": "HTML Sitemap",
+    "parent": "/",
+    "breadcrumb": [
+      "Home",
+      "HTML Sitemap"
+    ],
+    "childCount": 0,
+    "inHeaderNav": false,
+    "inFooter": true,
+    "routeFile": "app/sitemap/page.tsx",
+    "indexable": false,
+    "targetWords": 200,
+    "primaryCta": null,
+    "seo": {
+      "title": "Site Map | ESA Letter California",
+      "description": "Browse every section of ESA Letter California: ESA letters, service dogs, housing, travel, locations and support.",
+      "h1": "Site Map",
+      "primaryKeyword": "n/a",
+      "secondaryKeywords": [],
+      "intent": "Navigational",
+      "canonical": "https://esalettercalifornia.com/sitemap/",
+      "robots": "noindex,follow",
+      "ogTitle": "Site Map | ESA Letter California",
+      "ogDescription": "Browse every section of ESA Letter California: ESA letters, service dogs, housing, travel, locations and support.",
+      "ogType": "website",
+      "ogImage": "https://esalettercalifornia.com/og/sitemap.png",
+      "twitterCard": "summary_large_image",
+      "sitemapPriority": 0.2,
+      "changefreq": "yearly",
+      "inSitemap": false
+    },
+    "schema": {
+      "primaryType": "WebPage",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "breadcrumbList": true,
+      "faqPage": false,
+      "faqCount": 0,
+      "howTo": false,
+      "eeat": null
+    }
+  }
+]
