@@ -1,5 +1,5 @@
 import { BadgeCheck, Lock, Stethoscope } from "lucide-react";
-import { LogoMarquee, type MarqueeBadge } from "@/components/site/medora-interactive";
+import { LogoMarquee, type MarqueeBadge } from "@/components/site/logo-marquee";
 import {
   DirectionalReveal,
 } from "@/components/site/reveal";

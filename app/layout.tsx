@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { ConsentBanner } from "@/components/site/consent-banner";
 import { JsonLd } from "@/components/site/json-ld";
-import { MotionProvider } from "@/components/site/motion-provider";
 import { getGlobalSchemas } from "@/lib/jsonld";
 import { REVEAL_SCRIPT } from "@/lib/reveal-script";
 import { LOCALE, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -55,9 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {getGlobalSchemas().map(({ entity, data }) => (
           <JsonLd key={entity} data={data} />
         ))}
-        <MotionProvider>
-          <div className="flex min-h-full flex-1 flex-col">{children}</div>
-        </MotionProvider>
+        <div className="flex min-h-full flex-1 flex-col">{children}</div>
         <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />
         <ConsentBanner />
       </body>

@@ -13,14 +13,14 @@ import {
 import CountUp from "@/components/CountUp";
 import { HomeHero } from "@/components/site/home-hero";
 import { JsonLd } from "@/components/site/json-ld";
+import { ExclusiveFaqAccordion } from "@/components/site/faq-accordion";
+import { LogoMarquee, type MarqueeBadge } from "@/components/site/logo-marquee";
+import { SteppedCtaBanner } from "@/components/site/cta-banner";
+import { MotionProvider } from "@/components/site/motion-provider";
 import {
-  ExclusiveFaqAccordion,
   InteractiveServicesAccordion,
-  LogoMarquee,
   ScenarioSlider,
-  SteppedCtaBanner,
   StickyExpandShowcase,
-  type MarqueeBadge,
   type ScenarioSlide,
   type ServicePathway,
 } from "@/components/site/medora-interactive";
@@ -802,6 +802,8 @@ export default function Home() {
   const page = getPage(PATH);
   return (
     <PageShell bleed>
+      {/* Only the homepage still uses Motion (scroll showcase, 3D trio, sliders). */}
+      <MotionProvider>
       <JsonLd data={getPageGraph(PATH)} />
       <HomeHero h1={page.seo.h1} />
       <LogoMarquee items={MARQUEE_ITEMS} />
@@ -830,6 +832,7 @@ export default function Home() {
         imageSrc="/images/photos/home-cta.jpg"
         imageAlt="A woman hugging her dog at sunset"
       />
+      </MotionProvider>
     </PageShell>
   );
 }

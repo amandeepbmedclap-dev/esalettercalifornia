@@ -2,9 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { AnimatePresence, m, useReducedMotion } from "motion/react";
 import { ArrowRight, ArrowUpRight, Check, ClipboardCheck, Lock, Stethoscope, Video } from "lucide-react";
-import { MEDORA_EASE } from "./medora-motion";
 import { ButtonLink, Eyebrow } from "./ui";
 
 const PATHWAY_OPTIONS = [
@@ -57,7 +55,6 @@ const STEPS = [
 
 export function ApplyReadinessCard({ intakeUrl }: { intakeUrl: string | null }) {
   const [selected, setSelected] = useState("esa");
-  const reduce = useReducedMotion();
   const current = PATHWAY_OPTIONS.find((p) => p.id === selected) ?? PATHWAY_OPTIONS[0];
 
   return (
@@ -112,14 +109,10 @@ export function ApplyReadinessCard({ intakeUrl }: { intakeUrl: string | null }) 
           })}
         </div>
 
-        <AnimatePresence mode="wait">
-          <m.div
-            key={current.id}
-            initial={reduce ? false : { opacity: 0, y: 6 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={reduce ? undefined : { opacity: 0, y: -4 }}
-            transition={{ duration: 0.28, ease: MEDORA_EASE }}
-            className="mt-4 flex flex-col justify-between gap-4 rounded-xl bg-white p-5 sm:flex-row sm:items-center"
+        {/* Keyed so the CSS entrance replays when the selection changes. */}
+        <div
+          key={current.id}
+          className="menu-pop-in mt-4 flex flex-col justify-between gap-4 rounded-xl bg-white p-5 sm:flex-row sm:items-center"
           >
             <p className="text-sm leading-relaxed text-[#4D4D4D]">{current.note}</p>
             <Link
@@ -129,8 +122,7 @@ export function ApplyReadinessCard({ intakeUrl }: { intakeUrl: string | null }) 
               <span>{current.guideLabel}</span>
               <ArrowUpRight className="size-3.5" aria-hidden />
             </Link>
-          </m.div>
-        </AnimatePresence>
+        </div>
 
         {/* 3-step cards */}
         <ol className="mt-6 grid list-none gap-4 md:grid-cols-3">

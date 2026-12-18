@@ -161,3 +161,68 @@ export function WordReveal({ text, className = "" }: { text: string; className?:
     </p>
   );
 }
+
+/**
+ * Medora's 5-column white stepped curtain (15 / 20 / 25 / 25 / 15 %) that
+ * rises at different speeds over the bottom seam of its section. Driven by a
+ * CSS view timeline on the nearest `.curtain-host` ancestor; `range` maps the
+ * section's scroll position to the rise (CSS `animation-range` syntax).
+ */
+const CURTAIN_COLUMNS = [
+  { width: "w-[15%]", end: "-32%" },
+  { width: "w-[20%]", end: "-48%" },
+  { width: "w-[25%]", end: "-84%" },
+  { width: "w-[25%]", end: "-48%" },
+  { width: "w-[15%]", end: "-26%" },
+] as const;
+
+export function StepCurtain({
+  heightClass = "h-[78%]",
+  className = "z-[6]",
+  range,
+}: {
+  heightClass?: string;
+  className?: string;
+  range: string;
+}) {
+  return (
+    <div
+      aria-hidden
+      className={`pointer-events-none absolute inset-x-0 bottom-0 flex ${heightClass} items-end overflow-hidden ${className}`}
+      style={{ "--curtain-range": range } as CSSProperties}
+    >
+      {CURTAIN_COLUMNS.map((col) => (
+        <div
+          key={col.width + col.end}
+          className={`curtain-col ${col.width} relative top-full h-full bg-white outline outline-1 outline-white`}
+          style={{ "--curtain-end": col.end } as CSSProperties}
+        />
+      ))}
+    </div>
+  );
+}
+
+/** Full-bleed hero frame whose stepped curtain rises as the hero scrolls away. */
+export function HeroScrollFrame({
+  children,
+  className = "",
+  curtainHeightClass = "h-36",
+  curtainClassName = "z-[6]",
+}: {
+  children: ReactNode;
+  className?: string;
+  curtainHeightClass?: string;
+  curtainClassName?: string;
+}) {
+  return (
+    <div className={`curtain-host relative w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
+      <div className="relative w-full">{children}</div>
+      <StepCurtain heightClass={curtainHeightClass} className={curtainClassName} range="entry 100% exit 100%" />
+    </div>
+  );
+}
+
+/** Row that scales and brightens as it passes the middle of the viewport. */
+export function ServiceScaleRow({ children, className = "" }: { children: ReactNode; className?: string }) {
+  return <div className={`focus-scale-row ${className}`}>{children}</div>;
+}

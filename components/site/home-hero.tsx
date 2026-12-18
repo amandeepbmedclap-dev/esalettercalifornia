@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { HeroScrollFrame } from "./medora-motion";
+import { HeroScrollFrame } from "./reveal";
 import { ButtonLink, Container, Eyebrow } from "./ui";
 
 export function HomeHero({ h1 }: { h1: string }) {

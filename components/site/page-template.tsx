@@ -19,16 +19,12 @@ import { Breadcrumbs } from "./breadcrumbs";
 import { SiteHeader } from "./site-header";
 import { SiteFooter } from "./site-footer";
 import { themeFor } from "./theme";
-import {
-  ExclusiveFaqAccordion,
-  SteppedCtaBanner,
-} from "./medora-interactive";
-import {
-  HeroScrollFrame,
-  ServiceScaleRow,
-} from "./medora-motion";
+import { ExclusiveFaqAccordion } from "./faq-accordion";
+import { SteppedCtaBanner } from "./cta-banner";
 import {
   DirectionalReveal,
+  HeroScrollFrame,
+  ServiceScaleRow,
   ParallaxMedia,
   ScrollScrubBlock,
   StaggerGrid,

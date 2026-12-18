@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, type ReactNode, type RefObject } from "react";
+import { useRef, type ReactNode } from "react";
 import {
   m,
   type MotionValue,
@@ -79,56 +79,6 @@ export function SteppedOverlapCurtain({
   );
 }
 
-export function ScrollTargetCurtain({
-  targetRef,
-  offset = ["start 0.9", "end start"],
-  heightClass = "h-[78%]",
-}: {
-  targetRef: RefObject<HTMLElement | null>;
-  offset?: NonNullable<Parameters<typeof useScroll>[0]>["offset"];
-  heightClass?: string;
-}) {
-  const { scrollYProgress } = useScroll({
-    target: targetRef,
-    offset,
-  });
-
-  return <SteppedOverlapCurtain progress={scrollYProgress} heightClass={heightClass} />;
-}
-
-/**
- * Full-bleed edge-to-edge hero frame with subtle scroll parallax + Medora's
- * 5-column rising white stepped cutout curtain across the bottom seam.
- */
-export function HeroScrollFrame({
-  children,
-  className = "",
-  curtainHeightClass = "h-36",
-  curtainClassName = "z-[6]",
-}: {
-  children: ReactNode;
-  className?: string;
-  curtainHeightClass?: string;
-  curtainClassName?: string;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"],
-  });
-
-  return (
-    <div ref={ref} className={`relative w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
-      <div className="relative w-full">{children}</div>
-      <SteppedOverlapCurtain
-        progress={scrollYProgress}
-        heightClass={curtainHeightClass}
-        className={curtainClassName}
-      />
-    </div>
-  );
-}
-
 /**
  * 3-card 3D perspective photo trio closely matching Medora's "WHO WE ARE"
  * scroll-linked unfold: starts clustered & strongly tilted in perspective(1200px),
@@ -184,37 +134,5 @@ export function PerspectiveTrio({
         </m.div>
       ))}
     </div>
-  );
-}
-
-/**
- * Medora `/service`-style numbered row whose scale and opacity gently track
- * viewport focus as the reader scrolls through hubs or guides.
- */
-export function ServiceScaleRow({
-  children,
-  className = "",
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "center center", "end start"],
-  });
-
-  const scale = useTransform(scrollYProgress, [0, 0.45, 0.55, 1], [0.95, 1, 1, 0.95]);
-  const opacity = useTransform(scrollYProgress, [0, 0.35, 0.65, 1], [0.58, 1, 1, 0.58]);
-
-  return (
-    <m.div
-      ref={ref}
-      style={reduce ? undefined : { scale, opacity }}
-      className={`will-change-transform ${className}`}
-    >
-      {children}
-    </m.div>
   );
 }

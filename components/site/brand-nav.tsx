@@ -3,9 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, m, useReducedMotion } from "motion/react";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
-import { MEDORA_EASE } from "./medora-motion";
 import { MobileMenu } from "./mobile-menu";
 import { Logo } from "./logo";
 import { RollingLabel } from "./ui";
@@ -90,7 +88,6 @@ export function BrandNav({
   const [open, setOpen] = useState<{ key: string; path: string } | null>(null);
   const openKey = open && open.path === path ? open.key : null;
   const navRef = useRef<HTMLElement>(null);
-  const reduce = useReducedMotion();
   const light = scrolled || lightHero;
 
   const sheetLabel = new Map(items.map((i) => [i.href, i.label]));
@@ -181,16 +178,11 @@ export function BrandNav({
                   />
                 </button>
 
-                <AnimatePresence>
-                  {isOpen && (
+                {isOpen && (
                     // pt-3 bridges the gap so the pointer can travel into the panel.
                     <div id={panelId} className="absolute left-1/2 top-full z-50 -translate-x-1/2 pt-3">
-                      <m.div
-                        initial={reduce ? false : { opacity: 0, y: 8, scale: 0.98 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        exit={reduce ? undefined : { opacity: 0, y: 6, scale: 0.98 }}
-                        transition={{ duration: 0.22, ease: MEDORA_EASE }}
-                        className={`w-80 rounded-2xl border p-2 shadow-2xl ${
+                      <div
+                        className={`menu-pop-in w-80 rounded-2xl border p-2 shadow-2xl ${
                           light ? "border-black/10 bg-white text-[#0A0A0A]" : "border-white/15 bg-[#212733] text-white"
                         }`}
                       >
@@ -234,10 +226,9 @@ export function BrandNav({
                             );
                           })}
                         </ul>
-                      </m.div>
+                      </div>
                     </div>
                   )}
-                </AnimatePresence>
               </li>
             );
           })}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { cacheLife } from "next/cache";
 import { ArrowDown } from "lucide-react";
 import { JsonLd } from "@/components/site/json-ld";
-import { SteppedCtaBanner } from "@/components/site/medora-interactive";
+import { SteppedCtaBanner } from "@/components/site/cta-banner";
 import {
   StaggerGrid,
   StaggerItem,

@@ -3,9 +3,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, m, useReducedMotion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
-import { MEDORA_EASE } from "./medora-motion";
 import { RollingLabel } from "./ui";
 
 type Item = { href: string; label: string };
@@ -22,7 +20,6 @@ export function MobileMenu({ links, apply }: { links: Item[]; apply: Item | null
   const [openPath, setOpenPath] = useState<string | null>(null);
   const open = openPath === pathname;
   const [pos, setPos] = useState<{ top: number; right: number }>({ top: 72, right: 16 });
-  const reduce = useReducedMotion();
 
   useLayoutEffect(() => {
     if (!open) return;
@@ -82,31 +79,22 @@ export function MobileMenu({ links, apply }: { links: Item[]; apply: Item | null
         </span>
       </button>
 
-      <AnimatePresence>
-        {open && (
+      {open && (
           <>
-            <m.button
+            <button
               type="button"
               aria-label="Close menu"
-              initial={reduce ? false : { opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={reduce ? undefined : { opacity: 0 }}
-              transition={{ duration: 0.2 }}
-              className="fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px]"
+              className="menu-fade-in fixed inset-0 z-40 bg-black/50 backdrop-blur-[2px]"
               onClick={() => {
                 setOpenPath(null);
                 buttonRef.current?.focus();
               }}
             />
 
-            <m.nav
+            <nav
               id="mobile-nav"
               aria-label="Mobile"
-              initial={reduce ? false : { opacity: 0, y: -12, scale: 0.97 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={reduce ? undefined : { opacity: 0, y: -10, scale: 0.97 }}
-              transition={{ duration: 0.28, ease: MEDORA_EASE }}
-              className="fixed z-50 flex w-[min(21rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-white/15 bg-[#212733] p-3 text-white shadow-2xl"
+              className="menu-drop-in fixed z-50 flex w-[min(21rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-white/15 bg-[#212733] p-3 text-white shadow-2xl"
               style={{
                 top: pos.top,
                 right: pos.right,
@@ -152,10 +140,9 @@ export function MobileMenu({ links, apply }: { links: Item[]; apply: Item | null
                   </span>
                 </Link>
               )}
-            </m.nav>
+            </nav>
           </>
         )}
-      </AnimatePresence>
     </div>
   );
 }
