@@ -167,6 +167,10 @@ export function WordReveal({ text, className = "" }: { text: string; className?:
  * rises at different speeds over the bottom seam of its section. Driven by a
  * CSS view timeline on the nearest `.curtain-host` ancestor; `range` maps the
  * section's scroll position to the rise (CSS `animation-range` syntax).
+ * Ranges are offsets into `cover` (0 = section top at the viewport bottom),
+ * so `cover 100vh` means "section top at the viewport top" whatever the
+ * section's height; the named entry / contain ranges shift when a section is
+ * shorter than the window, which raised the hero curtain on page load.
  */
 const CURTAIN_COLUMNS = [
   { width: "w-[15%]", end: "-32%" },
@@ -217,7 +221,7 @@ export function HeroScrollFrame({
   return (
     <div className={`curtain-host relative w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
       <div className="relative w-full">{children}</div>
-      <StepCurtain heightClass={curtainHeightClass} className={curtainClassName} range="entry 100% exit 100%" />
+      <StepCurtain heightClass={curtainHeightClass} className={curtainClassName} range="cover 100vh cover 100%" />
     </div>
   );
 }

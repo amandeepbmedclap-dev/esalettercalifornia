@@ -72,6 +72,9 @@ const isActive = (path: string, href: string) => (href === "/" ? path === "/" : 
  * - Centered compact menu with grouped dropdowns
  * - Right CTA pill with circular ↗ arrow badge
  */
+// Tall enough that the small CALIFORNIA line stays legible.
+const LOGO_SIZE = "h-11 w-auto sm:h-12 lg:h-14";
+
 export function BrandNav({
   items,
   apply,
@@ -89,6 +92,8 @@ export function BrandNav({
   const openKey = open && open.path === path ? open.key : null;
   const navRef = useRef<HTMLElement>(null);
   const light = scrolled || lightHero;
+  const mobileDark = !(lightHero && !scrolled);
+  const desktopDark = !light;
 
   const sheetLabel = new Map(items.map((i) => [i.href, i.label]));
 
@@ -110,16 +115,18 @@ export function BrandNav({
 
   return (
     <div className="flex min-w-0 flex-1 items-center gap-4">
-      <Link
-        href="/"
-        aria-label="ESA Letter California home"
-        className={`shrink-0 rounded-xl transition-colors duration-300 ${
-          light
-            ? "bg-white/95 px-2.5 py-1 shadow-sm lg:bg-transparent lg:p-0 lg:shadow-none"
-            : "bg-white/95 px-2.5 py-1 shadow-sm"
-        }`}
-      >
-        <Logo className="h-8 w-auto sm:h-9 md:h-10" priority />
+      {/* Header is dark on mobile unless over a light hero at the top, and dark on
+          desktop only over a photo hero before scrolling: show the matching logo. */}
+      <Link href="/" aria-label="ESA Letter California home" className="shrink-0">
+        <Logo
+          tone="light"
+          priority
+          className={`${LOGO_SIZE} ${mobileDark ? "block" : "hidden"} ${desktopDark ? "lg:block" : "lg:hidden"}`}
+        />
+        <Logo
+          priority
+          className={`${LOGO_SIZE} ${mobileDark ? "hidden" : "block"} ${desktopDark ? "lg:hidden" : "lg:block"}`}
+        />
       </Link>
 
       <nav ref={navRef} aria-label="Main" className="hidden min-w-0 flex-1 justify-center lg:flex">

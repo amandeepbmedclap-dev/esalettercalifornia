@@ -66,6 +66,11 @@ function fillConfirmed(node: Node) {
       const price = business.prices[String(offer.name)];
       if (price) offer.price = price;
     }
+    const listed = new Set((catalog.itemListElement as Node[]).map((o) => String(o.name)));
+    for (const [name, price] of Object.entries(business.prices)) {
+      if (price && !listed.has(name))
+        (catalog.itemListElement as Node[]).push({ "@type": "Offer", name, price, priceCurrency: "USD" });
+    }
     // An Offer without a confirmed price is invalid; publish only priced offers.
     catalog.itemListElement = (catalog.itemListElement as Node[]).filter(
       (o) => typeof o.price === "string" && !PLACEHOLDER.test(o.price),

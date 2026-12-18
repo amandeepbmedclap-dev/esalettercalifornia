@@ -14,10 +14,15 @@ export const business = {
   email: "contact@esalettercalifornia.com" as string | null,
   /** E.164 or display phone, e.g. "+1-213-555-0100". [CONFIRM] */
   telephone: null as string | null,
-  /** Evaluation prices in USD, e.g. "149". [CONFIRM] */
+  /**
+   * Prices in USD. Keys match the Offer names in the sheet's pricing JSON-LD;
+   * a priced key with no Offer there (the renewal) is added as a new Offer.
+   * Each priced entry also shows as a card on /pricing/.
+   */
   prices: {
-    "ESA evaluation": null as string | null,
-    "Psychiatric service dog evaluation": null as string | null,
+    "ESA evaluation": "99",
+    "Psychiatric service dog evaluation": "99",
+    "Letter renewal": "79",
     "ESA + PSD bundle": null as string | null,
   } as Record<string, string | null>,
   /** HIPAA-compliant intake/payment URL. "Apply" CTAs link here once set. */

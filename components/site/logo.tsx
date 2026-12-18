@@ -1,5 +1,6 @@
 import Image from "next/image";
 import logo from "@/public/ESA-letter-California-logo.png";
+import logoLight from "@/public/ESA-letter-California-logo-light.png";
 import { SITE_NAME } from "@/lib/site";
 
 /**
@@ -62,15 +63,26 @@ export function PawMark({
   );
 }
 
-/** Official ESA Letter California logo (public/ESA-letter-California-logo.png, 498x259). */
-export function Logo({ className = "h-10 w-auto md:h-11", priority = false }: { className?: string; priority?: boolean }) {
+/**
+ * Official ESA Letter California logo (498x259). `tone="light"` uses the white
+ * version (white wordmark, white bar with dark CALIFORNIA) for dark headers.
+ */
+export function Logo({
+  className = "h-10 w-auto md:h-11",
+  priority = false,
+  tone = "dark",
+}: {
+  className?: string;
+  priority?: boolean;
+  tone?: "dark" | "light";
+}) {
   return (
     <Image
-      src={logo}
+      src={tone === "light" ? logoLight : logo}
       alt={SITE_NAME}
       className={className}
       loading={priority ? "eager" : "lazy"}
-      sizes="140px"
+      sizes="120px"
     />
   );
 }

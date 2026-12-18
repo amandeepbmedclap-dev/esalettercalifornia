@@ -822,8 +822,7 @@
   {
     "path": "/pricing/",
     "question": "How much does an ESA letter cost?",
-    "answer": "[CONFIRM PRICES] List the ESA evaluation, PSD evaluation and bundle prices and what each includes.",
-    "hold": "Business policy: confirm prices before publishing."
+    "answer": "An ESA evaluation costs $99, and a psychiatric service dog evaluation also costs $99. Each includes a confidential intake, a telehealth visit with a California-licensed physician and, if you qualify, your letter. Renewing a letter later costs $79. If the physician finds you do not qualify, the fee is refunded in full."
   },
   {
     "path": "/pricing/",

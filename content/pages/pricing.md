@@ -1,6 +1,6 @@
 ## What you are paying for
 
-An ESA or psychiatric service dog letter is clinical documentation, not a downloadable certificate. The fee, once the practice confirms the current amount, covers a telehealth evaluation with a California-licensed physician. It is not a payment for a guaranteed letter. If the physician determines that you do not have a disability-related need for the animal, no letter is issued.
+An ESA or psychiatric service dog letter is clinical documentation, not a downloadable certificate. The fee covers a telehealth evaluation with a California-licensed physician. It is not a payment for a guaranteed letter. If the physician determines that you do not have a disability-related need for the animal, no letter is issued.
 
 For an emotional support dog, California's AB 468 also requires a client-provider relationship of at least 30 days and a clinical evaluation before documentation is provided. The process is built around that rule. Same-day dog letters are not something this practice offers, because a letter that skips the statute is the kind landlords are learning to reject.
 
@@ -28,7 +28,7 @@ A refund is not the same thing as a guarantee that you will qualify. The physici
 
 ## Renewals and more than one animal
 
-Housing providers sometimes ask for updated documentation when a lease renews or when you move. A renewal is a new clinical look at your need, not a reprint of an old PDF. The guide to [ESA letter renewal](/esa-letter/) explains when people usually update a letter.
+Housing providers sometimes ask for updated documentation when a lease renews or when you move. A renewal is a new clinical look at your need, not a reprint of an old PDF, and costs $79. The guide to [ESA letter renewal](/esa-letter/) explains when people usually update a letter.
 
 More than one animal is possible only when each animal is tied to a disability-related need. It is not automatic because you have two pets. See [multiple emotional support animals](/esa-letter/).
 
@@ -38,7 +38,7 @@ AB 468 limits who may provide emotional support dog documentation and what the l
 
 When you compare fees, compare what is actually included: a California license you can look up, a real evaluation, the 30-day relationship for dogs, and a refund if you do not qualify. Those are the points that make a letter useful. A low price on a registry certificate does not buy housing rights.
 
-Current dollar amounts are published on this page when the practice confirms them. Until then, the evaluation still follows the same clinical rules, and you will see the fee before you pay. Start with [how the process works](/how-it-works/) if you want the steps before the number.
+An ESA evaluation is $99 and a psychiatric service dog evaluation is $99. Renewing a letter is $79. You see the fee before you pay, and the evaluation follows the same clinical rules whichever letter you need. Start with [how the process works](/how-it-works/) if you want the steps before the number.
 
 ## Questions to settle before you apply
 

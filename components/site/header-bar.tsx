@@ -49,7 +49,7 @@ export function HeaderBar({ items, apply }: { items: NavLink[]; apply: NavLink |
       <header
         className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${mobileHeaderTone} ${desktopHeaderTone}`}
       >
-        <div className="mx-auto flex max-w-[1360px] items-center px-5 py-3.5 sm:px-8 lg:py-4">
+        <div className="mx-auto flex max-w-[1360px] items-center px-5 py-2.5 sm:px-8 lg:py-3">
           <BrandNav
             items={items}
             apply={apply}
