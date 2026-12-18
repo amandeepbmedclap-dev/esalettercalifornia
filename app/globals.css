@@ -99,7 +99,9 @@
     isolation: isolate;
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    /* Keep the arrow badge on the right edge, over the white ::before dot,
+       even when the pill is stretched wider than its label. */
+    justify-content: space-between;
     gap: 1rem;
     border-radius: 9999px;
     background-color: #F9B649;
@@ -645,8 +647,9 @@
 
 /* ---- Word-by-word darkening on scroll ---------------------------------- */
 @keyframes word-reveal {
+  /* Starting grey still meets 3:1 contrast for the large text it is used on. */
   from {
-    color: #a8a8a8;
+    color: #8a8a8a;
   }
   to {
     color: #0a0a0a;
@@ -716,12 +719,10 @@
   0%,
   100% {
     transform: scale(0.95);
-    opacity: 0.58;
   }
   40%,
   60% {
     transform: scale(1);
-    opacity: 1;
   }
 }
 @supports (animation-timeline: view()) {

@@ -206,7 +206,10 @@ function ShowcaseVideo({ src, poster, label }: { src: string; poster: string; la
       preload="metadata"
       aria-label={label}
       className="absolute inset-0 h-full w-full object-cover"
-    />
+    >
+      {/* The clip has no speech or sound; the track tells assistive tech so. */}
+      <track kind="captions" src="/captions/background-video.vtt" srcLang="en" label="English" />
+    </video>
   );
 }
 
@@ -384,10 +387,8 @@ export function ScenarioSlider({
   });
 
   const leftY = useTransform(scrollYProgress, [0, 1], [34, 0]);
-  const leftOpacity = useTransform(scrollYProgress, [0, 0.7], [0.2, 1]);
   const cardsX = useTransform(scrollYProgress, [0, 1], [56, 0]);
   const cardsScale = useTransform(scrollYProgress, [0, 1], [0.96, 1]);
-  const cardsOpacity = useTransform(scrollYProgress, [0, 0.7], [0.25, 1]);
 
   useEffect(() => {
     if (reduce || paused || slides.length <= 1) return;
@@ -410,7 +411,7 @@ export function ScenarioSlider({
     >
       {/* Left column: Eyebrow, square thumbnail directly beneath, heading, lime CTA */}
       <m.div
-        style={reduce ? undefined : { y: leftY, opacity: leftOpacity }}
+        style={reduce ? undefined : { y: leftY }}
         className="flex flex-col justify-between lg:col-span-4 lg:pr-6 will-change-transform"
       >
         <div>
@@ -451,7 +452,7 @@ export function ScenarioSlider({
 
       {/* Center + Right interactive cards */}
       <m.div
-        style={reduce ? undefined : { x: cardsX, scale: cardsScale, opacity: cardsOpacity }}
+        style={reduce ? undefined : { x: cardsX, scale: cardsScale }}
         className="grid gap-4 sm:grid-cols-2 lg:col-span-8 will-change-transform"
       >
         {/* Center photo card with pagination dots */}
@@ -486,11 +487,11 @@ export function ScenarioSlider({
               type="button"
               onClick={prev}
               aria-label="Previous scenario"
-              className="flex size-5 cursor-pointer items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/20 hover:text-white"
+              className="flex size-7 cursor-pointer items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/20 hover:text-white"
             >
               <ArrowLeft className="size-3" aria-hidden />
             </button>
-            <div role="tablist" aria-label="Scenario slides" className="flex items-center gap-1 px-0.5">
+            <div role="tablist" aria-label="Scenario slides" className="flex items-center">
               {slides.map((s, idx) => {
                 const selected = idx === index;
                 return (
@@ -501,10 +502,15 @@ export function ScenarioSlider({
                     aria-selected={selected}
                     aria-label={`Show ${s.personLabel}`}
                     onClick={() => setIndex(idx)}
-                    className={`h-1.5 cursor-pointer rounded-full transition-all duration-300 ${
-                      selected ? "w-4 bg-white" : "w-1.5 bg-white/45 hover:bg-white/75"
-                    }`}
-                  />
+                    className="group/dot flex h-7 min-w-7 cursor-pointer items-center justify-center"
+                  >
+                    {/* 24px tap target around the small visible dot */}
+                    <span
+                      className={`h-1.5 rounded-full transition-all duration-300 ${
+                        selected ? "w-4 bg-white" : "w-1.5 bg-white/45 group-hover/dot:bg-white/75"
+                      }`}
+                    />
+                  </button>
                 );
               })}
             </div>
@@ -512,7 +518,7 @@ export function ScenarioSlider({
               type="button"
               onClick={next}
               aria-label="Next scenario"
-              className="flex size-5 cursor-pointer items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/20 hover:text-white"
+              className="flex size-7 cursor-pointer items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/20 hover:text-white"
             >
               <ArrowRight className="size-3" aria-hidden />
             </button>
@@ -522,7 +528,7 @@ export function ScenarioSlider({
         {/* Right warm cream card */}
         <div className="flex min-h-[400px] flex-col justify-between rounded-2xl bg-[#F3F1EB] p-7 sm:min-h-[440px] sm:p-8">
           <div>
-            <div className="flex items-center gap-1 text-[#0A0A0A]" aria-label="5 out of 5 stars">
+            <div role="img" className="flex items-center gap-1 text-[#0A0A0A]" aria-label="5 out of 5 stars">
               {Array.from({ length: 5 }).map((_, i) => (
                 <svg key={i} viewBox="0 0 20 20" fill="currentColor" className="size-3.5" aria-hidden>
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />

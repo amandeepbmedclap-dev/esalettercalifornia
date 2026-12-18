@@ -77,7 +77,7 @@ export function ExclusiveFaqAccordion({
               >
                 <span
                   className={`text-xl font-medium leading-[1.3] tracking-[-0.02em] transition-colors duration-300 sm:text-2xl md:text-[32px] ${
-                    isOpen ? "text-[#0A0A0A]" : "text-[#A8A8A8] group-hover:text-[#0A0A0A]"
+                    isOpen ? "text-[#0A0A0A]" : "text-[#6B6B6B] group-hover:text-[#0A0A0A]"
                   }`}
                 >
                   {item.question}

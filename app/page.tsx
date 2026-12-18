@@ -565,7 +565,7 @@ function CoreBenefitsSection() {
               </span>
             </div>
 
-            <ButtonLink href="/how-it-works/" arrow>
+            <ButtonLink href="/how-it-works/" arrow className="self-start">
               Explore the process
             </ButtonLink>
           </div>

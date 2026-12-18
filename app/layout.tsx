@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { ConsentBanner } from "@/components/site/consent-banner";
 import { JsonLd } from "@/components/site/json-ld";
 import { getGlobalSchemas } from "@/lib/jsonld";
 import { REVEAL_SCRIPT } from "@/lib/reveal-script";
+import { ANALYTICS_SCRIPT } from "@/lib/analytics-script";
 import { LOCALE, SITE_NAME, SITE_URL, GOOGLE_SITE_VERIFICATION } from "@/lib/site";
 import "./globals.css";
 
@@ -54,7 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         ))}
         <div className="flex min-h-full flex-1 flex-col">{children}</div>
         <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />
-        <ConsentBanner />
+        <script dangerouslySetInnerHTML={{ __html: ANALYTICS_SCRIPT }} />
       </body>
     </html>
   );

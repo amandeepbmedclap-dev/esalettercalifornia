@@ -53,7 +53,7 @@ export function PageCard({
           <Icon aria-hidden className="size-5" />
         </span>
         {num && (
-          <span className="font-mono-label text-xs text-[#A8A8A8] transition-colors group-hover:text-[#0A0A0A]">
+          <span className="font-mono-label text-xs text-[#6B6B6B] transition-colors group-hover:text-[#0A0A0A]">
             {num}
           </span>
         )}

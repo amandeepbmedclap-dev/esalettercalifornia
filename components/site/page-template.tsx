@@ -301,7 +301,7 @@ function ChapterBody({
                   <div className="lg:col-span-4">
                     <div className="lg:sticky lg:top-28">
                       <DirectionalReveal direction="up">
-                        <span className="font-mono-label text-sm text-[#A8A8A8]">
+                        <span className="font-mono-label text-sm text-[#6B6B6B]">
                           {String(i + 1).padStart(2, "0")}/
                         </span>
                         <h2
@@ -623,7 +623,7 @@ function CardsBody({ path, Intro, sections }: BodyProps) {
                     <span className="flex size-10 items-center justify-center rounded-full bg-[#F9B649] text-sm font-medium text-[#0A0A0A]">
                       {i + 1}
                     </span>
-                    <span className="font-mono-label text-xs text-[#A8A8A8]">{num(i)}</span>
+                    <span className="font-mono-label text-xs text-[#6B6B6B]">{num(i)}</span>
                   </div>
                   <h2
                     id={sec.id}
@@ -696,7 +696,7 @@ function DocumentBody({ path, Intro, sections }: BodyProps) {
                         href={`#${sec.id}`}
                         className="group flex gap-3 rounded-lg px-2 py-1.5 text-sm text-[#0A0A0A]/80 transition-colors hover:bg-white hover:text-[#0A0A0A]"
                       >
-                        <span className="font-mono-label w-7 shrink-0 text-xs leading-5 text-[#A8A8A8] group-hover:text-[#0A0A0A]">
+                        <span className="font-mono-label w-7 shrink-0 text-xs leading-5 text-[#6B6B6B] group-hover:text-[#0A0A0A]">
                           {num(i)}
                         </span>
                         <span className="leading-5">{sec.title}</span>
@@ -710,7 +710,7 @@ function DocumentBody({ path, Intro, sections }: BodyProps) {
               {sections.map((sec, i) => (
                 <DirectionalReveal key={sec.id || i} direction="up" distance={60}>
                   <section aria-labelledby={sec.id} className="border-b border-black/[0.06] pb-14 last:border-0">
-                    <span className="font-mono-label text-xs text-[#A8A8A8]">{num(i)}</span>
+                    <span className="font-mono-label text-xs text-[#6B6B6B]">{num(i)}</span>
                     <h2
                       id={sec.id}
                       className="mt-2 scroll-mt-28 text-2xl font-medium leading-[1.2] tracking-[-0.03em] text-[#0A0A0A] sm:text-[30px]"

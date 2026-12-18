@@ -51,7 +51,7 @@ export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;
 /** Target of Apply / Start evaluation buttons: the intake survey, or /apply/ if none is set. */
 export const APPLY_HREF = business.intakeUrl ?? "/apply/";
 
-/** GA4 measurement ID (public). Loaded only after the visitor allows analytics in the consent banner. */
+/** GA4 measurement ID (public), loaded on every page by lib/analytics-script.ts. */
 export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_ID || "G-13SK9Y9RWT";
 
 /** Google Search Console HTML-tag verification token. */

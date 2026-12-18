@@ -104,7 +104,7 @@ export function LogoMarquee({
 
       {/* Mobile 2-column clean grid */}
       <Container className="md:hidden">
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-4 text-[#7A7A7A]">
+        <ul className="grid grid-cols-2 gap-x-4 gap-y-4 text-[#6B6B6B]">
           {items.slice(0, 6).map((item) => (
             <li key={item.label} className="flex items-center gap-2 text-xs font-medium tracking-[-0.01em]">
               <MarqueeGlyph mark={item.mark} />

@@ -55,7 +55,7 @@ We do not sell personal information, and we do not share health information for 
 
 ## Cookies and analytics
 
-Our website uses cookies that are necessary for it to function and stay secure. Where we use analytics or marketing cookies, we ask for your consent first and you can change your choice at any time.
+Our website uses cookies that are necessary for it to function and stay secure. We also use Google Analytics, which sets cookies to measure how visitors use our public pages, such as which guides are read. Google Analytics does not run if your browser sends a Global Privacy Control signal, and you can block or delete these cookies in your browser settings.
 
 Our intake forms and patient portal run on a HIPAA-compliant platform. We do not place analytics or advertising pixels on pages where you enter health information, and we do not send health information to analytics or advertising providers.
 

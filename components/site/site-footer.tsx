@@ -61,7 +61,7 @@ export function SiteFooter() {
           >
             {groups.map((g) => (
               <div key={g.label}>
-                <h3 className="mb-4 text-sm font-normal tracking-[-0.01em] text-[#A8A8A8]">
+                <h3 className="mb-4 text-sm font-normal tracking-[-0.01em] text-[#6B6B6B]">
                   {g.label}
                 </h3>
                 <ul className="space-y-2.5 text-[16px] font-medium text-[#0A0A0A]">
