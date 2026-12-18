@@ -613,7 +613,7 @@
   color: var(--medora-ink);
 }
 
-/* ---- Scroll reveals (played by public/reveal.js) ---------------------- */
+/* ---- Scroll reveals (played by lib/reveal-script.ts) ---------------------- */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
   html:not(.reveal-off) [data-reveal],
   html:not(.reveal-off) [data-reveal-item] {

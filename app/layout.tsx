@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { ConsentBanner } from "@/components/site/consent-banner";
 import { JsonLd } from "@/components/site/json-ld";
-import Script from "next/script";
 import { MotionProvider } from "@/components/site/motion-provider";
 import { getGlobalSchemas } from "@/lib/jsonld";
+import { REVEAL_SCRIPT } from "@/lib/reveal-script";
 import { LOCALE, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MotionProvider>
           <div className="flex min-h-full flex-1 flex-col">{children}</div>
         </MotionProvider>
-        <Script src="/reveal.js" strategy="beforeInteractive" />
+        <script dangerouslySetInnerHTML={{ __html: REVEAL_SCRIPT }} />
         <ConsentBanner />
       </body>
     </html>

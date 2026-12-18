@@ -18,7 +18,7 @@ export function HomeHero({ h1 }: { h1: string }) {
               src="/images/hero-rest.jpg"
               alt="A dog and a cat resting together on a sunlit couch"
               fill
-              priority
+              fetchPriority="high"
               loading="eager"
               sizes="100vw"
               className="object-cover"

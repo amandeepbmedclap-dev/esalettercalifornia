@@ -69,7 +69,7 @@ export function Logo({ className = "h-10 w-auto md:h-11", priority = false }: { 
       src={logo}
       alt={SITE_NAME}
       className={className}
-      priority={priority}
+      loading={priority ? "eager" : "lazy"}
       sizes="140px"
     />
   );

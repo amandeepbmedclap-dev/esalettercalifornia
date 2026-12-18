@@ -184,7 +184,7 @@ function InnerHero({
               src={hero.src}
               alt={hero.alt}
               fill
-              priority
+              fetchPriority="high"
               loading="eager"
               sizes="100vw"
               className={`object-cover ${hero.position ?? "object-center"}`}
@@ -441,7 +441,7 @@ function HeroPhoto({ path, sizes, className = "" }: { path: string; sizes: strin
         src={hero.src}
         alt={hero.alt}
         fill
-        priority
+        fetchPriority="high"
         loading="eager"
         sizes={sizes}
         className={`object-cover ${hero.position ?? "object-center"}`}

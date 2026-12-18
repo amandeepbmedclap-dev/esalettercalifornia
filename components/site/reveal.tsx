@@ -1,6 +1,6 @@
 /**
  * Server-renderable scroll effects. They ship no React state or Motion code:
- * entrances are played by `public/reveal.js` (one shared IntersectionObserver
+ * entrances are played by the inline script in `lib/reveal-script.ts` (one shared IntersectionObserver
  * + Web Animations), and parallax / word scrubbing use CSS scroll-driven
  * animations. This keeps each page's hydration cost small on mobile.
  */
@@ -8,7 +8,7 @@ import type { CSSProperties, HTMLAttributes, ReactNode } from "react";
 
 type Direction = "up" | "down" | "left" | "right" | "up-left" | "up-right" | "scale" | "none";
 
-/** Encodes an entrance for reveal.js: x, y, scale, delay, duration, blur. */
+/** Encodes an entrance for the reveal script: x, y, scale, delay, duration, blur. */
 function revealAttr(x: number, y: number, scale: number, delay: number, duration: number, blur: boolean) {
   return [x, y, scale, delay, duration, blur ? 1 : 0].join(",");
 }
