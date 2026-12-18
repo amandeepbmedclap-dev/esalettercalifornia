@@ -18,7 +18,7 @@ The intake is for the physician's evaluation. It is not posted, and it is not a 
 
 Choose an emotional support animal evaluation if you need housing protection for a companion animal and you do not need the dog to accompany you into stores or onto a plane. Choose a psychiatric service dog evaluation if the dog is individually trained to perform a specific task related to a psychiatric disability. The [comparison](/esa-vs-psd/) page is the decision aid. Applying for the wrong letter wastes the 30-day clock.
 
-Students should also read [campus housing](/housing/esa-in-college-campus-housing/). Condo owners should read the [HOA guide](/housing/esa-in-hoa-and-condo-communities/). Travelers who hope to fly should read [ESA air travel after 2021](/travel/esa-air-travel-rules-after-2021/) before they assume a letter is a boarding pass.
+Students should also read [campus housing](/housing/). Condo owners should read the [HOA guide](/housing/). Travelers who hope to fly should read [ESA air travel after 2021](/travel/) before they assume a letter is a boarding pass.
 
 ## After you submit
 

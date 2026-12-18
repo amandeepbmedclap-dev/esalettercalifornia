@@ -28,9 +28,9 @@ A refund is not the same thing as a guarantee that you will qualify. The physici
 
 ## Renewals and more than one animal
 
-Housing providers sometimes ask for updated documentation when a lease renews or when you move. A renewal is a new clinical look at your need, not a reprint of an old PDF. The guide to [ESA letter renewal](/esa-letter/esa-letter-renewal/) explains when people usually update a letter.
+Housing providers sometimes ask for updated documentation when a lease renews or when you move. A renewal is a new clinical look at your need, not a reprint of an old PDF. The guide to [ESA letter renewal](/esa-letter/) explains when people usually update a letter.
 
-More than one animal is possible only when each animal is tied to a disability-related need. It is not automatic because you have two pets. See [multiple emotional support animals](/esa-letter/multiple-emotional-support-animals/).
+More than one animal is possible only when each animal is tied to a disability-related need. It is not automatic because you have two pets. See [multiple emotional support animals](/esa-letter/).
 
 ## How pricing relates to the law
 
@@ -44,4 +44,4 @@ Current dollar amounts are published on this page when the practice confirms the
 
 Know which letter you need, ESA or psychiatric service dog, before you book. Know your housing deadline so the 30 days fit. Have a plain description of how the animal helps you, without turning it into a script. And read the refund policy so you know what happens if the physician does not find a disability-related need.
 
-If a landlord has already rejected a letter, the [rejected letter guide](/housing/landlord-rejected-esa-letter/) is more useful than rushing a second instant document. A second letter only helps if it comes from a licensed clinician and meets the statute.
+If a landlord has already rejected a letter, the [rejected letter guide](/housing/) is more useful than rushing a second instant document. A second letter only helps if it comes from a licensed clinician and meets the statute.

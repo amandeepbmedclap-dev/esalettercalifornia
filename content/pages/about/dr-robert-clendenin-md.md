@@ -18,7 +18,7 @@ The physician also does not promise that every applicant will qualify. People wh
 
 ## Telehealth and the 30-day relationship
 
-California allows licensed physicians to provide care by telehealth, and AB 468 applies the same documentation rules whether the evaluation is in person or remote. The 30-day relationship for an emotional support dog is not waived because the visit is on a screen. You should expect a first visit, follow-up during that period, and a determination at the end. [What to expect](/how-it-works/telehealth-evaluation-what-to-expect/) describes the shape of the visit. [The timeline](/how-it-works/the-30-day-ab-468-timeline/) describes the clock.
+California allows licensed physicians to provide care by telehealth, and AB 468 applies the same documentation rules whether the evaluation is in person or remote. The 30-day relationship for an emotional support dog is not waived because the visit is on a screen. You should expect a first visit, follow-up during that period, and a determination at the end. [What to expect](/how-it-works/) describes the shape of the visit. [The timeline](/how-it-works/) describes the clock.
 
 ## Privacy of the evaluation
 

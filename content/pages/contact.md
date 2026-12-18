@@ -6,7 +6,7 @@ This is not an emergency service. If you are in crisis, call or text 988, or cal
 
 ## What to use instead of a general inbox
 
-Scheduling and clinical questions belong in the evaluation, not in a public form that collects health details on a marketing site. When you are ready to be seen, [apply](/apply/) hands the intake to a HIPAA-capable processor. Questions about the visit itself are answered in [what to expect](/how-it-works/telehealth-evaluation-what-to-expect/). Questions about timing for an emotional support dog are answered in the [30-day AB 468 timeline](/how-it-works/the-30-day-ab-468-timeline/).
+Scheduling and clinical questions belong in the evaluation, not in a public form that collects health details on a marketing site. When you are ready to be seen, [apply](/apply/) hands the intake to a HIPAA-capable processor. Questions about the visit itself are answered in [what to expect](/how-it-works/). Questions about timing for an emotional support dog are answered in the [30-day AB 468 timeline](/how-it-works/).
 
 Housing questions, including pet fees, breed rules, campus dorms, and a rejected letter, live in the [housing hub](/housing/). Travel questions, including why an ESA letter is not a boarding document after 2021, live in the [travel hub](/travel/). License questions should go to the [verification guide](/about/verify-our-license/) and to the Medical Board's own lookup, not to a promise on a webpage.
 
