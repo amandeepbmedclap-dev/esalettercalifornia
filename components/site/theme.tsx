@@ -1,7 +1,5 @@
 /**
- * Design system: one color + icon per silo (README legend: green=ESA,
- * lime=Qualifying Conditions, amber=PSD, blue=Housing, purple=Travel,
- * pink=Locations, teal=How it works), shared by heroes, cards, chips and footer.
+ * Design system tokens and silo icon mappings aligned with the Medora aesthetic.
  */
 import {
   BadgeCheck,
@@ -24,29 +22,31 @@ import {
 import type { SitePage } from "@/lib/data";
 
 export const colors = {
-  ink: "#2B1B3D",
-  primary: "#595AE4",
-  lavender: "#E5C6FF",
-  cream: "#F9F8F4",
-  sky: "#A7EFFD",
-  mint: "#ACFAB5",
+  ink: "#0A0A0A",
+  muted: "#4D4D4D",
+  subtle: "#A8A8A8",
+  cream: "#F3F1EB",
+  warm: "#F8F4F1",
+  lime: "#F9B649",
+  navy: "#212733",
+  white: "#FFFFFF",
 };
 
 export type Theme = { bg: string; border: string; text: string; Icon: LucideIcon };
 
 const SILO_THEMES: Record<string, Theme> = {
-  "Silo 1 - ESA Letters": { bg: "#C9F7CF", border: "#22A55A", text: "#0F5130", Icon: FileCheck2 },
-  "Silo 2 - Psychiatric Service Dogs": { bg: "#FCDCBF", border: "#E28743", text: "#7A3A0C", Icon: Dog },
-  "Silo 3 - Qualifying Conditions": { bg: "#E8F5B5", border: "#84B516", text: "#3F5A06", Icon: Brain },
-  "Silo 4 - Housing Rights": { bg: "#C2EEFE", border: "#2DA8E0", text: "#0B4A66", Icon: House },
-  "Silo 5 - Travel": { bg: "#E4D5FB", border: "#8B5CF6", text: "#4C2A93", Icon: Plane },
-  "Silo 6 - Locations": { bg: "#FBD5E8", border: "#E0498F", text: "#7D1847", Icon: MapPin },
-  "Silo 7 - How It Works & Pricing": { bg: "#C7F2EC", border: "#14A897", text: "#0B5149", Icon: ClipboardCheck },
-  "Silo 8 - About & Trust": { bg: "#F3E8FF", border: "#595AE4", text: "#2E2C8C", Icon: ShieldCheck },
-  "Bridge page": { bg: "#FFE9A8", border: "#D9A40B", text: "#5E4500", Icon: Scale },
-  Utility: { bg: "#F3E8FF", border: "#595AE4", text: "#2E2C8C", Icon: CircleHelp },
-  Legal: { bg: "#ECEAF2", border: "#8A80A0", text: "#3B3350", Icon: Scale },
-  Home: { bg: "#F3E8FF", border: "#595AE4", text: "#2E2C8C", Icon: ShieldCheck },
+  "Silo 1 - ESA Letters": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: FileCheck2 },
+  "Silo 2 - Psychiatric Service Dogs": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: Dog },
+  "Silo 3 - Qualifying Conditions": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: Brain },
+  "Silo 4 - Housing Rights": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: House },
+  "Silo 5 - Travel": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: Plane },
+  "Silo 6 - Locations": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: MapPin },
+  "Silo 7 - How It Works & Pricing": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: ClipboardCheck },
+  "Silo 8 - About & Trust": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: ShieldCheck },
+  "Bridge page": { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: Scale },
+  Utility: { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: CircleHelp },
+  Legal: { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: Scale },
+  Home: { bg: "#F3F1EB", border: "rgba(0,0,0,0.1)", text: "#0A0A0A", Icon: ShieldCheck },
 };
 
 /** Page-specific icon overrides inside a silo. */

@@ -9,6 +9,14 @@ const HUB = "/locations/";
 const toPath = (city: string) => `${HUB}${city}/`;
 const exists = (city: string) => findPage(toPath(city))?.parent === HUB;
 
+/**
+ * Every valid slug is prerendered by generateStaticParams, so a navigation only
+ * waits for a static page. Allowing it to block keeps notFound() returning a real
+ * 404 for unknown slugs (dynamicParams is unavailable with Cache Components),
+ * instead of streaming a soft 404 from inside a Suspense boundary.
+ */
+export const instant = false;
+
 export async function generateStaticParams() {
   return getChildSlugs(HUB).map((city) => ({ city }));
 }

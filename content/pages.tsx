@@ -24,7 +24,24 @@ export type PageContent = {
   lastReviewed?: string;
   Body?: ComponentType;
   headings?: { text: string; id: string }[];
+  /** Text before the first `## ` heading. */
+  Intro?: ComponentType;
+  /** The body split at each `## ` heading, for chapter-style layouts. */
+  sections?: { title: string; id: string; Body: ComponentType }[];
 };
+
+/** Split Markdown into the intro and one chunk per `## ` heading. */
+function splitSections(source: string) {
+  const lines = source.replace(/\r\n/g, "\n").split("\n");
+  const intro: string[] = [];
+  const sections: { title: string; lines: string[] }[] = [];
+  for (const line of lines) {
+    if (line.startsWith("## ")) sections.push({ title: line.slice(3).trim().replace(/\*\*/g, ""), lines: [] });
+    else if (sections.length) sections[sections.length - 1].lines.push(line);
+    else intro.push(line);
+  }
+  return { intro: intro.join("\n").trim(), sections };
+}
 
 /** Editorial dates per path, e.g. "/esa-letter/": { datePublished: "2026-12-01", ... }. */
 export const pageDates: Record<string, Pick<PageContent, "datePublished" | "dateModified" | "lastReviewed">> = {};
@@ -44,5 +61,12 @@ export function getContent(urlPath: string): PageContent {
   if (!existsSync(file)) return dates;
   const source = readFileSync(file, "utf8");
   const Body = () => <Markdown source={source} />;
-  return { ...dates, Body, headings: getHeadings(source) };
+  const split = splitSections(source);
+  const headings = getHeadings(source);
+  const Intro = split.intro ? () => <Markdown source={split.intro} /> : undefined;
+  const sections = split.sections.map((s, i) => {
+    const chunk = s.lines.join("\n");
+    return { title: s.title, id: headings[i]?.id ?? "", Body: () => <Markdown source={chunk} /> };
+  });
+  return { ...dates, Body, headings, Intro, sections };
 }

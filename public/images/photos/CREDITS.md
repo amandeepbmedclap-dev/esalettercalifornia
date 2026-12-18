@@ -1,0 +1,39 @@
+# Photo credits
+
+Photos in this folder are from Unsplash (https://unsplash.com/license), free for commercial use. Original photo IDs:
+
+- svc-esa.jpg: https://images.unsplash.com/photo-1513358871990-102f3297ee12
+- svc-psd.jpg: https://images.unsplash.com/photo-1687379840286-dceac4d8c17b
+- svc-telehealth.jpg: https://images.unsplash.com/photo-1753685726311-e25c0baa55c6
+- svc-compare.jpg: https://images.unsplash.com/photo-1794259475091-43f1e016ebcb
+- guide-esa.jpg: https://images.unsplash.com/photo-1557495235-340eb888a9fb
+- guide-housing.jpg: https://images.unsplash.com/photo-1520038410233-7141be7e6f97
+- guide-psd.jpg: https://images.unsplash.com/photo-1696271929832-6a91a90b5884
+- scen-renters.jpg: https://images.unsplash.com/photo-1766764739560-6f79a2239e94
+- scen-campus.jpg: https://images.unsplash.com/photo-1753685723058-b81cd0a9111e
+- scen-hoa.jpg: https://images.unsplash.com/photo-1776790810994-2c91ee4965b3
+- scen-travel.jpg: https://images.unsplash.com/photo-1696875135742-c3044510c9e2
+- home-park.jpg: https://images.unsplash.com/photo-1794395726050-44376f801e07
+- home-beach.jpg: https://images.unsplash.com/photo-1567644495368-82cb64d087f4
+- home-ab468.jpg: https://images.unsplash.com/photo-1681741179058-e8a7a7cf77a9
+- home-physician.jpg: https://images.unsplash.com/photo-1550943247-c51407364bd8
+- home-puppy.jpg: https://images.unsplash.com/photo-1760615303386-d025db9d6ae2
+- home-cta.jpg: https://images.unsplash.com/photo-1592951117963-65956c1ce051
+- about-1.jpg: https://images.unsplash.com/photo-1601758124331-9410bf99002f
+- about-2.jpg: https://images.unsplash.com/photo-1507568237455-03228e5ddb7e
+- about-3.jpg: https://images.unsplash.com/photo-1703907516003-2d24064733ea
+- blog-1.jpg: https://images.unsplash.com/photo-1632252036457-f6d3dab5572f
+- blog-2.jpg: https://images.unsplash.com/photo-1526363269865-60998e11d82d
+- blog-3.jpg: https://images.unsplash.com/photo-1793302572701-fca330e2c322
+- blog-4.jpg: https://images.unsplash.com/photo-1450778869180-41d0601e046e
+- blog-feat.jpg: https://images.unsplash.com/photo-1712746438645-eabe483784be
+- contact.jpg: https://images.unsplash.com/photo-1753685727983-8791d2ed7992
+- cta-default.jpg: https://images.unsplash.com/photo-1687499559149-5fc8f33cbdb9
+- hero-a.jpg: https://images.unsplash.com/photo-1783441286719-5ac5286e98e4
+- hero-b.jpg: https://images.unsplash.com/photo-1583795128727-6ec3642408f8
+- hero-c.jpg: https://images.unsplash.com/photo-1705351738397-0557d8c23d13
+- hero-d.jpg: https://images.unsplash.com/photo-1794071197004-a1275a3e0d09
+- hero-e.jpg: https://images.unsplash.com/photo-1589965716319-4a041b58fa8a
+- hero-f.jpg: https://images.unsplash.com/photo-1510563800743-aed236490d08
+- hero-g.jpg: https://images.unsplash.com/photo-1786684597670-f90b4f752cd2
+- hero-h.jpg: https://images.unsplash.com/photo-1603314585442-ee3b3c16fbcf

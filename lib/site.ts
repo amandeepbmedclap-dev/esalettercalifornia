@@ -11,7 +11,7 @@ export const LOCALE = "en-US";
 
 export const business = {
   /** Customer-support email, e.g. "support@esalettercalifornia.com". [CONFIRM] */
-  email: null as string | null,
+  email: "contact@esalettercalifornia.com" as string | null,
   /** E.164 or display phone, e.g. "+1-213-555-0100". [CONFIRM] */
   telephone: null as string | null,
   /** Evaluation prices in USD, e.g. "149". [CONFIRM] */
@@ -38,7 +38,7 @@ export const business = {
     addressRegion: "CA",
     postalCode: "90017",
   },
-  hours: "Mon–Sat, 9:00 AM – 6:00 PM",
+  hours: "Mon–Sat, 9:00 AM – 6:00 PM · Sun Closed",
 };
 
 export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;

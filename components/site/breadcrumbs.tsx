@@ -17,14 +17,14 @@ export function getTrail(path: string) {
  * Visible breadcrumb, matching the BreadcrumbList JSON-LD (same names, same
  * order, taken from the sheet's "Breadcrumb trail" column).
  */
-export function Breadcrumbs({ path }: { path: string }) {
+export function Breadcrumbs({ path, light = false }: { path: string; light?: boolean }) {
   const page = getPage(path);
   if (page.depth === 0) return null;
   const trail = getTrail(path);
   const names = page.breadcrumb;
 
   return (
-    <nav aria-label="Breadcrumb" className="text-sm font-medium text-[#2B1B3D]/70">
+    <nav aria-label="Breadcrumb" className={light ? "text-xs text-white/75" : "text-xs text-[#4D4D4D]"}>
       <ol className="flex flex-wrap items-center gap-1.5">
         {trail.map((p, i) => {
           const last = i === trail.length - 1;
@@ -32,14 +32,14 @@ export function Breadcrumbs({ path }: { path: string }) {
           return (
             <li key={p.path} className="flex items-center gap-1.5">
               {last ? (
-                <span aria-current="page" className="text-[#2B1B3D] font-semibold">
+                <span aria-current="page" className={light ? "font-medium text-white" : "font-medium text-[#0A0A0A]"}>
                   {name}
                 </span>
               ) : (
                 <>
                   <Link
                     href={p.path}
-                    className="rounded hover:text-[#595AE4] hover:underline underline-offset-4"
+                    className="rounded underline-offset-4 hover:underline"
                   >
                     {name}
                   </Link>

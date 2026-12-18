@@ -129,9 +129,9 @@ function parse(lines: string[]): Block[] {
 }
 
 const BOX_STYLES: Record<string, { cls: string; Icon: typeof Info; label: string }> = {
-  takeaways: { cls: "border-[#22A55A] bg-[#E3FBE6]", Icon: Lightbulb, label: "Key takeaways" },
-  callout: { cls: "border-[#595AE4] bg-[#F3E8FF]", Icon: Info, label: "Good to know" },
-  warning: { cls: "border-[#E28743] bg-[#FFF1E3]", Icon: AlertTriangle, label: "Important" },
+  takeaways: { cls: "border-black/10 bg-[#F3F1EB]", Icon: Lightbulb, label: "Key takeaways" },
+  callout: { cls: "border-black/10 bg-[#F8F4F1]", Icon: Info, label: "Good to know" },
+  warning: { cls: "border-[#0A0A0A]/20 border-l-4 border-l-[#0A0A0A] bg-[#F3F1EB]", Icon: AlertTriangle, label: "Important" },
 };
 
 function render(blocks: Block[], key = "b"): ReactNode[] {

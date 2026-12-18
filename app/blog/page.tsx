@@ -1,25 +1,155 @@
+import Image from "next/image";
+import Link from "next/link";
 import { cacheLife } from "next/cache";
-import { StandardPage } from "@/components/site/page-template";
+import { ArrowDown } from "lucide-react";
+import { JsonLd } from "@/components/site/json-ld";
+import { SteppedCtaBanner } from "@/components/site/medora-interactive";
+import {
+  StaggerGrid,
+  StaggerItem,
+} from "@/components/site/reveal";
+import { PageShell } from "@/components/site/page-template";
+import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { Container, Eyebrow } from "@/components/site/ui";
+import { getContent } from "@/content/pages";
+import { getPage } from "@/lib/data";
+import { getPageGraph } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/metadata";
 
 const PATH = "/blog/";
 export const metadata = buildMetadata(PATH);
 
+const FEATURED_GUIDES = [
+  {
+    href: "/esa-letter/",
+    category: "ESA Documentation",
+    tag: "Core Guide",
+    title: "Emotional Support Animal (ESA) letters in California: AB 468 rules, eligibility, and steps.",
+    image: "/images/photos/blog-1.jpg",
+    alt: "A ginger kitten asleep on a cosy bed",
+  },
+  {
+    href: "/housing/",
+    category: "Fair Housing & FEHA",
+    tag: "Tenant Rights",
+    title: "California housing protections: no-pets policies, pet fees, deposits, and HOA rules.",
+    image: "/images/photos/blog-2.jpg",
+    alt: "A couple sitting on a sofa with their poodle",
+  },
+  {
+    href: "/psychiatric-service-dog/",
+    category: "ADA & Task Training",
+    tag: "Service Dogs",
+    title: "Psychiatric service dog letters, task training standards, and public access rights.",
+    image: "/images/photos/blog-3.jpg",
+    alt: "A Rhodesian Ridgeback on a leash in a busy street",
+  },
+  {
+    href: "/esa-vs-psd/",
+    category: "Legal Comparison",
+    tag: "Bridge Guide",
+    title: "ESA vs. Psychiatric Service Dog: choosing the right path for your needs.",
+    image: "/images/photos/blog-4.jpg",
+    alt: "A dog and a cat cuddled up together on the grass",
+  },
+];
+
 /**
  * Blog index revalidates daily (Cache Components equivalent of revalidate = 86400).
- * The blueprint has no posts yet. When posts exist, list them here and paginate
- * as /blog/page/2/ with a self-referencing canonical and a unique title.
+ * Styled after Medora's /blog 50/50 split hero + 2-column article showcase.
  */
 export default async function Page() {
   "use cache";
   cacheLife("days");
+  const page = getPage(PATH);
+  const article = getContent(PATH);
+  const Article = article.Body;
+
   return (
-    <StandardPage path={PATH}>
-      <section>
-        <p className="rounded-[28px] border border-[#2B1B3D]/8 bg-white p-6 font-medium text-[#2B1B3D]/80 shadow-[0_8px_24px_-12px_rgba(43,27,61,0.12)] md:p-8">
-          New articles are on the way. Until then, explore our guides from the menu above.
-        </p>
+    <PageShell bleed>
+      <JsonLd data={getPageGraph(PATH)} />
+
+      {/* Medora /blog 50/50 split hero */}
+      <section data-hero="light" className="grid min-h-[78vh] bg-[#F3F1EB] pt-16 lg:grid-cols-2 lg:pt-0">
+        <div className="relative min-h-[340px] overflow-hidden lg:min-h-full">
+          <Image
+            src="/images/photos/blog-feat.jpg"
+            alt="A woman reading by a sunny window with her dogs"
+            fill
+            priority
+            loading="eager"
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/25 lg:hidden" />
+        </div>
+
+        <div className="flex flex-col justify-between px-6 py-12 sm:px-12 lg:px-16 lg:pb-16 lg:pt-32">
+          <div>
+            <Breadcrumbs path={PATH} />
+            <div className="mt-5">
+              <Eyebrow>California Insights</Eyebrow>
+            </div>
+            <h1 className="mt-5 text-4xl font-normal leading-[1.08] tracking-[-0.04em] text-[#0A0A0A] sm:text-5xl lg:text-[56px]">
+              {page.seo.h1}
+            </h1>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-[#4D4D4D] md:text-base">
+              {page.seo.description}
+            </p>
+          </div>
+
+          <div className="mt-10 flex items-center gap-4">
+            <a
+              href="#articles"
+              className="group inline-flex items-center gap-3 text-sm font-medium text-[#0A0A0A]"
+            >
+              <span>Explore guides</span>
+              <span className="flex size-11 items-center justify-center rounded-full border border-black/15 bg-white transition-transform duration-300 group-hover:translate-y-1">
+                <ArrowDown className="size-4" aria-hidden />
+              </span>
+            </a>
+          </div>
+        </div>
       </section>
-    </StandardPage>
+
+      <section id="articles" className="bg-white py-20 md:py-28">
+        <Container>
+          {Article ? (
+            <article className="prose-content mb-14">
+              <Article />
+            </article>
+          ) : null}
+
+          {/* Medora /blog 2-column staggered guide cards */}
+          <StaggerGrid stagger={0.08} className="grid gap-10 md:grid-cols-2">
+            {FEATURED_GUIDES.map((guide, i) => (
+              <StaggerItem key={guide.href} className={i % 2 === 1 ? "md:mt-10" : ""}>
+                <Link href={guide.href} className="group block">
+                  <div className="photo-frame relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#F3F1EB]">
+                    <Image
+                      src={guide.image}
+                      alt={guide.alt}
+                      fill
+                      sizes="(min-width: 768px) 46vw, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="mt-4 flex items-center justify-between text-xs text-[#4D4D4D]">
+                    <span>{guide.category}</span>
+                    <span>{guide.tag}</span>
+                  </div>
+                  <div className="medora-accent-rule my-3" />
+                  <h2 className="text-xl font-medium leading-snug tracking-[-0.02em] text-[#0A0A0A] transition-opacity group-hover:opacity-75 sm:text-2xl">
+                    {guide.title}
+                  </h2>
+                </Link>
+              </StaggerItem>
+            ))}
+          </StaggerGrid>
+        </Container>
+      </section>
+
+      <SteppedCtaBanner label="Start evaluation" href="/apply/" />
+    </PageShell>
   );
 }

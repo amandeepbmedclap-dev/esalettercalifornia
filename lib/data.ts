@@ -136,8 +136,15 @@ export function getFooterGroups() {
   })).filter((g) => g.items.length);
 }
 
+/** Sheet silo names that are internal labels, shown to visitors as these. */
+const SILO_DISPLAY: Record<string, string> = {
+  "Bridge page": "Comparison Guide",
+  Utility: "Resources",
+  Legal: "Legal & Privacy",
+};
+
 export function siloLabel(silo: string) {
-  return silo.replace(/^Silo \d+ - /, "");
+  return SILO_DISPLAY[silo] ?? silo.replace(/^Silo \d+ - /, "");
 }
 
 /** All FAQs planned for a page (answered or not). */

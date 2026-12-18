@@ -43,3 +43,29 @@ A legitimate California ESA letter comes from a licensed provider after a genuin
 :::callout Your privacy
 Your letter confirms that you have a disability and a disability-related need for your animal. It does not need to name your diagnosis, and landlords cannot require your medical records.
 :::
+
+## Housing, campus, and HOA requests
+
+Most people come here because a no-pets lease, a breed rule, or an HOA restriction is in the way of the animal they already rely on. Federal fair housing law and California's Fair Employment and Housing Act both treat an emotional support animal as a reasonable accommodation, not as a pet. That is why an approved animal is not subject to pet rent, pet deposits, or breed and weight limits. The same idea applies in many college dorms and in condominium communities, which are housing providers under those laws.
+
+A letter does not by itself change the lease. You still make a request, usually in writing, and you give the housing provider reliable documentation of a disability-related need. Our [housing rights](/housing/) guides walk through fees, denials, campus housing, and what to do if a landlord rejects a letter. If you are comparing an emotional support animal with a trained psychiatric service dog, start with [ESA versus psychiatric service dog](/esa-vs-psd/).
+
+## What the letter does not do
+
+An emotional support animal letter is not a license to take an untrained animal into restaurants, shops, or the cabin of an airplane. Those public-access rights belong to task-trained service dogs under the ADA and, for air travel, the Department of Transportation's service animal rules. Websites that sell a registration number, a vest, or a certificate and promise that an ESA can go anywhere are describing something California law does not provide. Landlords who know the rules look for a clinician's license, not a registry ID.
+
+If your dog is individually trained to do work that helps with a psychiatric disability, such as interrupting a panic attack or waking you from a nightmare, the right documentation is a psychiatric service dog evaluation. Read [how to get a PSD letter](/psychiatric-service-dog/how-to-get-a-psd-letter/) and the guide to [tasks a psychiatric service dog performs](/psychiatric-service-dog/tasks-a-psychiatric-service-dog-performs/).
+
+## Timing under AB 468
+
+For an emotional support dog, California Health and Safety Code section 122318 requires the provider to have a client relationship with you for at least 30 days before issuing documentation, and to complete a clinical evaluation of your need. That rule is why same-day dog letters are not a safe shortcut. Plan backward from a move-in date, a lease renewal, or a campus housing deadline, and start the relationship early. The [30-day timeline](/how-it-works/the-30-day-ab-468-timeline/) explains what happens between the first visit and the letter.
+
+Letters for animals other than dogs, and letters for psychiatric service dogs, are not written to that same 30-day statute. They still depend on a real clinical evaluation by a California-licensed physician. No letter is issued when the physician does not find a disability-related need.
+
+## City by city, the rules stay statewide
+
+Telehealth means the evaluation is the same in Los Angeles, San Diego, San Jose, Sacramento, Fresno, Oakland, and smaller cities. Local rent ordinances and campus policies can change the practical steps, which is why we publish [city guides](/locations/). The clinical standard does not change with the ZIP code: a California license, a genuine evaluation, and, for an emotional support dog, the AB 468 relationship.
+
+## How to choose a next step
+
+If you need housing protection for a companion animal, read the [ESA letter guide](/esa-letter/) and then [who qualifies](/esa-letter/who-qualifies-for-an-esa/). If you need public access or air travel with a trained dog, start with the [psychiatric service dog hub](/psychiatric-service-dog/). If you are unsure, the comparison page is the shortest way to tell the two apart. When you are ready for an evaluation, [see how the process works](/how-it-works/) and [what the visit is like](/how-it-works/telehealth-evaluation-what-to-expect/). Fees, refunds if you do not qualify, and what the letter includes are covered on the [pricing](/pricing/) page.

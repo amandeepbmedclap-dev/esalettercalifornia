@@ -1,56 +1,76 @@
 import Link from "next/link";
-import { Clock, MapPin } from "lucide-react";
-import { FooterPetWalkers } from "@/components/footer-pet-walkers";
-import { ScallopDivider } from "@/components/scallop-divider";
+import { ArrowUpRight } from "lucide-react";
 import { getFooterGroups } from "@/lib/data";
 import { business, SITE_NAME } from "@/lib/site";
-import { Logo } from "./logo";
-import { ButtonLink } from "./ui";
+import {
+  DirectionalReveal,
+} from "./reveal";
+import { ButtonLink, Container } from "./ui";
 
-/** Sitewide footer. Links come from the sheet's "In footer" column, grouped by silo. */
+const TRUST_BAR_LINKS = [
+  { label: "Verify CA License", href: "/about/verify-our-license/" },
+  { label: "ESA Letter Guide", href: "/esa-letter/" },
+  { label: "HIPAA Notice", href: "/hipaa-notice-of-privacy-practices/" },
+  { label: "Contact Care", href: "/contact/" },
+];
+
+/**
+ * Medora architectural white footer:
+ * - Left statement + lime CTA, right blueprint link columns
+ * - Full-width #F3F1EB cream quick-trust strip with ↗ links
+ * - Practice metadata & crisis helpline legal row
+ */
 export function SiteFooter() {
   const groups = getFooterGroups();
   const { address } = business;
 
   return (
-    <footer className="relative w-full overflow-hidden bg-[#A7EFFD] text-[#19525D]">
-      <ScallopDivider color="#F9F8F4" bgColor="#A7EFFD" height={32} />
-      <div className="mx-auto max-w-7xl px-5 pt-12 sm:px-8 md:px-12">
-        <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <Link href="/" aria-label={`${SITE_NAME} home`} className="inline-block rounded-xl">
-              <Logo className="h-16 w-auto" />
-            </Link>
-            <p className="mt-5 max-w-sm text-sm font-medium leading-relaxed text-[#19525D]/85">
-              Telehealth evaluations for emotional support animal and psychiatric service dog
-              letters with a California-licensed physician, following AB 468.
-            </p>
-            <ul className="mt-5 space-y-2 text-sm font-semibold">
-              <li className="flex gap-2">
-                <MapPin aria-hidden className="mt-0.5 size-4 shrink-0" />
-                {address.streetAddress}, {address.addressLocality}, {address.addressRegion}{" "}
-                {address.postalCode}
-              </li>
-              <li className="flex gap-2">
-                <Clock aria-hidden className="mt-0.5 size-4 shrink-0" />
-                {business.hours}
-              </li>
-            </ul>
-            <ButtonLink href="/apply/" className="mt-6">
-              Start evaluation
-            </ButtonLink>
+    <footer className="relative w-full overflow-hidden bg-white pt-16 text-[#0A0A0A] md:pt-28">
+      {/* Subtle Medora 5-column architectural backdrop lines (15% / 20% / 25% / 25% / 15%) */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 mx-auto flex max-w-[1360px]"
+      >
+        <div className="h-full w-[15%] border-r border-black/[0.04]" />
+        <div className="h-full w-[20%] border-r border-black/[0.04]" />
+        <div className="h-full w-[25%] border-r border-black/[0.04]" />
+        <div className="h-full w-[25%] border-r border-black/[0.04]" />
+        <div className="h-full w-[15%]" />
+      </div>
+
+      <Container className="relative z-10">
+        <DirectionalReveal direction="up">
+          <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <h2 className="max-w-md text-[28px] font-medium leading-[1.2] tracking-[-0.03em] text-[#0A0A0A] sm:text-[34px] md:text-[40px]">
+              Telehealth ESA &amp; psychiatric service dog evaluations built around trust and California law.
+            </h2>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <ButtonLink href="/apply/" arrow>
+                Start evaluation
+              </ButtonLink>
+              <ButtonLink href="/contact/" variant="secondary">
+                Let&apos;s Talk
+              </ButtonLink>
+            </div>
           </div>
 
-          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-4 lg:col-span-8">
+          <nav
+            aria-label="Footer"
+            className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-4 lg:col-span-7"
+          >
             {groups.map((g) => (
               <div key={g.label}>
-                <h2 className="mb-4 text-xs font-black uppercase tracking-[0.16em] text-[#19525D]">
+                <h3 className="mb-4 text-sm font-normal tracking-[-0.01em] text-[#A8A8A8]">
                   {g.label}
-                </h2>
-                <ul className="space-y-2.5 text-[15px] font-semibold text-[#19525D]/80">
+                </h3>
+                <ul className="space-y-2.5 text-[16px] font-medium text-[#0A0A0A]">
                   {g.items.map((p) => (
                     <li key={p.path}>
-                      <Link href={p.path} className="rounded transition-colors hover:text-[#595AE4]">
+                      <Link
+                        href={p.path}
+                        className="medora-underline-link inline-block rounded py-0.5 transition-opacity duration-200 hover:opacity-70"
+                      >
                         {p.navLabel}
                       </Link>
                     </li>
@@ -59,31 +79,44 @@ export function SiteFooter() {
               </div>
             ))}
           </nav>
-        </div>
-
-        <div className="relative mt-10 select-none">
-          <div className="relative z-10 -mb-8 w-full sm:-mb-12">
-            <FooterPetWalkers />
           </div>
-          <p
-            aria-hidden
-            className="pointer-events-none text-center text-[7vw] font-black leading-none tracking-tighter text-[#19525D] xl:text-[92px]"
-          >
-            {SITE_NAME}
-          </p>
+        </DirectionalReveal>
+
+        {/* Medora-style #F3F1EB horizontal quick-link bar */}
+        <div className="mt-14 rounded-xl bg-[#F3F1EB] px-6 py-5 sm:px-8 sm:py-6">
+          <ul className="grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:items-center sm:justify-between">
+            {TRUST_BAR_LINKS.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="group inline-flex items-center gap-2 text-lg font-normal text-[#0A0A0A] transition-opacity hover:opacity-70 md:text-2xl"
+                >
+                  <span>{item.label}</span>
+                  <ArrowUpRight
+                    aria-hidden
+                    className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <div className="mt-6 flex flex-col gap-3 border-t border-[#19525D]/20 py-7 text-xs font-medium text-[#19525D]/80 md:flex-row md:items-start md:justify-between">
-          <p className="max-w-2xl leading-relaxed">
-            Information on this site is general and is not legal advice or a substitute for
-            professional medical care. If you are in crisis, call or text 988 (Suicide &amp; Crisis
-            Lifeline) or call 911.
+        {/* Bottom metadata & crisis notice row */}
+        <div className="mt-10 flex flex-col gap-4 border-t border-black/8 py-6 text-xs text-[#4D4D4D] md:flex-row md:items-center md:justify-between">
+          <p>
+            {address.streetAddress}, {address.addressLocality}, {address.addressRegion}{" "}
+            {address.postalCode}, USA
+            {business.email ? ` · ${business.email}` : ""} · {business.hours}
           </p>
-          <p className="whitespace-nowrap">
+          <p className="font-medium text-[#0A0A0A]">
             &copy; 2026 {SITE_NAME}. All rights reserved.
           </p>
+          <p className="max-w-md md:text-right">
+            Not legal advice. In crisis? Call or text 988 (Lifeline) or 911.
+          </p>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }
