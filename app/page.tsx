@@ -42,7 +42,7 @@ import { getContent } from "@/content/pages";
 import { getLinkBlocks, getPage, getPublishedFaqs } from "@/lib/data";
 import { getPageGraph } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/metadata";
-import { business } from "@/lib/site";
+import { business, APPLY_HREF } from "@/lib/site";
 
 const PATH = "/";
 export const metadata = buildMetadata(PATH);
@@ -828,7 +828,7 @@ export default function Home() {
       <HomeFaqSection />
       <SteppedCtaBanner
         label="Start evaluation"
-        href="/apply/"
+        href={APPLY_HREF}
         imageSrc="/images/photos/home-cta.jpg"
         imageAlt="A woman hugging her dog at sunset"
       />

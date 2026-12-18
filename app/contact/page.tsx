@@ -7,7 +7,7 @@ import {
 import { StandardPage } from "@/components/site/page-template";
 import { ButtonLink, Eyebrow } from "@/components/site/ui";
 import { buildMetadata } from "@/lib/metadata";
-import { business } from "@/lib/site";
+import { business, APPLY_HREF } from "@/lib/site";
 
 const PATH = "/contact/";
 export const metadata = buildMetadata(PATH);
@@ -93,7 +93,7 @@ export default function Page() {
                   {
                     title: "Start a clinical evaluation",
                     desc: "Begin your confidential intake and telehealth evaluation.",
-                    href: "/apply/",
+                    href: APPLY_HREF,
                     label: "Apply",
                   },
                   {
@@ -128,7 +128,7 @@ export default function Page() {
               </div>
 
               <div className="mt-7">
-                <ButtonLink href="/apply/" arrow>
+                <ButtonLink href={APPLY_HREF} arrow>
                   Start evaluation
                 </ButtonLink>
               </div>

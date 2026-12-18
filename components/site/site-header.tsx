@@ -1,5 +1,6 @@
 import { getHeaderNav } from "@/lib/data";
 import { HeaderBar } from "./header-bar";
+import { APPLY_HREF } from "@/lib/site";
 
 /**
  * Server wrapper: reads the nav from the sheet data on the server so the
@@ -12,7 +13,7 @@ export function SiteHeader() {
   return (
     <HeaderBar
       items={nav.filter((p) => p.path !== "/apply/").map((p) => ({ label: p.navLabel, href: p.path }))}
-      apply={apply ? { label: apply.navLabel, href: apply.path } : null}
+      apply={apply ? { label: apply.navLabel, href: APPLY_HREF } : null}
     />
   );
 }

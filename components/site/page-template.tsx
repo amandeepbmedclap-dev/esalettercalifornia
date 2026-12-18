@@ -13,7 +13,7 @@ import {
 } from "@/lib/data";
 import { getHowToSteps, getPageGraph } from "@/lib/jsonld";
 import { getContent } from "@/content/pages";
-import { business } from "@/lib/site";
+import { business, APPLY_HREF } from "@/lib/site";
 import { JsonLd } from "./json-ld";
 import { Breadcrumbs } from "./breadcrumbs";
 import { SiteHeader } from "./site-header";
@@ -43,7 +43,7 @@ const formatDate = (iso: string) =>
 
 /** Where conversion CTAs point: the HIPAA intake once configured, else /apply/. */
 export const ctaHref = (to: string) =>
-  to === "/apply/" && business.intakeUrl ? business.intakeUrl : to;
+  (to === "/apply/" ? APPLY_HREF : to);
 
 /** Header + footer chrome shared by every page. */
 export function PageShell({ children, bleed = false }: { children: ReactNode; bleed?: boolean }) {

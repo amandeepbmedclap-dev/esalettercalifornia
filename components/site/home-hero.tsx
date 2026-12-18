@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { HeroScrollFrame } from "./reveal";
 import { ButtonLink, Container, Eyebrow } from "./ui";
+import { APPLY_HREF } from "@/lib/site";
 
 export function HomeHero({ h1 }: { h1: string }) {
   const words = h1.split(" ");
@@ -44,7 +45,7 @@ export function HomeHero({ h1 }: { h1: string }) {
                   psychiatric service dog letters, issued the way California law requires.
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-3">
-                  <ButtonLink href="/apply/" arrow>
+                  <ButtonLink href={APPLY_HREF} arrow>
                     Start evaluation
                   </ButtonLink>
                   <ButtonLink href="/how-it-works/" variant="light">

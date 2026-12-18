@@ -23,6 +23,7 @@ import {
   SteppedOverlapCurtain,
 } from "./medora-motion";
 import { ButtonLink, Container, Eyebrow } from "./ui";
+import { APPLY_HREF } from "@/lib/site";
 
 export type ServicePathway = {
   id: string;
@@ -363,7 +364,7 @@ export function ScenarioSlider({
   eyebrow = "Housing & care pathways",
   heading = "Real California situations handled properly.",
   ctaLabel = "Start evaluation",
-  ctaHref = "/apply/",
+  ctaHref = APPLY_HREF,
   slides,
 }: {
   eyebrow?: string;

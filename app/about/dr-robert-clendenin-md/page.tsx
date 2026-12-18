@@ -6,7 +6,7 @@ import {
 import { StandardPage } from "@/components/site/page-template";
 import { ButtonLink, Eyebrow } from "@/components/site/ui";
 import { buildMetadata } from "@/lib/metadata";
-import { business } from "@/lib/site";
+import { business, APPLY_HREF } from "@/lib/site";
 
 const PATH = "/about/dr-robert-clendenin-md/";
 export const metadata = buildMetadata(PATH);
@@ -48,7 +48,7 @@ export default function Page() {
               <ButtonLink href="/about/verify-our-license/" arrow>
                 Verify license
               </ButtonLink>
-              <ButtonLink href="/apply/" variant="secondary">
+              <ButtonLink href={APPLY_HREF} variant="secondary">
                 Start evaluation
               </ButtonLink>
             </div>

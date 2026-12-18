@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getFooterGroups } from "@/lib/data";
-import { business, SITE_NAME } from "@/lib/site";
+import { business, SITE_NAME, APPLY_HREF } from "@/lib/site";
 import {
   DirectionalReveal,
 } from "./reveal";
@@ -46,7 +46,7 @@ export function SiteFooter() {
               Telehealth ESA &amp; psychiatric service dog evaluations built around trust and California law.
             </h2>
             <div className="mt-7 flex flex-wrap items-center gap-3">
-              <ButtonLink href="/apply/" arrow>
+              <ButtonLink href={APPLY_HREF} arrow>
                 Start evaluation
               </ButtonLink>
               <ButtonLink href="/contact/" variant="secondary">

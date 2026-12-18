@@ -4,7 +4,7 @@ import { ConsentBanner } from "@/components/site/consent-banner";
 import { JsonLd } from "@/components/site/json-ld";
 import { getGlobalSchemas } from "@/lib/jsonld";
 import { REVEAL_SCRIPT } from "@/lib/reveal-script";
-import { LOCALE, SITE_NAME, SITE_URL } from "@/lib/site";
+import { LOCALE, SITE_NAME, SITE_URL, GOOGLE_SITE_VERIFICATION } from "@/lib/site";
 import "./globals.css";
 
 // Self-hosted locally via next/font/local for deterministic offline/CI builds.
@@ -16,17 +16,14 @@ const inter = localFont({
   variable: "--font-inter",
 });
 
+// Gentium is only used for the italic accent words that end every page heading
+// ("in California"), so ship that one face and preload it: the heading is often
+// the largest paint, and a late serif swap was pushing LCP back.
 const gentium = localFont({
-  src: [
-    { path: "./fonts/gentium-plus-400.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/gentium-plus-400-italic.woff2", weight: "400", style: "italic" },
-    { path: "./fonts/gentium-plus-700.woff2", weight: "700", style: "normal" },
-    { path: "./fonts/gentium-plus-700-italic.woff2", weight: "700", style: "italic" },
-  ],
+  src: "./fonts/gentium-plus-400-italic.woff2",
+  weight: "400",
+  style: "italic",
   display: "swap",
-  // Only the italic accent words use this face: don't let four serif files
-  // compete with the CSS, Inter and the hero image on first load.
-  preload: false,
   variable: "--font-serif",
 });
 
@@ -35,6 +32,7 @@ export const metadata: Metadata = {
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   applicationName: SITE_NAME,
   formatDetection: { telephone: false },
+  verification: { google: GOOGLE_SITE_VERIFICATION },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

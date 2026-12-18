@@ -8,7 +8,7 @@ import {
 import { StandardPage } from "@/components/site/page-template";
 import { ButtonLink, Eyebrow } from "@/components/site/ui";
 import { buildMetadata } from "@/lib/metadata";
-import { business } from "@/lib/site";
+import { business, APPLY_HREF } from "@/lib/site";
 
 const PATH = "/pricing/";
 export const metadata = buildMetadata(PATH);
@@ -40,7 +40,7 @@ export default function Page() {
                     </p>
                   </div>
                   <div className="mt-6 border-t border-black/10 pt-4">
-                    <ButtonLink href="/apply/" arrow className="w-full justify-between">
+                    <ButtonLink href={APPLY_HREF} arrow className="w-full justify-between">
                       Get started
                     </ButtonLink>
                   </div>

@@ -15,6 +15,7 @@ import { getContent } from "@/content/pages";
 import { getPage } from "@/lib/data";
 import { getPageGraph } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/metadata";
+import { APPLY_HREF } from "@/lib/site";
 
 const PATH = "/blog/";
 export const metadata = buildMetadata(PATH);
@@ -149,7 +150,7 @@ export default async function Page() {
         </Container>
       </section>
 
-      <SteppedCtaBanner label="Start evaluation" href="/apply/" />
+      <SteppedCtaBanner label="Start evaluation" href={APPLY_HREF} />
     </PageShell>
   );
 }

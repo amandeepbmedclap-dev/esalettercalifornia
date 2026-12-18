@@ -1,17 +1,18 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { GA_MEASUREMENT_ID } from "@/lib/site";
 
 const STORAGE_KEY = "esa-consent";
 type Choice = "granted" | "denied";
 
 /**
  * Consent Mode v2 banner. Analytics stays off until the visitor accepts.
- * GA4 loads only when NEXT_PUBLIC_GA_ID is set and consent is granted.
+ * GA4 (GA_MEASUREMENT_ID, overridable with NEXT_PUBLIC_GA_ID) loads only once consent is granted.
  */
 export function ConsentBanner() {
   const [choice, setChoice] = useState<Choice | "unknown" | null>(null);
-  const measurementId = process.env.NEXT_PUBLIC_GA_ID;
+  const measurementId = GA_MEASUREMENT_ID;
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY);

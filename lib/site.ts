@@ -25,8 +25,8 @@ export const business = {
     "Letter renewal": "79",
     "ESA + PSD bundle": null as string | null,
   } as Record<string, string | null>,
-  /** HIPAA-compliant intake/payment URL. "Apply" CTAs link here once set. */
-  intakeUrl: null as string | null,
+  /** HIPAA-compliant intake survey. Every Apply / Start evaluation button opens it. */
+  intakeUrl: "https://survey.myesatherapist.com/v1?state=California" as string | null,
   physician: {
     name: "Robert Clendenin, MD",
     licenseNumber: "C 36830",
@@ -47,3 +47,12 @@ export const business = {
 };
 
 export const absoluteUrl = (path: string) => `${SITE_URL}${path}`;
+
+/** Target of Apply / Start evaluation buttons: the intake survey, or /apply/ if none is set. */
+export const APPLY_HREF = business.intakeUrl ?? "/apply/";
+
+/** GA4 measurement ID (public). Loaded only after the visitor allows analytics in the consent banner. */
+export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_ID || "G-13SK9Y9RWT";
+
+/** Google Search Console HTML-tag verification token. */
+export const GOOGLE_SITE_VERIFICATION = "4z2E_HUCg9-uf-xSyU0JEyemeviWEaDxwsTsXRiCHAk";
