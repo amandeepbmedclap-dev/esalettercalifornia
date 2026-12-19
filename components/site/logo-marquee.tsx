@@ -86,7 +86,7 @@ export function LogoMarquee({
             <ul
               key={dup}
               aria-hidden={dup === 1 || undefined}
-              className="flex shrink-0 items-center gap-16 text-[#8E8E8E]"
+              className="flex shrink-0 items-center gap-16 text-[#6B6B6B]"
             >
               {items.map((item) => (
                 <li

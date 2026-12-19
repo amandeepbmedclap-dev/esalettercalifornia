@@ -380,6 +380,9 @@ export function ScenarioSlider({
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const reduce = useReducedMotion();
+  // Autoplay only while the slider is on screen: no hidden image swaps (which
+  // also tripped Lighthouse's image audits mid-measurement).
+  const sliderVisible = useInView(sliderRef, { amount: 0.3 });
 
   const { scrollYProgress } = useScroll({
     target: sliderRef,
@@ -391,12 +394,12 @@ export function ScenarioSlider({
   const cardsScale = useTransform(scrollYProgress, [0, 1], [0.96, 1]);
 
   useEffect(() => {
-    if (reduce || paused || slides.length <= 1) return;
+    if (reduce || paused || !sliderVisible || slides.length <= 1) return;
     const id = window.setInterval(() => {
       setIndex((prev) => (prev + 1) % slides.length);
     }, 6500);
     return () => window.clearInterval(id);
-  }, [paused, reduce, slides.length]);
+  }, [paused, reduce, sliderVisible, slides.length]);
 
   const active = slides[index] ?? slides[0];
   const prev = () => setIndex((i) => (i - 1 + slides.length) % slides.length);

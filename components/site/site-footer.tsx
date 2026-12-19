@@ -68,7 +68,7 @@ export function SiteFooter() {
                   {g.items.map((p) => (
                     <li key={p.path}>
                       <Link
-                        href={p.path}
+                        href={p.path === "/apply/" ? APPLY_HREF : p.path}
                         className="medora-underline-link inline-block rounded py-0.5 transition-opacity duration-200 hover:opacity-70"
                       >
                         {p.navLabel}
