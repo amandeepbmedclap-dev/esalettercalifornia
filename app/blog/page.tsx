@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Fragment } from "react";
 import { cacheLife } from "next/cache";
 import { ArrowDown } from "lucide-react";
 import { JsonLd } from "@/components/site/json-ld";
@@ -64,7 +65,12 @@ export default async function Page() {
   cacheLife("days");
   const page = getPage(PATH);
   const article = getContent(PATH);
-  const Article = article.Body;
+  const sections = article.sections ?? [];
+  const guideStart = sections.findIndex((section) =>
+    section.title.startsWith("Why a legitimate letter matters"),
+  );
+  const librarySections = guideStart === -1 ? sections : sections.slice(0, guideStart);
+  const guideSections = guideStart === -1 ? [] : sections.slice(guideStart);
 
   return (
     <PageShell bleed>
@@ -115,9 +121,14 @@ export default async function Page() {
 
       <section id="articles" className="bg-white py-20 md:py-28">
         <Container>
-          {Article ? (
+          {librarySections.length ? (
             <article className="prose-content mb-14">
-              <Article />
+              {librarySections.map((section) => (
+                <Fragment key={section.id}>
+                  <h2 id={section.id}>{section.title}</h2>
+                  <section.Body />
+                </Fragment>
+              ))}
             </article>
           ) : null}
 
@@ -147,6 +158,23 @@ export default async function Page() {
               </StaggerItem>
             ))}
           </StaggerGrid>
+
+          {guideSections.length ? (
+            <div className="mt-20 border-t border-black/[0.06] pt-16">
+              <Eyebrow>California guide</Eyebrow>
+              <h2 className="mt-4 max-w-3xl text-3xl font-medium leading-[1.15] tracking-[-0.03em] text-[#0A0A0A] sm:text-[42px]">
+                Why a legitimate letter matters
+              </h2>
+              <article className="prose-content mt-8 max-w-3xl">
+                {guideSections.map((section) => (
+                  <Fragment key={section.id}>
+                    <h2 id={section.id}>{section.title}</h2>
+                    <section.Body />
+                  </Fragment>
+                ))}
+              </article>
+            </div>
+          ) : null}
         </Container>
       </section>
 

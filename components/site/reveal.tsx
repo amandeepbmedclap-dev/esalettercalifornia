@@ -206,22 +206,17 @@ export function StepCurtain({
   );
 }
 
-/** Full-bleed hero frame whose stepped curtain rises as the hero scrolls away. */
+/** Full-bleed hero frame. No overlay: a rising curtain was covering the headline. */
 export function HeroScrollFrame({
   children,
   className = "",
-  curtainHeightClass = "h-36",
-  curtainClassName = "z-[6]",
 }: {
   children: ReactNode;
   className?: string;
-  curtainHeightClass?: string;
-  curtainClassName?: string;
 }) {
   return (
-    <div className={`curtain-host relative w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
+    <div className={`relative w-full overflow-hidden bg-[#0A0A0A] ${className}`}>
       <div className="relative w-full">{children}</div>
-      <StepCurtain heightClass={curtainHeightClass} className={curtainClassName} range="cover 100vh cover 100%" />
     </div>
   );
 }

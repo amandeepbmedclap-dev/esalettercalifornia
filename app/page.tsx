@@ -38,7 +38,6 @@ import {
 import { PageShell } from "@/components/site/page-template";
 import { ButtonLink, Container, Eyebrow } from "@/components/site/ui";
 import { PageCard } from "@/components/site/page-card";
-import { getContent } from "@/content/pages";
 import { getLinkBlocks, getPage, getPublishedFaqs } from "@/lib/data";
 import { getPageGraph } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/metadata";
@@ -676,27 +675,8 @@ function ScenariosSection() {
   );
 }
 
-function HomeArticleAndPhysician() {
-  const article = getContent(PATH);
-  const Article = article.Body;
+function HomePhysician() {
   return (
-    <>
-      {Article ? (
-        <section aria-labelledby="home-guide-heading" className="border-t border-black/[0.06] bg-white py-20 md:py-28">
-          <Container className="max-w-3xl">
-            <Eyebrow>California guide</Eyebrow>
-            <h2
-              id="home-guide-heading"
-              className="mt-4 text-3xl font-medium leading-[1.15] tracking-[-0.03em] text-[#0A0A0A] sm:text-[42px]"
-            >
-              Why a legitimate letter matters
-            </h2>
-            <article className="prose-content mt-8">
-              <Article />
-            </article>
-          </Container>
-        </section>
-      ) : null}
       <section aria-labelledby="physician-heading" className="bg-[#F3F1EB] py-20 md:py-28">
         <Container>
           <div className="grid items-center gap-10 lg:grid-cols-12">
@@ -744,7 +724,6 @@ function HomeArticleAndPhysician() {
           </div>
         </Container>
       </section>
-    </>
   );
 }
 
@@ -824,7 +803,7 @@ export default function Home() {
       <CoreBenefitsSection />
       <GuidesAndHubsSection />
       <ScenariosSection />
-      <HomeArticleAndPhysician />
+      <HomePhysician />
       <HomeFaqSection />
       <SteppedCtaBanner
         label="Start evaluation"

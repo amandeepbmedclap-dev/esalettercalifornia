@@ -338,7 +338,7 @@ export function StickyExpandShowcase({
           </m.div>
         </m.div>
 
-        <SteppedOverlapCurtain progress={exitCurtainProgress} heightClass="h-[78vh]" />
+        <SteppedOverlapCurtain progress={exitCurtainProgress} heightClass="h-[16vh]" />
       </div>
     </section>
   );

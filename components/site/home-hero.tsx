@@ -12,7 +12,7 @@ export function HomeHero({ h1 }: { h1: string }) {
 
   return (
     <section data-hero="photo" className="relative z-0 bg-white">
-      <HeroScrollFrame curtainHeightClass="h-[88vh]" curtainClassName="z-30">
+      <HeroScrollFrame>
         <div className="relative min-h-[100svh] w-full overflow-hidden text-white">
           <div className="medora-hero-zoom absolute inset-0 origin-center will-change-transform">
             <Image

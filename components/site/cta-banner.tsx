@@ -51,7 +51,7 @@ export function SteppedCtaBanner({
       </Container>
 
       {/* Rises over the bottom of the section as it scrolls out of view. */}
-      <StepCurtain heightClass="h-[78vh]" range="cover 85vh cover calc(100% - 8vh)" />
+      <StepCurtain heightClass="h-[18vh]" range="cover 85vh cover calc(100% - 8vh)" />
     </section>
   );
 }

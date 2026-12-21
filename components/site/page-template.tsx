@@ -171,7 +171,7 @@ function InnerHero({
 
   return (
     <section data-hero="photo" className="bg-white">
-      <HeroScrollFrame curtainHeightClass="h-[78vh]" curtainClassName="z-30">
+      <HeroScrollFrame>
         <div className="relative flex min-h-[100svh] flex-col overflow-hidden text-white">
           <div className="medora-hero-zoom absolute inset-0 origin-center will-change-transform">
             <Image
