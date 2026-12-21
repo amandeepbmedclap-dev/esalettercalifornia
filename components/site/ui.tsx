@@ -75,32 +75,16 @@ export function ButtonLink({
   );
 }
 
-/** Medora small uppercase eyebrow with glowing #F9B649 dot, or glass pill on dark photos. */
+/** Medora small uppercase eyebrow with glowing #F9B649 dot. */
 export function Eyebrow({
   children,
   light = false,
-  pill = false,
   className,
 }: {
   children: ReactNode;
   light?: boolean;
-  pill?: boolean;
   className?: string;
 }) {
-  if (pill) {
-    return (
-      <span
-        className={cx(
-          "inline-flex items-center gap-2 rounded-full border border-[#fafafa]/20 bg-[#0a0a0a]/30 px-4 py-2 text-[14px] font-normal leading-[1.4] text-[#fafafa]/90 backdrop-blur-[38px]",
-          className,
-        )}
-      >
-        <span className="size-1.5 shrink-0 rounded-full bg-[#F9B649]" aria-hidden />
-        <span>{children}</span>
-      </span>
-    );
-  }
-
   return (
     <span
       className={cx(

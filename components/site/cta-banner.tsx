@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { DirectionalReveal, StepCurtain } from "./reveal";
-import { ButtonLink, Container, Eyebrow } from "./ui";
+import { ButtonLink, Container } from "./ui";
 
 /**
  * Medora Pre-Footer Photo CTA featuring stepped architectural white corner cutouts
@@ -36,10 +36,7 @@ export function SteppedCtaBanner({
 
       <Container className="relative z-20 text-center">
         <DirectionalReveal distance={32} duration={0.72} className="mx-auto max-w-3xl">
-          <Eyebrow light pill>
-            Start clinical care
-          </Eyebrow>
-          <h2 className="mt-5 text-3xl font-medium leading-[1.15] tracking-[-0.03em] sm:text-[42px]">
+          <h2 className="text-3xl font-medium leading-[1.15] tracking-[-0.03em] sm:text-[42px]">
             {title}
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-sm leading-relaxed text-white/80 md:text-base">

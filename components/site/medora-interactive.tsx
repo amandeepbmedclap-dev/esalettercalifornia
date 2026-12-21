@@ -265,10 +265,7 @@ export function StickyExpandShowcase({
         <Image src={imageSrc} alt={imageAlt} fill sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-black/60 backdrop-blur-[6px]" />
         <Container className="relative z-10 flex min-h-[54vh] flex-col items-center justify-center text-center">
-          <Eyebrow light pill>
-            {eyebrow}
-          </Eyebrow>
-          <h2 className="mt-5 max-w-3xl text-3xl font-medium leading-[1.15] tracking-[-0.03em] sm:text-5xl">
+          <h2 className="max-w-3xl text-3xl font-medium leading-[1.15] tracking-[-0.03em] sm:text-5xl">
             {lead} <span className="font-serif italic font-normal">{accent}</span>
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/80 md:text-base">{subtitle}</p>

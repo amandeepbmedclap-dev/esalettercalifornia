@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { HeroScrollFrame } from "./reveal";
-import { ButtonLink, Container, Eyebrow } from "./ui";
+import { ButtonLink, Container } from "./ui";
 import { APPLY_HREF } from "@/lib/site";
 
 export function HomeHero({ h1 }: { h1: string }) {
@@ -30,10 +30,7 @@ export function HomeHero({ h1 }: { h1: string }) {
           <Container className="relative z-20 flex min-h-[100svh] items-end pb-14 pt-28 md:pb-20 md:pt-32">
             <div className="medora-hero-rise grid w-full items-end gap-10 lg:grid-cols-[minmax(0,1.25fr)_minmax(280px,0.68fr)]">
               <div>
-                <Eyebrow light pill>
-                  California-licensed physician
-                </Eyebrow>
-                <h1 className="mt-5 max-w-4xl text-[46px] font-normal leading-[1.1] tracking-[-0.04em] sm:text-[56px] lg:text-[72px]">
+                <h1 className="max-w-4xl text-[46px] font-normal leading-[1.1] tracking-[-0.04em] sm:text-[56px] lg:text-[72px]">
                   {lead}{" "}
                   <span className="font-serif italic font-normal">{accent}</span>
                 </h1>

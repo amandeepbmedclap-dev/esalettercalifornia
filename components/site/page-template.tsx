@@ -166,8 +166,6 @@ function InnerHero({
 }) {
   const hero = heroFor(page.path);
   const content = getContent(page.path);
-  const theme = themeFor(page);
-  const Icon = theme.Icon;
   const showReview = Boolean(page.schema.eeat && content.lastReviewed);
   const { lead, accent } = splitHeadlineAccent(page.seo.h1);
 
@@ -193,12 +191,6 @@ function InnerHero({
             <div className="medora-hero-rise grid w-full items-end gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(260px,0.72fr)]">
               <div>
                 <Breadcrumbs path={page.path} light />
-                <div className="mt-5 flex flex-wrap items-center gap-3">
-                  <span className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-xs font-medium text-[#0A0A0A]">
-                    <Icon aria-hidden className="size-3.5" />
-                    {page.depth === 0 ? "California Telehealth" : siloLabel(page.silo)}
-                  </span>
-                </div>
                 <h1 className="mt-5 max-w-4xl text-4xl font-normal leading-[1.06] tracking-[-0.04em] sm:text-5xl lg:text-[64px]">
                   {lead} {accent && <span className="font-serif italic font-normal">{accent}</span>}
                 </h1>
@@ -362,7 +354,7 @@ const layoutFor = (page: SitePage) => SILO_LAYOUT[page.silo] ?? { hero: "photo" 
 type HeroProps = { page: SitePage; ctaLabel: string | null; cta: InternalLink | null };
 type BodyProps = { path: string; Intro?: ComponentType; sections: { title: string; id: string; Body: ComponentType }[] };
 
-/** Breadcrumbs, pill, headline, description, CTA and review line, in a light or dark tone. */
+/** Breadcrumbs, headline, description, CTA and review line, in a light or dark tone. */
 function HeroCopy({
   page,
   ctaLabel,
@@ -372,7 +364,6 @@ function HeroCopy({
   size = "lg",
 }: HeroProps & { dark: boolean; center?: boolean; size?: "lg" | "md" }) {
   const content = getContent(page.path);
-  const Icon = themeFor(page).Icon;
   const showReview = Boolean(page.schema.eeat && content.lastReviewed);
   const { lead, accent } = splitHeadlineAccent(page.seo.h1);
 
@@ -380,16 +371,6 @@ function HeroCopy({
     <div className={`medora-hero-rise ${center ? "mx-auto max-w-3xl text-center" : ""}`}>
       <div className={center ? "flex justify-center" : ""}>
         <Breadcrumbs path={page.path} light={dark} />
-      </div>
-      <div className={`mt-5 flex ${center ? "justify-center" : ""}`}>
-        <span
-          className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-medium ${
-            dark ? "bg-white text-[#0A0A0A]" : "bg-[#0A0A0A] text-white"
-          }`}
-        >
-          <Icon aria-hidden className="size-3.5" />
-          {page.depth === 0 ? "California Telehealth" : siloLabel(page.silo)}
-        </span>
       </div>
       <h1
         className={`mt-5 font-normal leading-[1.06] tracking-[-0.04em] ${
