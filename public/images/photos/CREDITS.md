@@ -37,3 +37,9 @@ Photos in this folder are from Unsplash (https://unsplash.com/license), free for
 - hero-f.jpg: https://images.unsplash.com/photo-1510563800743-aed236490d08
 - hero-g.jpg: https://images.unsplash.com/photo-1786684597670-f90b4f752cd2
 - hero-h.jpg: https://images.unsplash.com/photo-1603314585442-ee3b3c16fbcf
+- post-shared-home-documents.jpg: https://images.unsplash.com/photo-1562564055-71e051d33c19
+- post-shared-home-faq.jpg: https://images.unsplash.com/photo-1565128401122-c5a910ab9657
+- post-shared-home-hero.jpg: https://images.unsplash.com/photo-1741872329231-c31765f16ee6
+- post-shared-home-owner-house.jpg: https://images.unsplash.com/photo-1577618163295-29d57a40e2b2
+- post-shared-home-request.jpg: https://images.unsplash.com/photo-1794148757783-7ce4d8f22711
+- post-shared-home-roommates.jpg: https://images.unsplash.com/photo-1601758003122-53c40e686a19

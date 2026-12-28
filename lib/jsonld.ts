@@ -12,9 +12,9 @@
 import pageJsonLd from "@/data/sheet/page-jsonld.json";
 import globalSchema from "@/data/sheet/global-schema.json";
 import howToStepsJson from "@/data/howto-steps.json";
-import { getPublishedFaqs } from "@/lib/data";
+import { blogPosts, findBlogPost, getPublishedFaqs, type BlogPost } from "@/lib/data";
 import { getContent } from "@/content/pages";
-import { business } from "@/lib/site";
+import { absoluteUrl, business } from "@/lib/site";
 
 type Json = string | number | boolean | null | Json[] | { [k: string]: Json };
 type Node = { [k: string]: Json };
@@ -83,8 +83,62 @@ function hasType(node: Node, type: string) {
   return ([] as Json[]).concat(node["@type"]).includes(type);
 }
 
+const ORGANIZATION = { "@id": absoluteUrl("/#organization") };
+
+/** @graph for a blog post: BlogPosting + BreadcrumbList + FAQPage. */
+function blogPostGraph({ page, hero, datePublished, dateModified }: BlogPost): Node[] {
+  const faqs = getPublishedFaqs(page.path);
+  const trail = ["/", "/blog/", page.path];
+  return [
+    {
+      "@type": "BlogPosting",
+      "@id": `${page.url}#article`,
+      url: page.url,
+      mainEntityOfPage: page.url,
+      headline: page.seo.h1,
+      name: page.seo.title,
+      description: page.seo.description,
+      image: [absoluteUrl(hero.src), page.seo.ogImage],
+      keywords: [page.seo.primaryKeyword, ...page.seo.secondaryKeywords],
+      inLanguage: "en-US",
+      datePublished,
+      dateModified,
+      author: ORGANIZATION,
+      publisher: ORGANIZATION,
+      isPartOf: { "@id": absoluteUrl("/blog/#webpage") },
+      breadcrumb: { "@id": `${page.url}#breadcrumb` },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${page.url}#breadcrumb`,
+      itemListElement: page.breadcrumb.map((name, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name,
+        item: absoluteUrl(trail[i]),
+      })),
+    },
+    ...(faqs.length
+      ? [
+          {
+            "@type": "FAQPage",
+            "@id": `${page.url}#faq`,
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.question,
+              acceptedAnswer: { "@type": "Answer", text: f.answer },
+            })),
+          },
+        ]
+      : []),
+  ];
+}
+
 /** Page-level @graph for a URL, with placeholders resolved or removed. */
 export function getPageGraph(path: string) {
+  const post = findBlogPost(path);
+  if (post) return { "@context": "https://schema.org", "@graph": blogPostGraph(post) };
+
   const source = graphs[path];
   if (!source) return null;
   const content = getContent(path);
@@ -119,6 +173,19 @@ export function getPageGraph(path: string) {
       if (!steps.length) continue;
       node.step = steps;
       if (written?.name) node.name = written.name;
+    }
+
+    if (hasType(node, "Blog")) {
+      node.blogPost = blogPosts.map((b) => ({
+        "@type": "BlogPosting",
+        "@id": `${b.page.url}#article`,
+        headline: b.page.seo.h1,
+        url: b.page.url,
+        image: absoluteUrl(b.hero.src),
+        datePublished: b.datePublished,
+        dateModified: b.dateModified,
+        author: ORGANIZATION,
+      }));
     }
 
     if ("datePublished" in node && content.datePublished)

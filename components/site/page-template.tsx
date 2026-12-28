@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Fragment, type ComponentType, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, BadgeCheck, ShieldCheck, Stethoscope } from "lucide-react";
 import {
+  findBlogPost,
   findPage,
   getLinkBlocks,
   getPage,
@@ -99,8 +100,8 @@ function heroIndex(path: string) {
   return n;
 }
 
-function heroFor(path: string) {
-  return HEROES[heroIndex(path)];
+function heroFor(path: string): (typeof HEROES)[number] {
+  return findBlogPost(path)?.hero ?? HEROES[heroIndex(path)];
 }
 
 /** Photos used inside chapter layouts (intro + photo breaks). */
@@ -136,8 +137,8 @@ function cardPhotosFor(path: string, n: number) {
 }
 
 /** FAQ side photo: half the pool away from the hero, so a page never repeats its own hero. */
-function faqPhotoFor(path: string) {
-  return HEROES[(heroIndex(path) + HEROES.length / 2) % HEROES.length];
+function faqPhotoFor(path: string): (typeof HEROES)[number] {
+  return findBlogPost(path)?.faqPhoto ?? HEROES[(heroIndex(path) + HEROES.length / 2) % HEROES.length];
 }
 
 function splitHeadlineAccent(h1: string) {
@@ -1098,7 +1099,7 @@ export function StandardPage({
       {isArticle ? (
         <Container className="py-10 md:py-14">
           <div className="grid gap-12 lg:grid-cols-12">
-            <div className="space-y-12 lg:col-span-8">
+            <div className="min-w-0 space-y-12 lg:col-span-8">
               {main}
               {cardLinks.length > 0 && (
                 <section aria-labelledby="explore-heading">

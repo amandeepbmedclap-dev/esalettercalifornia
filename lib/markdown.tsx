@@ -2,7 +2,8 @@
  * Minimal Markdown renderer for page content (content/pages/**.md).
  *
  * Supports: ## / ### headings (with anchor ids), paragraphs, - and 1. lists,
- * **bold**, *italic*, [links](/path/), pipe tables, and designed blocks:
+ * **bold**, *italic*, [links](/path/), pipe tables, photos on their own line
+ * (![alt](/images/photos/x.jpg), 3:2), and designed blocks:
  *
  *   :::takeaways            Key takeaways card
  *   :::callout Title        Info callout
@@ -10,6 +11,7 @@
  *   :::steps                Numbered step cards (### heading per step)
  *   :::
  */
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AlertTriangle, Check, Info, Lightbulb } from "lucide-react";
@@ -61,6 +63,7 @@ type Block =
   | { t: "h2" | "h3" | "p"; text: string }
   | { t: "ul" | "ol"; items: string[] }
   | { t: "table"; rows: string[][] }
+  | { t: "img"; alt: string; src: string }
   | { t: "box"; kind: string; title: string; children: Block[] };
 
 function parse(lines: string[]): Block[] {
@@ -80,6 +83,12 @@ function parse(lines: string[]): Block[] {
       while (i < lines.length && lines[i].trim() !== ":::") inner.push(lines[i++]);
       i++;
       blocks.push({ t: "box", kind, title: title.join(" "), children: parse(inner) });
+      continue;
+    }
+    const img = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (img) {
+      blocks.push({ t: "img", alt: img[1], src: img[2] });
+      i++;
       continue;
     }
     if (trimmed.startsWith("### ")) {
@@ -118,7 +127,7 @@ function parse(lines: string[]): Block[] {
     while (
       i < lines.length &&
       lines[i].trim() &&
-      !/^(#{2,3} |[-*] |\d+\. |\||:::)/.test(lines[i].trim())
+      !/^(#{2,3} |[-*] |\d+\. |\||:::|!\[)/.test(lines[i].trim())
     ) {
       para.push(lines[i].trim());
       i++;
@@ -163,6 +172,18 @@ function render(blocks: Block[], key = "b"): ReactNode[] {
               <li key={j}>{inline(it, `${k}-${j}`)}</li>
             ))}
           </ol>
+        );
+      case "img":
+        return (
+          <figure key={k} className="photo-frame relative my-9 aspect-[3/2] w-full overflow-hidden rounded-2xl bg-[#F3F1EB]">
+            <Image
+              src={b.src}
+              alt={b.alt}
+              fill
+              sizes="(min-width: 1024px) 62vw, 100vw"
+              className="object-cover"
+            />
+          </figure>
         );
       case "table": {
         const [head, ...body] = b.rows;

@@ -8,7 +8,7 @@ Start with the [ESA letter hub](/esa-letter/) if you need housing protection for
 
 Each guide answers a question a California renter, student, or handler actually asks, and it points at the statute or the federal rule that decides the answer. AB 468, the Fair Housing Act, FEHA, the ADA, and the Department of Transportation's service-animal rules come up because those are the rules landlords, colleges, and airlines use. The pages say when a letter helps and when it does not. An emotional support animal letter is a housing document. It is not a way into a restaurant or onto a plane.
 
-New articles are added when the law or the process changes, not on a schedule of filler. Until a separate news post exists, the guide you need is already linked from the cards on this page. If you are checking whether a physician's license is real, use [verify our license](/about/verify-our-license/) and the state's own lookup rather than a blog comment.
+New articles are added when the law or the process changes, not on a schedule of filler. The latest articles and the core guides are linked from the cards on this page. If you are checking whether a physician's license is real, use [verify our license](/about/verify-our-license/) and the state's own lookup rather than a blog comment.
 
 ## How to read them before you apply
 

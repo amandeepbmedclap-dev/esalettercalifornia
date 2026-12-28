@@ -14,8 +14,9 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => JSON.parse(readFileSync(path.join(root, f), "utf8"));
-const pages = read("data/sheet/pages.json");
-const links = read("data/sheet/internal-links.json");
+const posts = read("data/blog-posts.json");
+const pages = [...read("data/sheet/pages.json"), ...posts.map((b) => b.page)];
+const links = [...read("data/sheet/internal-links.json"), ...posts.flatMap((b) => b.links)];
 const byPath = new Map(pages.map((p) => [p.path, p]));
 const errors = [];
 
@@ -94,7 +95,7 @@ if (existsSync(contentRoot)) {
       errors.push(`content/pages/${rel}: no blueprint page at ${fromPath}`);
       continue;
     }
-    for (const [, href] of readFileSync(file, "utf8").matchAll(/\]\((\/[^)#?]*)\)/g)) {
+    for (const [, href] of readFileSync(file, "utf8").matchAll(/(?<!!)\[[^\]]*\]\((\/[^)#?]*)\)/g)) {
       const to = byPath.get(href);
       if (!to) {
         errors.push(`content/pages/${rel}: link ${href} is not a blueprint URL`);

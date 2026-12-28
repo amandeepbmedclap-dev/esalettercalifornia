@@ -1,6 +1,6 @@
 import { SITEMAP_GROUPS, urlsetXml, xmlResponse, type SitemapGroup } from "@/lib/sitemaps";
 
-/** /sitemaps/{esa,psd,housing,travel,locations,core}.xml */
+/** /sitemaps/{esa,psd,housing,travel,locations,blog,core}.xml */
 export async function generateStaticParams() {
   return SITEMAP_GROUPS.map((g) => ({ file: `${g}.xml` }));
 }

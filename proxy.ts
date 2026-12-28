@@ -1,5 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
-import pages from "./data/sheet/pages.json";
+import blogPosts from "./data/blog-posts.json";
+import sheetPages from "./data/sheet/pages.json";
+
+const pages = [...sheetPages, ...blogPosts.map((b) => b.page)];
 
 /**
  * Unknown slugs under a dynamic [slug]/[city] hub would otherwise stream the

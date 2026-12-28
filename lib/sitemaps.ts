@@ -2,11 +2,12 @@ import { pages, type SitePage } from "@/lib/data";
 import { getContent } from "@/content/pages";
 import { absoluteUrl } from "@/lib/site";
 
-/** One XML sitemap per silo, per the Technical SEO tab. */
-export const SITEMAP_GROUPS = ["esa", "psd", "housing", "travel", "locations", "core"] as const;
+/** One XML sitemap per silo, per the Technical SEO tab, plus one for the blog. */
+export const SITEMAP_GROUPS = ["esa", "psd", "housing", "travel", "locations", "blog", "core"] as const;
 export type SitemapGroup = (typeof SITEMAP_GROUPS)[number];
 
 function groupOf(page: SitePage): SitemapGroup {
+  if (page.path.startsWith("/blog/")) return "blog"; // blog index + posts
   if (/^Silo 1 |^Silo 3 /.test(page.silo)) return "esa"; // ESA letters + qualifying conditions
   if (/^Silo 2 /.test(page.silo)) return "psd";
   if (/^Silo 4 /.test(page.silo)) return "housing";

@@ -15,6 +15,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { ComponentType } from "react";
+import { findBlogPost } from "@/lib/data";
 import { getHeadings, Markdown } from "@/lib/markdown";
 
 export type PageContent = {
@@ -44,7 +45,9 @@ function splitSections(source: string) {
 }
 
 /** Editorial dates per path, e.g. "/esa-letter/": { datePublished: "2026-12-01", ... }. */
-export const pageDates: Record<string, Pick<PageContent, "datePublished" | "dateModified" | "lastReviewed">> = {};
+export const pageDates: Record<string, Pick<PageContent, "datePublished" | "dateModified" | "lastReviewed">> = {
+  "/blog/": { dateModified: "2026-12-28" },
+};
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "pages");
 
@@ -57,7 +60,10 @@ export function contentFile(urlPath: string) {
 
 export function getContent(urlPath: string): PageContent {
   const file = contentFile(urlPath);
-  const dates = pageDates[urlPath] ?? {};
+  const post = findBlogPost(urlPath);
+  const dates = post
+    ? { datePublished: post.datePublished, dateModified: post.dateModified }
+    : (pageDates[urlPath] ?? {});
   if (!existsSync(file)) return dates;
   const source = readFileSync(file, "utf8");
   const Body = () => <Markdown source={source} />;

@@ -1,0 +1,134 @@
+[
+  {
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "category": "Shared Housing",
+    "tag": "New Article",
+    "hero": {
+      "src": "/images/photos/post-shared-home-hero.jpg",
+      "alt": "Tenant relaxing with an emotional support dog in a shared California rental home."
+    },
+    "faqPhoto": {
+      "src": "/images/photos/post-shared-home-faq.jpg",
+      "alt": "A woman reading on a red sofa beside her small dog"
+    },
+    "page": {
+      "id": "B001",
+      "path": "/blog/esa-in-rented-room-shared-home-california/",
+      "url": "https://esalettercalifornia.com/blog/esa-in-rented-room-shared-home-california/",
+      "silo": "Blog",
+      "depth": 2,
+      "pageType": "Article",
+      "navLabel": "ESA in a Rented Room or Shared Home",
+      "parent": "/blog/",
+      "breadcrumb": [
+        "Home",
+        "Blog",
+        "ESA in a Rented Room or Shared Home"
+      ],
+      "childCount": 0,
+      "inHeaderNav": false,
+      "inFooter": false,
+      "routeFile": "app/blog/[slug]/page.tsx",
+      "indexable": true,
+      "targetWords": 1600,
+      "primaryCta": "Apply",
+      "seo": {
+        "title": "ESA in a Rented Room or Shared Home in California",
+        "description": "Can you have an ESA in a rented room or shared home in California? Learn how housing laws apply to roommates, landlords and shared rentals.",
+        "h1": "Can You Have an ESA in a Rented Room or Shared Home in California?",
+        "primaryKeyword": "ESA in a rented room in California",
+        "secondaryKeywords": [
+          "ESA in a shared home California",
+          "emotional support animal with roommates",
+          "ESA roommate rights California",
+          "ESA in owner-occupied home California"
+        ],
+        "intent": "Informational / Transactional",
+        "canonical": "https://esalettercalifornia.com/blog/esa-in-rented-room-shared-home-california/",
+        "robots": "index,follow",
+        "ogTitle": "ESA in a Rented Room or Shared Home in California",
+        "ogDescription": "Can you have an ESA in a rented room or shared home in California? Learn how housing laws apply to roommates, landlords and shared rentals.",
+        "ogType": "article",
+        "ogImage": "https://esalettercalifornia.com/og/blog/esa-in-rented-room-shared-home-california.png",
+        "twitterCard": "summary_large_image",
+        "sitemapPriority": 0.7,
+        "changefreq": "monthly",
+        "inSitemap": true
+      },
+      "schema": {
+        "primaryType": "BlogPosting",
+        "types": [
+          "BlogPosting",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "breadcrumbList": true,
+        "faqPage": true,
+        "faqCount": 7,
+        "howTo": false,
+        "eeat": null
+      }
+    },
+    "faqs": [
+      {
+        "question": "Can I have an emotional support animal if I rent just one room in California?",
+        "answer": "Yes, in many situations. However, if the homeowner lives in the property and rents only one room to a single roomer, a specific owner-occupied housing exemption may apply. The exact arrangement matters."
+      },
+      {
+        "question": "Can my roommate refuse to live with my ESA?",
+        "answer": "A roommate's personal objection does not automatically determine your housing rights. The landlord's responsibilities, property arrangement and any legitimate safety concerns must be considered."
+      },
+      {
+        "question": "Can a homeowner refuse an ESA in a room they rent in their own house?",
+        "answer": "Certain owner-occupied single-family homes with one roomer may qualify for a fair-housing exemption. This is different from a property where multiple rooms are rented to separate tenants."
+      },
+      {
+        "question": "Can a landlord charge pet rent for an approved ESA in California?",
+        "answer": "Generally, no. In covered housing, an approved ESA must be treated as an assistance animal rather than an ordinary pet. Tenants can still be responsible for actual property damage."
+      },
+      {
+        "question": "Do I need to tell my landlord my mental health diagnosis?",
+        "answer": "No. A housing provider generally cannot demand your specific diagnosis, complete medical records or unrelated medical history to evaluate an accommodation request."
+      },
+      {
+        "question": "Does my ESA need special training to live in a California rental?",
+        "answer": "No. California's FEHA housing protections can apply to qualifying ESAs without specialized task training. ESAs and trained service animals have different legal definitions."
+      },
+      {
+        "question": "What should I do if my landlord rejects my ESA request?",
+        "answer": "Ask for the reason in writing, keep copies of your documentation and consider contacting the California Civil Rights Department or a California tenant-rights attorney."
+      }
+    ],
+    "links": [
+      {
+        "from": "/blog/esa-in-rented-room-shared-home-california/",
+        "to": "/blog/",
+        "type": "Up (child -> hub)",
+        "anchor": "Blog",
+        "placement": "Breadcrumb + 'back to hub' link"
+      },
+      {
+        "from": "/blog/esa-in-rented-room-shared-home-california/",
+        "to": "/apply/",
+        "type": "Conversion CTA (allowed sitewide)",
+        "anchor": "Apply",
+        "placement": "CTA button / end-of-page block"
+      },
+      {
+        "from": "/blog/esa-in-rented-room-shared-home-california/",
+        "to": "/esa-letter/who-qualifies-for-an-esa/",
+        "type": "Cross-silo (approved exception)",
+        "anchor": "who qualifies for an ESA in California",
+        "placement": "In article text"
+      },
+      {
+        "from": "/blog/esa-in-rented-room-shared-home-california/",
+        "to": "/esa-letter/how-to-get-an-esa-letter-in-california/",
+        "type": "Cross-silo (approved exception)",
+        "anchor": "how to get an ESA letter in California",
+        "placement": "In article text"
+      }
+    ]
+  }
+]

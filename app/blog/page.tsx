@@ -13,7 +13,7 @@ import { PageShell } from "@/components/site/page-template";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
 import { Container, Eyebrow } from "@/components/site/ui";
 import { getContent } from "@/content/pages";
-import { getPage } from "@/lib/data";
+import { blogPosts, getPage } from "@/lib/data";
 import { getPageGraph } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/metadata";
 import { APPLY_HREF } from "@/lib/site";
@@ -54,6 +54,19 @@ const FEATURED_GUIDES = [
     image: "/images/photos/blog-4.jpg",
     alt: "A dog and a cat cuddled up together on the grass",
   },
+];
+
+/** Blog posts first (newest first), then the evergreen guides. */
+const CARDS = [
+  ...blogPosts.map((b) => ({
+    href: b.page.path,
+    category: b.category,
+    tag: b.tag,
+    title: b.page.seo.h1,
+    image: b.hero.src,
+    alt: b.hero.alt,
+  })),
+  ...FEATURED_GUIDES,
 ];
 
 /**
@@ -134,7 +147,7 @@ export default async function Page() {
 
           {/* Medora /blog 2-column staggered guide cards */}
           <StaggerGrid stagger={0.08} className="grid gap-10 md:grid-cols-2">
-            {FEATURED_GUIDES.map((guide, i) => (
+            {CARDS.map((guide, i) => (
               <StaggerItem key={guide.href} className={i % 2 === 1 ? "md:mt-10" : ""}>
                 <Link href={guide.href} className="group block">
                   <div className="photo-frame relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#F3F1EB]">

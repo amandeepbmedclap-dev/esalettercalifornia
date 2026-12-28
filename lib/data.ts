@@ -7,6 +7,7 @@ import pagesJson from "@/data/sheet/pages.json";
 import faqsJson from "@/data/sheet/faqs.json";
 import linksJson from "@/data/sheet/internal-links.json";
 import localAnswersJson from "@/data/faq-answers.json";
+import blogPostsJson from "@/data/blog-posts.json";
 
 export type SitePage = {
   id: string;
@@ -72,7 +73,29 @@ export type InternalLink = {
   placement: string;
 };
 
-export const pages = pagesJson as SitePage[];
+/**
+ * Blog posts live in data/blog-posts.json, not in the synced sheet, so
+ * `npm run sync:sheet` never overwrites them. Newest first. Adding an entry
+ * (plus content/pages/blog/<slug>.md) publishes the page, its schema, its
+ * /blog/ card and its sitemap and llms.txt entries.
+ */
+export type BlogPost = {
+  datePublished: string;
+  dateModified: string;
+  /** Labels on the /blog/ card. */
+  category: string;
+  tag: string;
+  hero: { src: string; alt: string };
+  faqPhoto: { src: string; alt: string };
+  page: SitePage;
+  faqs: { question: string; answer: string }[];
+  links: InternalLink[];
+};
+
+export const blogPosts = blogPostsJson as BlogPost[];
+export const findBlogPost = (path: string) => blogPosts.find((b) => b.page.path === path);
+
+export const pages = [...(pagesJson as SitePage[]), ...blogPosts.map((b) => b.page)];
 
 /**
  * FAQ answers: a written answer in the sheet wins; otherwise the drafted answer
@@ -86,7 +109,11 @@ const localAnswers = new Map(
 const publishable = (s: string | null | undefined): s is string =>
   Boolean(s && !/\[[^\]]+\]/.test(s));
 
-const faqs = (faqsJson as Faq[]).map((f) => {
+const blogFaqs: Faq[] = blogPosts.flatMap((b) =>
+  b.faqs.map((f) => ({ ...f, path: b.page.path, silo: b.page.silo, status: "Published" })),
+);
+
+const faqs = [...(faqsJson as Faq[]), ...blogFaqs].map((f) => {
   if (publishable(f.answer)) return f;
   const local = localAnswers.get(`${f.path}|${f.question}`);
   return {
@@ -95,7 +122,7 @@ const faqs = (faqsJson as Faq[]).map((f) => {
     hold: local?.hold,
   };
 });
-const links = linksJson as InternalLink[];
+const links = [...(linksJson as InternalLink[]), ...blogPosts.flatMap((b) => b.links)];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
 
