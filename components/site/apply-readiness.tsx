@@ -10,7 +10,7 @@ const PATHWAY_OPTIONS = [
     id: "esa",
     label: "ESA Letter (Housing)",
     timeline: "30+ days for dogs under CA AB 468",
-    note: "Best if your companion animal eases a mental or emotional condition at home and you need housing protection under the FHA and California FEHA.",
+    note: "Best if your companion animal eases a mental or emotional condition at home and you need housing protection under California's FEHA.",
     guideHref: "/esa-letter/",
     guideLabel: "Review ESA letter rules",
   },

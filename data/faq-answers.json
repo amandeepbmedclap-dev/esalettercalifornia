@@ -28,7 +28,7 @@
   {
     "path": "/esa-letter/",
     "question": "Do I need an ESA letter to live with my emotional support animal?",
-    "answer": "If your disability or need for the animal is not obvious, a landlord may ask for reliable documentation before approving an exception to a no-pets policy. An ESA letter from a licensed provider who knows your condition is the standard way to supply it under the Fair Housing Act and California's FEHA."
+    "answer": "If your disability or need for the animal is not obvious, a landlord may ask for reliable documentation before approving an exception to a no-pets policy. An ESA letter from a licensed provider who knows your condition is the standard way to supply it under California's Fair Employment and Housing Act (FEHA)."
   },
   {
     "path": "/esa-letter/",
@@ -93,7 +93,7 @@
   {
     "path": "/esa-letter/what-an-esa-letter-must-include/",
     "question": "Does an ESA letter need to name my diagnosis?",
-    "answer": "No. The letter only needs to confirm that you have a disability and a disability-related need for the animal. Under HUD guidance and California's fair housing regulations, a landlord cannot require your specific diagnosis, medical records or detailed information about your condition."
+    "answer": "No. The letter only needs to confirm that you have a disability and a disability-related need for the animal. Under California's fair housing regulations, a landlord cannot require your specific diagnosis, medical records or detailed information about your condition."
   },
   {
     "path": "/esa-letter/what-an-esa-letter-must-include/",
@@ -113,12 +113,12 @@
   {
     "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
     "question": "What should I do if my letter was rejected?",
-    "answer": "Ask the landlord to explain the reason in writing. If the letter lacked required information, ask your provider for a corrected version. If you believe the rejection was unlawful, you can submit a reasonable accommodation request in writing and file a complaint with the California Civil Rights Department or HUD."
+    "answer": "Ask the landlord to explain the reason in writing. If the letter lacked required information, ask your provider for a corrected version. If you believe the rejection was unlawful, you can submit a reasonable accommodation request in writing and file a complaint with the California Civil Rights Department."
   },
   {
     "path": "/esa-letter/how-to-spot-a-fake-esa-letter/",
     "question": "Are online ESA letters legitimate?",
-    "answer": "They can be. HUD recognizes that licensed professionals legitimately treat patients remotely. What makes a letter legitimate is a licensed provider, a real clinical evaluation and, for California dogs, the 30-day relationship. Instant letters, registrations and certificates sold online are red flags."
+    "answer": "They can be. California allows licensed professionals to treat patients by telehealth. What makes a letter legitimate is a licensed provider, a real clinical evaluation and, for California dogs, the 30-day relationship. Instant letters, registrations and certificates sold online are red flags."
   },
   {
     "path": "/esa-letter/esa-letter-renewal/",
@@ -143,7 +143,7 @@
   {
     "path": "/esa-letter/esa-letter-for-dogs/",
     "question": "Can my dog be any breed?",
-    "answer": "Yes. Under HUD guidance, breed, size and weight restrictions do not apply to assistance animals in housing. A landlord may only exclude a specific animal based on its own behavior, such as a history of aggression, not on stereotypes about its breed."
+    "answer": "Yes. Under California's fair housing regulations, breed, size and weight restrictions do not apply to assistance animals in housing. A landlord may only exclude a specific animal based on its own behavior, such as a history of aggression, not on stereotypes about its breed."
   },
   {
     "path": "/esa-letter/esa-letter-for-dogs/",
@@ -383,7 +383,7 @@
   {
     "path": "/qualifying-conditions/esa-letter-for-depression/",
     "question": "Will my letter list my diagnosis?",
-    "answer": "No. The letter states that you have a disability and a disability-related need for the animal, not that you have depression. Under federal and California fair housing rules, a landlord cannot require your diagnosis, treatment details or medical records, so this information stays between you and your provider."
+    "answer": "No. The letter states that you have a disability and a disability-related need for the animal, not that you have depression. Under California's fair housing rules, a landlord cannot require your diagnosis, treatment details or medical records, so this information stays between you and your provider."
   },
   {
     "path": "/qualifying-conditions/esa-letter-for-depression/",
@@ -413,7 +413,7 @@
   {
     "path": "/qualifying-conditions/esa-letter-for-adhd/",
     "question": "Will my letter list my diagnosis?",
-    "answer": "No. The letter confirms a disability and a disability-related need for your animal without naming ADHD. Your landlord cannot require your diagnosis, medication list or medical records under federal and California fair housing rules. If asked for these details, you can politely decline and point to the letter itself."
+    "answer": "No. The letter confirms a disability and a disability-related need for your animal without naming ADHD. Your landlord cannot require your diagnosis, medication list or medical records under California's fair housing rules. If asked for these details, you can politely decline and point to the letter itself."
   },
   {
     "path": "/qualifying-conditions/esa-letter-for-adhd/",
@@ -428,7 +428,7 @@
   {
     "path": "/housing/",
     "question": "Do I have to disclose my diagnosis?",
-    "answer": "No. You only need to show that you have a disability and a disability-related need for the animal. Under HUD guidance and California's fair housing regulations, a landlord cannot ask for your diagnosis, the severity of your condition or your medical records."
+    "answer": "No. You only need to show that you have a disability and a disability-related need for the animal. Under California's fair housing regulations, a landlord cannot ask for your diagnosis, the severity of your condition or your medical records."
   },
   {
     "path": "/housing/",
@@ -438,7 +438,7 @@
   {
     "path": "/housing/fair-housing-act-and-esa-rights/",
     "question": "Does the FHA require an ESA letter?",
-    "answer": "The FHA does not require a letter in every case. If your disability and need for the animal are not obvious, a housing provider may request reliable documentation. A letter from a licensed provider with personal knowledge of your condition is the most common way to provide it."
+    "answer": "The FHA itself does not mention letters, and since May 2026 HUD enforces pet-policy cases only for individually trained animals. In California, state law still protects ESAs. If your disability or need is not obvious, a housing provider may request reliable documentation, and a licensed provider's letter is the usual way to supply it."
   },
   {
     "path": "/housing/fair-housing-act-and-esa-rights/",
@@ -453,7 +453,7 @@
   {
     "path": "/housing/california-feha-and-emotional-support-animals/",
     "question": "How is FEHA different from the FHA?",
-    "answer": "California's FEHA covers more housing than the federal FHA, with fewer exemptions; it largely exempts only an owner-occupied home renting to a single roomer. Its regulations address support animals in detail, and the California Civil Rights Department enforces it alongside HUD's federal enforcement."
+    "answer": "California's FEHA covers more housing than the federal FHA, with fewer exemptions; it largely exempts only an owner-occupied home renting to a single roomer. It also protects untrained support animals, while HUD since May 2026 enforces federal pet-policy cases only for individually trained animals."
   },
   {
     "path": "/housing/reasonable-accommodation-request-letter/",
@@ -463,7 +463,7 @@
   {
     "path": "/housing/reasonable-accommodation-request-letter/",
     "question": "Can a landlord require its own form?",
-    "answer": "A landlord may offer a form, but under HUD guidance cannot deny your request because you or your provider did not use it. They also cannot require notarized statements or statements under penalty of perjury. Reliable documentation in another format must be considered."
+    "answer": "A landlord may ask you to use a form, but under California's regulations cannot refuse your request, or refuse to discuss it, because you did not use it. The form also cannot ask for information the landlord is not entitled to, such as your diagnosis or your medical records."
   },
   {
     "path": "/housing/esa-pet-rent-deposits-and-fees/",
@@ -478,7 +478,7 @@
   {
     "path": "/housing/landlord-rejected-esa-letter/",
     "question": "Can a landlord reject an online ESA letter?",
-    "answer": "Not just because it came from a telehealth provider. HUD recognizes that licensed professionals treat patients remotely. A landlord may question letters that look like purchased certificates, or, for California dogs, letters that do not meet AB 468's license and 30-day requirements."
+    "answer": "Not just because it came from a telehealth provider. California allows licensed professionals to treat patients remotely. A landlord may question letters that look like purchased certificates, or, for California dogs, letters that do not meet AB 468's license and 30-day requirements."
   },
   {
     "path": "/housing/landlord-rejected-esa-letter/",
@@ -503,7 +503,7 @@
   {
     "path": "/housing/esa-in-hoa-and-condo-communities/",
     "question": "Can an HOA fine me for an ESA?",
-    "answer": "Not for keeping an ESA approved as a reasonable accommodation, even under a no-pets rule. HOAs and condo associations are covered by the FHA and FEHA. They can still enforce rules that apply to all residents, such as leash and waste rules."
+    "answer": "Not for keeping an ESA approved as a reasonable accommodation, even under a no-pets rule. HOAs and condo associations are covered by California's FEHA. They can still enforce rules that apply to all residents, such as leash and waste rules."
   },
   {
     "path": "/housing/esa-in-hoa-and-condo-communities/",
@@ -513,7 +513,7 @@
   {
     "path": "/housing/breed-and-weight-restrictions/",
     "question": "Can my landlord ban my ESA's breed?",
-    "answer": "No. Breed restrictions do not apply to assistance animals under HUD guidance. A landlord must assess your specific animal's actual behavior, not its breed. Insurance concerns rarely justify a denial, and only after the landlord confirms comparable coverage is unavailable."
+    "answer": "No. Breed restrictions do not apply to assistance animals under California's fair housing regulations. A landlord must assess your specific animal's actual behavior, not its breed. A landlord also cannot make you buy extra liability insurance for the animal, although you remain responsible for any damage it causes."
   },
   {
     "path": "/housing/breed-and-weight-restrictions/",
@@ -528,17 +528,17 @@
   {
     "path": "/housing/landlord-guide-to-esa-requests/",
     "question": "Can I refuse an ESA letter from an online provider?",
-    "answer": "Not because it came from a telehealth provider. HUD recognizes that licensed professionals treat patients remotely. You may question documentation that appears purchased without a real evaluation or, for dogs, lacks the license details and 30-day relationship California's AB 468 requires."
+    "answer": "Not because it came from a telehealth provider. California allows licensed professionals to treat patients remotely. You may question documentation that appears purchased without a real evaluation or, for dogs, lacks the license details and 30-day relationship California's AB 468 requires."
   },
   {
     "path": "/housing/filing-a-housing-discrimination-complaint/",
     "question": "How long do I have to file?",
-    "answer": "Generally one year from the last discriminatory act to file with the California Civil Rights Department or HUD. You usually have two years to file a lawsuit in court under the Fair Housing Act. Deadlines can vary, so file promptly and keep copies of your communications."
+    "answer": "Generally one year from the last discriminatory act to file with the California Civil Rights Department. You usually have two years to file a lawsuit in court under the Fair Housing Act. Deadlines can vary, so file promptly and keep copies of your communications."
   },
   {
     "path": "/housing/filing-a-housing-discrimination-complaint/",
     "question": "Does it cost anything to file?",
-    "answer": "No. Filing a housing discrimination complaint with the California Civil Rights Department or HUD is free, and you do not need a lawyer. The agency investigates at no cost to you. Free help is also available from local fair housing organizations and legal aid groups throughout California."
+    "answer": "No. Filing a housing discrimination complaint with the California Civil Rights Department is free, and you do not need a lawyer. The agency investigates at no cost to you. Free help is also available from local fair housing organizations and legal aid groups throughout California."
   },
   {
     "path": "/travel/",
@@ -816,7 +816,7 @@
   {
     "path": "/how-it-works/forms-and-documents-we-provide/",
     "question": "Can you complete my landlord's form?",
-    "answer": "[CONFIRM] State whether the physician completes landlord or housing office forms, any fee, and turnaround. Note: landlords cannot require a specific form under HUD guidance.",
+    "answer": "[CONFIRM] State whether the physician completes landlord or housing office forms, any fee, and turnaround. Note: landlords cannot refuse a request over their preferred form under California's regulations.",
     "hold": "Business policy: confirm form-completion service before publishing."
   },
   {

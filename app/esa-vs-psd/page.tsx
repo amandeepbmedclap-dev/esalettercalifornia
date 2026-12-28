@@ -20,7 +20,7 @@ const COMPARE = [
     cta: "Read ESA letter guide",
     points: [
       "Eases symptoms through companionship—no task training required",
-      "Protected in rental housing, campus dorms, and HOAs (FHA & FEHA)",
+      "Protected in rental housing, campus dorms, and HOAs (California FEHA)",
       "Exempt from pet rent, pet fees, and breed/weight limits",
       "30-day clinical relationship required in California for dogs (AB 468)",
     ],

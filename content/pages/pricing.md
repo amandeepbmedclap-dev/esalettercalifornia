@@ -14,7 +14,7 @@ Follow-up during the 30-day relationship for emotional support dogs is part of t
 
 ## What is not included
 
-The evaluation fee is not a pet deposit, a rent payment, or a fee your landlord can charge you for having an assistance animal. Housing providers may not charge pet rent or a pet deposit for an approved emotional support animal or service dog. That rule comes from the Fair Housing Act and California's FEHA, and it is explained in the [housing guides](/housing/).
+The evaluation fee is not a pet deposit, a rent payment, or a fee your landlord can charge you for having an assistance animal. Housing providers may not charge pet rent or a pet deposit for an approved emotional support animal or service dog. That rule comes from California's FEHA, and it is explained in the [housing guides](/housing/).
 
 We do not sell registrations, ID cards, or certificates that claim an emotional support animal can enter stores or airplane cabins. Those products are not recognized by California's ESA statute or by the ADA. Air travel with a trained service dog uses the Department of Transportation forms, which you complete yourself. See [travel](/travel/) for the current rules.
 

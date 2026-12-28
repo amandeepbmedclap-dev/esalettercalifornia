@@ -7,7 +7,7 @@
 
 ## No pet charges for assistance animals
 
-Under HUD guidance and California's fair housing regulations, a housing provider may not charge a deposit, fee or surcharge for an assistance animal, even if it charges such fees for pets. That includes:
+Under California's fair housing regulations, a housing provider may not charge a deposit, fee or surcharge for an assistance animal, even if it charges such fees for pets. That includes:
 
 | Charge | Allowed for an approved ESA? |
 |---|---|
@@ -38,7 +38,7 @@ Some landlords require renters insurance from all tenants. Requiring it equally 
 
 1. Remind your landlord, in writing, that your animal is an approved assistance animal and that pet charges do not apply under fair housing law.
 2. Ask for the charge to be removed or refunded.
-3. If the landlord refuses, consider a complaint with the California Civil Rights Department or HUD. See [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
+3. If the landlord refuses, consider a complaint with the California Civil Rights Department. See [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
 
 :::warning Approval comes first
 These protections apply once your accommodation request is supported by reliable documentation. Submit your request in writing before disputing pet charges. See [reasonable accommodation request letter](/housing/reasonable-accommodation-request-letter/).

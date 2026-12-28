@@ -1,5 +1,6 @@
 :::takeaways
-- You can file with the California Civil Rights Department (CRD) or HUD. Filing is free.
+- For an emotional support animal, file with the California Civil Rights Department (CRD). Filing is free.
+- Since May 2026, HUD pursues pet-policy complaints only when the animal is individually trained.
 - Complaints are generally due within one year of the discriminatory act.
 - You usually have two years to file a lawsuit under the Fair Housing Act.
 - Keep copies of your request, documentation and every reply.
@@ -24,6 +25,10 @@ You may have a fair housing complaint if a housing provider:
 | U.S. Department of Housing and Urban Development (HUD) | Federal Fair Housing Act | One year from the last discriminatory act | Online, by phone or by mail |
 
 You generally do not need to file with both. HUD and the CRD have a work-sharing arrangement, and a complaint filed with one may be shared with the other.
+
+:::callout Which agency for an ESA complaint?
+On May 22, 2026, HUD said it will find cause in pet-policy cases only where the animal is individually trained to do work or tasks. The CRD [confirmed in July 2026](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2026/07/Legal-Alert-Emotional-Support-Animals.pdf) that it will keep accepting and investigating complaints about emotional support animals, trained or not. For an ESA in California, start with the CRD.
+:::
 
 ## Filing a lawsuit
 
@@ -97,7 +102,7 @@ Quinn requested an accommodation for an emotional support dog with a compliant l
 
 ## In summary
 
-If a housing provider unlawfully refuses your accommodation, charges improper fees or retaliates, you can file a free complaint with the California Civil Rights Department or HUD, generally within one year. Gather your records, write a clear timeline, and consider free help from a fair housing organization. Many complaints settle through mediation with an approved accommodation.
+If a housing provider unlawfully refuses your accommodation, charges improper fees or retaliates, you can file a free complaint with the California Civil Rights Department, generally within one year. Gather your records, write a clear timeline, and consider free help from a fair housing organization. Many complaints settle through mediation with an approved accommodation.
 
 ## Related guides
 

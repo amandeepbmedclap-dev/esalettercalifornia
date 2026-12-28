@@ -42,7 +42,7 @@ If you live in campus housing at a Central Valley college or university, contact
 
 ## If your request is denied
 
-Ask for the reason in writing, correct any documentation issues, and keep records of every communication. You can file a free complaint with the California Civil Rights Department or HUD, generally within one year.
+Ask for the reason in writing, correct any documentation issues, and keep records of every communication. You can file a free complaint with the California Civil Rights Department, generally within one year.
 
 ## Common questions from Fresno renters
 

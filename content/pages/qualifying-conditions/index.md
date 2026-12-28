@@ -119,7 +119,7 @@ Qualification is about impact, not labels. Anxiety, depression, PTSD, ADHD and m
 
 ## Your privacy
 
-Your ESA letter confirms that you have a disability and a disability-related need for your animal. It does not need to list a diagnosis. Under HUD guidance and California's fair housing regulations, a landlord cannot require your diagnosis, the severity of your condition or your medical records.
+Your ESA letter confirms that you have a disability and a disability-related need for your animal. It does not need to list a diagnosis. Under California's fair housing regulations, a landlord cannot require your diagnosis, the severity of your condition or your medical records.
 
 ## ESA or psychiatric service dog?
 

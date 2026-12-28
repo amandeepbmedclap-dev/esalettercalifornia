@@ -46,7 +46,7 @@ If you attend a San Diego college or university and want an ESA in campus housin
 
 ## If your request is denied
 
-Ask for the reason in writing and respond with any corrected documentation. If you believe the denial is unlawful, you can file a free complaint with the California Civil Rights Department or HUD.
+Ask for the reason in writing and respond with any corrected documentation. If you believe the denial is unlawful, you can file a free complaint with the California Civil Rights Department.
 
 ## Common questions from San Diego renters
 

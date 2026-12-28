@@ -73,7 +73,7 @@ A landlord may ask reasonable questions to evaluate your request. Here is how to
 
 1. Send a polite follow-up in writing after about a week, restating your request.
 2. Ask for a decision by a specific date.
-3. If there is still no response, an unreasonable delay may be treated as a denial; consider contacting the California Civil Rights Department, HUD or a fair housing organization.
+3. If there is still no response, an unreasonable delay may be treated as a denial; consider contacting the California Civil Rights Department or a fair housing organization.
 
 ## Mistakes to avoid
 

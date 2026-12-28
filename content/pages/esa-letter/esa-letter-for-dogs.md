@@ -13,7 +13,7 @@ Plan for at least 30 days from the start of your evaluation to receiving your le
 
 ## Breed, size and weight
 
-In housing, an assistance animal is not subject to a landlord's breed, size or weight restrictions under HUD guidance. A landlord may only deny a specific dog based on its own behavior, for example a documented history of aggression, not on assumptions about its breed.
+In housing, an assistance animal is not subject to a landlord's breed, size or weight restrictions under California's fair housing regulations. A landlord may only deny a specific dog based on its own behavior, for example a documented history of aggression, not on assumptions about its breed.
 
 | Common pet rule | Applies to an approved ESA dog? |
 |---|---|

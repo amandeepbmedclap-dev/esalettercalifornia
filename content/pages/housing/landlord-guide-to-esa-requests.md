@@ -1,5 +1,5 @@
 :::takeaways
-- Treat an ESA request as a reasonable accommodation request under the FHA and FEHA.
+- Treat an ESA request as a reasonable accommodation request under California's FEHA. HUD's May 2026 change does not alter this duty.
 - You may ask for reliable documentation when a disability or need is not obvious, but not for a diagnosis.
 - For California dog letters, check the provider's license details and AB 468 compliance.
 - Decide promptly, in writing, and base any denial on the specific animal's conduct.
@@ -7,7 +7,7 @@
 
 ## Your obligations as a housing provider
 
-Under the federal Fair Housing Act and California's FEHA, landlords, property managers and HOAs must make reasonable accommodations in rules and policies when needed for a person with a disability. Allowing an assistance animal in a no-pets building is one of the most common accommodations. Handling requests consistently and lawfully protects both your residents and your business.
+Under California's FEHA, landlords, property managers and HOAs must make reasonable accommodations in rules and policies when needed for a person with a disability. Allowing an assistance animal in a no-pets building is one of the most common accommodations. HUD stopped enforcing pet-policy cases for untrained animals in May 2026, but the California Civil Rights Department has [confirmed](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2026/07/Legal-Alert-Emotional-Support-Animals.pdf) that state law still requires accommodations for emotional support animals. Handling requests consistently and lawfully protects both your residents and your business.
 
 ## Evaluating a request
 
@@ -42,7 +42,7 @@ Approve, ask a specific follow-up question, or explain a lawful reason for denia
 | Consider telehealth letters from licensed providers | Reject letters solely because care was provided remotely |
 
 :::callout Online certificates
-HUD has said that certificates or registrations purchased online are not, by themselves, sufficient to establish a disability-related need. A letter from a licensed provider who has evaluated the resident is different, even if the evaluation was by telehealth.
+California's regulations presume that an online certificate issued without an individualized assessment by a medical professional is not reliable. You must still give the resident a chance to provide better information before denying the request. A letter from a licensed provider who has evaluated the resident is different, even if the evaluation was by telehealth.
 :::
 
 ## Lawful reasons to deny

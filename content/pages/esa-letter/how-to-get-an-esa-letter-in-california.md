@@ -84,7 +84,7 @@ Honest, specific answers help the provider make an accurate determination. There
 Costs vary by provider. Whatever you pay for, it should be a professional evaluation, not a guaranteed outcome. Be wary of packages that charge extra for registration numbers, ID cards, certificates or vests; none of them are required, and in California sellers must disclose that these products give no legal rights. See our [pricing](/pricing/) page for our own fees.
 
 :::callout If your landlord has a form
-Some landlords offer their own ESA verification form. You and your provider may use it, but under HUD guidance a landlord cannot require a specific form if you provide other reliable documentation.
+Some landlords offer their own ESA verification form. You and your provider may use it, but under California's regulations a landlord cannot refuse your request because you did not use its preferred form.
 :::
 
 ## Common questions

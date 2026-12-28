@@ -42,7 +42,7 @@ Bay Area listings move fast. Start your evaluation at least 30 days before you p
 
 ## If a landlord pushes back
 
-Ask for the reason in writing. If your letter is missing information, ask for a corrected version. If the refusal is unlawful, you can file a free complaint with the California Civil Rights Department or HUD.
+Ask for the reason in writing. If your letter is missing information, ask for a corrected version. If the refusal is unlawful, you can file a free complaint with the California Civil Rights Department.
 
 ## Common questions from San Jose renters
 

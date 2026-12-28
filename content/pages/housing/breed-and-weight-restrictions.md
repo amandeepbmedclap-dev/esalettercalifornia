@@ -7,7 +7,7 @@
 
 ## Why pet rules do not apply
 
-Breed and weight limits are rules for pets. An approved emotional support animal or service animal is an assistance animal, not a pet. Under HUD guidance, a housing provider may not limit the breed, size or weight of an assistance animal, and California's fair housing regulations follow the same approach.
+Breed and weight limits are rules for pets. An approved emotional support animal or service animal is an assistance animal, not a pet. California's fair housing regulations say that breed, size and weight limits may not be applied to an assistance animal.
 
 ## The individual assessment
 
@@ -23,7 +23,7 @@ Even when there is a concern, the landlord should consider whether conditions, s
 
 ## What about insurance?
 
-Some landlords point to insurance policies that exclude certain breeds. This rarely justifies a denial. HUD has long taken the position that a landlord may deny on insurance grounds only if the insurer would actually cancel, substantially increase premiums or materially change coverage, and comparable coverage without the restriction is unavailable. The landlord should verify this, not assume it.
+Some landlords point to insurance policies that exclude certain breeds. California's regulations do not list an insurer's breed policy as a reason to deny an assistance animal, and they bar breed limits and requiring you to buy extra liability insurance for the animal. A landlord who claims an undue burden needs to show it based on the actual facts, such as real cost and available alternatives, not assume it.
 
 :::callout Size and the unit
 A very large animal in a very small unit may sometimes raise an undue burden question. That is an individual judgment about your circumstances, not an automatic size limit.
@@ -41,7 +41,7 @@ Because breed is off the table, your animal's actual behavior is what counts. Tr
 
 If your landlord raises your dog's breed, a calm, documented response usually works best:
 
-1. Remind the landlord, in writing, that breed and weight restrictions do not apply to assistance animals under HUD guidance.
+1. Remind the landlord, in writing, that breed and weight restrictions do not apply to assistance animals under California's fair housing regulations.
 2. Offer evidence of your dog's good behavior, such as training records, a veterinarian's note on temperament or references from previous landlords.
 3. Offer reasonable conditions, such as keeping your dog leashed in common areas.
 4. Ask for a written decision based on your dog's individual behavior.

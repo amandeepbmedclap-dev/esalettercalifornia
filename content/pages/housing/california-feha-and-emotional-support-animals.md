@@ -1,6 +1,6 @@
 :::takeaways
 - California's Fair Employment and Housing Act (FEHA) protects tenants with disabilities, including their right to assistance animals.
-- FEHA covers more housing than the federal Fair Housing Act.
+- FEHA covers more housing than the federal Fair Housing Act, and it still protects untrained ESAs after HUD's May 2026 change.
 - California's regulations expressly cover support animals and limit what landlords can ask.
 - The California Civil Rights Department (CRD) enforces FEHA.
 :::
@@ -16,11 +16,11 @@ The Fair Employment and Housing Act is California's main civil rights law for ho
 | Coverage | Most housing, with several exemptions | Nearly all housing; very narrow exemptions |
 | Owner-occupied small buildings | Buildings with four or fewer units are exempt | Generally covered |
 | Main exemption | Several, including some owner-rented single-family homes | An owner-occupied single-family home renting to one roomer or boarder |
-| Assistance animals | Covered by HUD guidance | Covered by detailed state regulations |
+| Emotional support animals | Since May 22, 2026, HUD enforces pet-policy cases only for individually trained animals | Protected by state regulations, with no training or certification required |
 | Enforcement agency | HUD | California Civil Rights Department |
 | Additional protected categories | Seven federal categories | More, including source of income and genetic information |
 
-In practice, this means most California tenants are protected even in situations the federal law exempts.
+In practice, this means most California tenants are protected even in situations the federal law exempts. The California Civil Rights Department confirmed in a [July 2026 legal alert](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2026/07/Legal-Alert-Emotional-Support-Animals.pdf) that HUD's new guidance does not affect state protections for emotional support animals.
 
 ## What landlords can ask under California rules
 
@@ -53,7 +53,7 @@ FEHA defines mental disability broadly. A condition qualifies when it **limits**
 
 ## Reliable documentation under California rules
 
-California's regulations describe what a housing provider may consider reliable. In general, documentation from a licensed provider who has personal knowledge of the person's disability and need is reliable. A housing provider may consider whether documentation appears to have been purchased without a genuine evaluation. Consistent with HUD's guidance, documentation should not be rejected simply because a licensed provider delivered care by telehealth.
+California's regulations describe what a housing provider may consider reliable. In general, documentation from a licensed provider who has personal knowledge of the person's disability and need is reliable. A housing provider may consider whether documentation appears to have been purchased without a genuine evaluation. The rules look at whether a medical professional made an individualized assessment. They do not single out care delivered by telehealth.
 
 ## Situations where FEHA protects California tenants
 
@@ -88,7 +88,7 @@ Many California cities have rent stabilization and just cause eviction ordinance
 
 | Question | Which law answers it |
 |---|---|
-| Must my landlord consider my ESA request? | FEHA (and the federal FHA) |
+| Must my landlord consider my ESA request? | FEHA |
 | What must my emotional support dog letter contain? | AB 468 |
 | Can my landlord ask for my diagnosis? | FEHA and its regulations (no) |
 | Can my landlord charge a pet deposit? | FEHA (no, for an approved assistance animal) |

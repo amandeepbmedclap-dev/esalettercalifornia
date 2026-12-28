@@ -1,6 +1,6 @@
 :::takeaways
 - An ESA letter documents that you have a mental or emotional disability and that an animal helps with it.
-- It is protected mainly in **housing**, under the federal Fair Housing Act and California's FEHA.
+- It is protected mainly in **housing**, under California's FEHA. HUD narrowed its enforcement of the federal Fair Housing Act in May 2026, but state protections did not change.
 - For an emotional support **dog**, California's AB 468 requires a 30-day client relationship, a clinical evaluation and full license details on the letter.
 - There is no official ESA registry. Certificates, ID cards and vests give you no legal rights.
 :::
@@ -15,7 +15,7 @@ An emotional support animal helps through companionship and presence. Unlike a p
 
 | Setting | Is an ESA protected? | What applies |
 |---|---|---|
-| Rental housing | Yes | Fair Housing Act and California FEHA reasonable accommodation rules |
+| Rental housing | Yes | California FEHA reasonable accommodation rules |
 | College housing | Yes | Fair housing law applies to dorms and campus apartments |
 | HOAs and condos | Yes | HOAs and associations are covered housing providers |
 | Airplanes | No, treated as pets | DOT rule effective January 11, 2021 |
@@ -69,7 +69,7 @@ Websites that promise an instant or same-day ESA letter, or sell "registration" 
 
 ## Which animals can be emotional support animals?
 
-Fair housing law does not limit emotional support animals to dogs. HUD's 2020 guidance describes animals "commonly kept in households", such as dogs, cats, small birds, rabbits, hamsters, guinea pigs, fish and turtles, as the types most landlords should expect. Requests for unique animals, such as reptiles other than turtles, farm animals or exotic species, can still be granted, but the person making the request carries a heavier burden to show the disability-related need for that specific type of animal.
+Fair housing law does not limit emotional support animals to dogs. California's regulations do not list approved species. In practice, common household animals such as dogs, cats, small birds, rabbits, hamsters, guinea pigs, fish and turtles are the types most landlords expect. Requests for unusual animals, such as other reptiles, farm animals or exotic species, may draw more questions, so your documentation should explain the disability-related need for that specific type of animal.
 
 | Animal type | How landlords usually treat it |
 |---|---|

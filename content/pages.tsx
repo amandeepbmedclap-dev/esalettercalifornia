@@ -47,6 +47,17 @@ function splitSections(source: string) {
 /** Editorial dates per path, e.g. "/esa-letter/": { datePublished: "2026-12-01", ... }. */
 export const pageDates: Record<string, Pick<PageContent, "datePublished" | "dateModified" | "lastReviewed">> = {
   "/blog/": { dateModified: "2026-12-28" },
+  // Revised for HUD's May 22, 2026 assistance animal guidance.
+  "/housing/": { dateModified: "2026-12-28" },
+  "/housing/breed-and-weight-restrictions/": { dateModified: "2026-12-28" },
+  "/housing/california-feha-and-emotional-support-animals/": { dateModified: "2026-12-28" },
+  "/housing/esa-in-hoa-and-condo-communities/": { dateModified: "2026-12-28" },
+  "/housing/esa-pet-rent-deposits-and-fees/": { dateModified: "2026-12-28" },
+  "/housing/fair-housing-act-and-esa-rights/": { dateModified: "2026-12-28" },
+  "/housing/filing-a-housing-discrimination-complaint/": { dateModified: "2026-12-28" },
+  "/housing/landlord-guide-to-esa-requests/": { dateModified: "2026-12-28" },
+  "/housing/landlord-rejected-esa-letter/": { dateModified: "2026-12-28" },
+  "/housing/reasonable-accommodation-request-letter/": { dateModified: "2026-12-28" },
 };
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "pages");

@@ -42,7 +42,7 @@ Whether you are a new applicant or a long-time tenant, put your accommodation re
 
 ## If you face a refusal
 
-Ask for the reason in writing and respond with any corrected documentation. If the refusal is unlawful, you can file a free complaint with the California Civil Rights Department or HUD. Local tenant and fair housing organizations in the East Bay also offer free help.
+Ask for the reason in writing and respond with any corrected documentation. If the refusal is unlawful, you can file a free complaint with the California Civil Rights Department. Local tenant and fair housing organizations in the East Bay also offer free help.
 
 ## Common questions from Oakland renters
 

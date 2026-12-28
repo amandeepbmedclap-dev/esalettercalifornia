@@ -29,7 +29,7 @@ A legitimate letter comes from a licensed provider who has actually evaluated yo
 
 ## What an ESA letter does for you
 
-With a valid letter, you can ask your housing provider for a reasonable accommodation under the federal Fair Housing Act and California's FEHA. An approved emotional support animal is not a pet: your landlord cannot charge pet rent, pet fees or a pet deposit, and breed and weight limits do not apply. You remain responsible for any damage your animal causes. Learn more about your [housing rights](/housing/).
+With a valid letter, you can ask your housing provider for a reasonable accommodation under California's FEHA. An approved emotional support animal is not a pet: your landlord cannot charge pet rent, pet fees or a pet deposit, and breed and weight limits do not apply. You remain responsible for any damage your animal causes. Learn more about your [housing rights](/housing/).
 
 ## When a psychiatric service dog fits better
 
@@ -62,7 +62,7 @@ Your letter confirms that you have a disability and a disability-related need fo
 
 ## Housing, campus, and HOA requests
 
-Most people come here because a no-pets lease, a breed rule, or an HOA restriction is in the way of the animal they already rely on. Federal fair housing law and California's Fair Employment and Housing Act both treat an emotional support animal as a reasonable accommodation, not as a pet. That is why an approved animal is not subject to pet rent, pet deposits, or breed and weight limits. The same idea applies in many college dorms and in condominium communities, which are housing providers under those laws.
+Most people come here because a no-pets lease, a breed rule, or an HOA restriction is in the way of the animal they already rely on. California's Fair Employment and Housing Act treats an emotional support animal as a reasonable accommodation, not as a pet, and that did not change when HUD narrowed federal enforcement in May 2026. That is why an approved animal is not subject to pet rent, pet deposits, or breed and weight limits. The same idea applies in many college dorms and in condominium communities, which are housing providers under those laws.
 
 A letter does not by itself change the lease. You still make a request, usually in writing, and you give the housing provider reliable documentation of a disability-related need. Our [housing rights](/housing/) guides walk through fees, denials, campus housing, and what to do if a landlord rejects a letter. If you are comparing an emotional support animal with a trained psychiatric service dog, start with [ESA versus psychiatric service dog](/esa-vs-psd/).
 

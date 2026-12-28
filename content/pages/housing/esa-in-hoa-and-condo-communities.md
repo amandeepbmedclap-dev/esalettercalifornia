@@ -82,7 +82,7 @@ HOAs and condo associations must consider ESA requests as reasonable accommodati
 
 ## If the HOA refuses
 
-You can file a complaint with the California Civil Rights Department or HUD, generally within one year, or consult a fair housing organization. See [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
+You can file a complaint with the California Civil Rights Department, generally within one year, or consult a fair housing organization. See [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
 
 ## Related guides
 

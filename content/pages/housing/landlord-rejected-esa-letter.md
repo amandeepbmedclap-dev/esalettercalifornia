@@ -2,7 +2,8 @@
 - Ask for the reason in writing first. Many rejections are about missing information that can be fixed.
 - A landlord cannot reject a letter just because it came from a telehealth provider.
 - For a California dog letter, missing license details or a short relationship are common, legitimate problems.
-- If the rejection is unlawful, you can file a free complaint with the CRD or HUD.
+- If the rejection is unlawful, you can file a free complaint with the CRD.
+- A landlord cannot rely on HUD's May 2026 change to refuse an ESA under California law.
 :::
 
 ## Step 1: find out why
@@ -12,7 +13,8 @@ Ask your landlord to explain the reason for the rejection in writing. The right 
 | Reason given | What it usually means | What you can do |
 |---|---|---|
 | "The letter is missing information" | License details or provider contact missing | Ask your provider for a corrected letter |
-| "We don't accept online letters" | A blanket rule against telehealth | Explain that HUD recognizes remote care by licensed providers |
+| "We don't accept online letters" | A blanket rule against telehealth | Explain that a licensed provider evaluated you individually, and share the license details |
+| "HUD changed the rules, so ESAs don't count" | Relying on federal guidance only | Point to California's FEHA and the Civil Rights Department's July 2026 legal alert |
 | "We can't verify the provider" | License not found or provider unreachable | Share the license number and how to verify it |
 | "Your dog's breed is restricted" | Breed policy applied to an ESA | Explain that breed limits do not apply to assistance animals |
 | "We only allow one animal" | Blanket limit | Ask for an individual assessment |
@@ -40,7 +42,7 @@ A landlord may lawfully deny an accommodation only in narrow cases: the specific
 
 You can:
 
-- File a complaint with the **California Civil Rights Department** or **HUD**, generally within one year
+- File a complaint with the **California Civil Rights Department**, generally within one year
 - Contact a local fair housing organization or legal aid group for free help
 - Consult a California attorney about other options
 
@@ -65,7 +67,7 @@ Keep the tone factual and polite. A calm, specific response resolves many disput
 | Rejection received | Ask for the reason in writing |
 | Reason identified | Fix documentation issues or explain the law |
 | No change | Contact a fair housing organization for free advice |
-| Still denied | File a complaint with the CRD or HUD, generally within one year |
+| Still denied | File a complaint with the CRD, generally within one year |
 | Ongoing | Keep records of every communication and any retaliation |
 
 ## Rejections that are usually lawful
@@ -89,7 +91,7 @@ In these cases, addressing the underlying issue, such as getting a proper evalua
 
 ## A worked example
 
-Casey's landlord rejects an ESA request, saying the building does not accept "online letters." Casey replies in writing, explaining that HUD recognizes licensed providers who deliver care remotely, and attaches the letter again, which includes the provider's California license details. Casey asks for a written decision within ten days. The landlord verifies the license and approves the request. Had the landlord refused again, Casey could have filed a free complaint with the California Civil Rights Department or HUD.
+Casey's landlord rejects an ESA request, saying the building does not accept "online letters." Casey replies in writing, explaining that a California-licensed provider evaluated Casey individually by telehealth, and attaches the letter again, which includes the provider's California license details. Casey asks for a written decision within ten days. The landlord verifies the license and approves the request. Had the landlord refused again, Casey could have filed a free complaint with the California Civil Rights Department or HUD.
 
 **Can my landlord reject my letter because it's from a physician rather than a therapist?** No. Any licensed provider qualified to evaluate your condition can provide reliable documentation.
 

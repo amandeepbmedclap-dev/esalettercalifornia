@@ -42,7 +42,7 @@ If you want an ESA in campus housing, contact the university's disability servic
 
 ## If your request is denied
 
-Ask for the reason in writing and correct any documentation issues. If you believe the refusal is unlawful, file a free complaint with the California Civil Rights Department or HUD, generally within one year.
+Ask for the reason in writing and correct any documentation issues. If you believe the refusal is unlawful, file a free complaint with the California Civil Rights Department, generally within one year.
 
 ## Common questions from Riverside renters
 

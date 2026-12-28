@@ -35,7 +35,7 @@ If you qualify, submit it to your leasing office with a written request.
 | Leash and waste rules for all residents | Yes |
 | Damage charges | Yes, under normal deposit rules |
 
-Professionally managed communities often have their own accommodation request process or form. You may use it, but under HUD guidance a housing provider cannot require a specific form if you provide other reliable documentation.
+Professionally managed communities often have their own accommodation request process or form. You may use it, but under California's regulations a housing provider cannot refuse your request because you did not.
 
 :::callout UC Irvine students
 If you live in campus housing, contact the university's disability services office early. Many schools set deadlines before the academic year, and dog letters require at least 30 days in California.
@@ -43,13 +43,13 @@ If you live in campus housing, contact the university's disability services offi
 
 ## If your request is denied
 
-Ask the leasing office for the reason in writing. If your letter needs more detail, ask your provider for an update. If you believe the denial is unlawful, file a free complaint with the California Civil Rights Department or HUD.
+Ask the leasing office for the reason in writing. If your letter needs more detail, ask your provider for an update. If you believe the denial is unlawful, file a free complaint with the California Civil Rights Department.
 
 ## Common questions from Irvine renters
 
 **My community charges pet rent and a non-refundable pet fee. Do I pay those?** Not for an approved assistance animal. Those charges apply to pets only.
 
-**The leasing office wants my provider to fill out its form. Is that required?** No. You may use the form, but under HUD guidance a housing provider cannot require a specific form if you provide other reliable documentation.
+**The leasing office wants my provider to fill out its form. Is that required?** No. You may use the form, but under California's regulations a housing provider cannot refuse your request because you did not.
 
 **Can the community restrict my dog from the pool area?** Rules keeping all animals out of amenities like pools may apply to ESAs, since ESAs do not have ADA public access rights. Your accommodation covers living in your unit and reasonable access to common areas you need to use.
 

@@ -42,7 +42,7 @@ If you want an ESA in campus housing, contact the university's disability servic
 
 ## If a landlord refuses
 
-Ask for the reason in writing and address any documentation issues. If you believe the refusal is unlawful, file a free complaint with the California Civil Rights Department or HUD. Fair housing organizations in Los Angeles County also offer free help.
+Ask for the reason in writing and address any documentation issues. If you believe the refusal is unlawful, file a free complaint with the California Civil Rights Department. Fair housing organizations in Los Angeles County also offer free help.
 
 ## Common questions from Long Beach renters
 

@@ -1,5 +1,6 @@
 :::takeaways
-- Under the Fair Housing Act and California's FEHA, landlords must make reasonable accommodations for assistance animals, even with a no-pets policy.
+- Under California's FEHA, landlords must make reasonable accommodations for assistance animals, including untrained ESAs, even with a no-pets policy.
+- HUD narrowed its federal enforcement in May 2026, but California's protections did not change.
 - An approved ESA is not a pet: no pet rent, pet fees or pet deposits, and no breed or weight limits.
 - A landlord may ask for reliable documentation, but not your diagnosis or medical records.
 - Denials are allowed only in narrow cases, and you can file a free complaint if you are treated unfairly.
@@ -7,12 +8,12 @@
 
 ## The laws that protect you
 
-Two laws give California tenants the right to live with an emotional support animal or service animal:
+Two laws protect California tenants with disabilities who need an assistance animal. For emotional support animals, California's law now does most of the work:
 
-- **The federal Fair Housing Act (FHA)** prohibits housing discrimination based on disability, including refusing to make reasonable accommodations in rules and policies when needed for a person with a disability to use and enjoy their home. Read our guide to [the Fair Housing Act and ESA rights](/housing/fair-housing-act-and-esa-rights/).
-- **California's Fair Employment and Housing Act (FEHA)** provides similar protection and covers even more housing. Its regulations address assistance animals, including support animals, in detail. It is enforced by the California Civil Rights Department (CRD). See [California FEHA and emotional support animals](/housing/california-feha-and-emotional-support-animals/).
+- **The federal Fair Housing Act (FHA)** prohibits housing discrimination based on disability, including refusing to make reasonable accommodations in rules and policies when needed for a person with a disability to use and enjoy their home. Since May 22, 2026, HUD enforces pet-policy cases under this law only when the animal is individually trained. Read our guide to [the Fair Housing Act and ESA rights](/housing/fair-housing-act-and-esa-rights/).
+- **California's Fair Employment and Housing Act (FEHA)** covers even more housing and expressly protects support animals, whether or not they are trained. HUD's change does not affect it. It is enforced by the California Civil Rights Department (CRD). See [California FEHA and emotional support animals](/housing/california-feha-and-emotional-support-animals/).
 
-Together, these laws apply to most rentals in California: apartments, single-family rentals, condos and HOAs, and college and university housing.
+FEHA applies to most rentals in California: apartments, single-family rentals, condos and HOAs, and college and university housing.
 
 ## What a landlord can and cannot do
 
@@ -71,7 +72,7 @@ An approved accommodation is not a free pass for problems. You can still face co
 
 ## Timelines and responsiveness
 
-Fair housing law does not set a fixed number of days for a response, but HUD expects housing providers to respond promptly. An unreasonable delay can be treated as a denial. Practical steps:
+California's rules do not set a fixed number of days for a response, but requests must be promptly considered. Undue delay can be treated as a denial. Practical steps:
 
 - Submit your request as early as you can
 - Ask when you can expect a decision
@@ -100,18 +101,18 @@ When a neighbor or roommate has an allergy, housing providers should look for so
 
 | Right | Source |
 |---|---|
-| Request an exception to a no-pets rule | FHA and FEHA reasonable accommodation |
-| Keep your diagnosis private | HUD guidance; California regulations |
-| No pet rent, fees or deposits | HUD guidance; California regulations |
-| No breed, size or weight limits | HUD guidance |
+| Request an exception to a no-pets rule for an ESA | California FEHA reasonable accommodation |
+| Keep your diagnosis private | California regulations |
+| No pet rent, fees or deposits | California regulations |
+| No breed, size or weight limits | California regulations |
 | Freedom from retaliation | FHA and FEHA |
-| File a free complaint | HUD and the California Civil Rights Department |
+| File a free complaint | California Civil Rights Department |
 
 **Can my landlord visit to inspect my animal?** Landlords may enter for lawful reasons with proper notice under California law, but should not use inspections to harass tenants with assistance animals.
 
 ## In summary
 
-California tenants with a disability-related need for an animal have strong protection under both federal and state law. With reliable documentation, most landlords must make an exception to no-pets policies, and they cannot charge pet fees or apply breed limits to approved assistance animals. Put requests in writing, keep records, and use the free CRD and HUD complaint process if needed.
+California tenants with a disability-related need for an animal have strong protection under state law, even after HUD's 2026 change to federal enforcement. With reliable documentation, most landlords must make an exception to no-pets policies, and they cannot charge pet fees or apply breed limits to approved assistance animals. Put requests in writing, keep records, and use the free CRD complaint process if needed.
 
 ## Special housing situations
 
@@ -121,6 +122,6 @@ California tenants with a disability-related need for an animal have strong prot
 
 ## If you face discrimination
 
-You can file a housing discrimination complaint with the California Civil Rights Department or the U.S. Department of Housing and Urban Development (HUD). Filing is free and you do not need a lawyer. Complaints are generally due within one year of the discriminatory act. See our guide to [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
+You can file a housing discrimination complaint with the California Civil Rights Department, which continues to accept complaints about emotional support animals. Filing is free and you do not need a lawyer. Complaints are generally due within one year of the discriminatory act. See our guide to [filing a housing discrimination complaint](/housing/filing-a-housing-discrimination-complaint/).
 
 If you still need documentation, start with our [ESA letter guide](/esa-letter/).

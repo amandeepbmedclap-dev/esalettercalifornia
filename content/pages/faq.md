@@ -39,7 +39,7 @@ The letter for an emotional support dog should show the provider's license numbe
 
 ## Housing
 
-Landlords may not charge pet rent, a pet deposit, or a pet fee for an approved emotional support animal or service dog, and breed and weight rules that apply to pets do not decide an accommodation. That comes from the Fair Housing Act and California's FEHA. You still request the accommodation, and you are still responsible for damage. A landlord may ask for reliable documentation of a disability-related need. A landlord may not demand your diagnosis or your full chart as the price of reading the request.
+Landlords may not charge pet rent, a pet deposit, or a pet fee for an approved emotional support animal or service dog, and breed and weight rules that apply to pets do not decide an accommodation. That comes from California's FEHA and its regulations. You still request the accommodation, and you are still responsible for damage. A landlord may ask for reliable documentation of a disability-related need. A landlord may not demand your diagnosis or your full chart as the price of reading the request.
 
 Campus housing and HOAs are covered in their own guides because the paperwork path differs even when the legal idea is the same. If a letter was rejected, the next step is to understand why, not to buy a second registry number. Start at [housing rights](/housing/) and the page on a [rejected letter](/housing/).
 

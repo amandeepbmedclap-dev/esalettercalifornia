@@ -42,7 +42,7 @@ Many Sacramento residents work for the state or attend local colleges. If you ne
 
 ## If your request is denied
 
-Ask for the reason in writing, fix any documentation issues, and keep records. You can file a free complaint with the California Civil Rights Department or with HUD.
+Ask for the reason in writing, fix any documentation issues, and keep records. You can file a free complaint with the California Civil Rights Department.
 
 ## Common questions from Sacramento renters
 

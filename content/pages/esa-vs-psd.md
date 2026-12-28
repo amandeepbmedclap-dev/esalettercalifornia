@@ -68,7 +68,7 @@ For an ESA, a letter from a licensed provider supports your reasonable accommoda
 
 ## Housing: the area where both are protected
 
-In housing, both ESAs and service dogs are assistance animals under the Fair Housing Act and California's FEHA. Neither can be charged pet rent, pet fees or pet deposits, and breed and weight limits do not apply to either. For an ESA, a landlord may ask for reliable documentation when the need is not obvious; for a service dog, a landlord may ask what task the dog performs and, in some cases, request documentation.
+In housing, both ESAs and service dogs are assistance animals under California's FEHA. HUD's May 2026 federal guidance covers only individually trained animals, so an ESA relies on state law. Neither can be charged pet rent, pet fees or pet deposits, and breed and weight limits do not apply to either. For an ESA, a landlord may ask for reliable documentation when the need is not obvious; for a service dog, a landlord may ask what task the dog performs and, in some cases, request documentation.
 
 ## Questions to ask yourself
 

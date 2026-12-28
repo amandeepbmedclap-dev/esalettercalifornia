@@ -43,7 +43,7 @@ In California, a compliant letter for an emotional support dog cannot be issued 
 
 ## What a legitimate process looks like
 
-A legitimate provider evaluates you clinically, maintains a relationship with you over time, documents only what is supported, and declines when you do not qualify. Telehealth can be legitimate; HUD recognizes that licensed professionals treat patients remotely. The format matters less than the substance. See [how to get an ESA letter in California](/esa-letter/how-to-get-an-esa-letter-in-california/).
+A legitimate provider evaluates you clinically, maintains a relationship with you over time, documents only what is supported, and declines when you do not qualify. Telehealth can be legitimate; California allows licensed professionals to treat patients remotely. The format matters less than the substance. See [how to get an ESA letter in California](/esa-letter/how-to-get-an-esa-letter-in-california/).
 
 ## If your letter was rejected
 

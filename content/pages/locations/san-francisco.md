@@ -42,7 +42,7 @@ You can request an accommodation at any time, including partway through a lease.
 
 ## If you face a refusal
 
-Ask for the reason in writing, address any documentation issues, and keep records. If you believe the refusal is unlawful, you can file a free complaint with the California Civil Rights Department or HUD. Local tenant organizations in San Francisco also provide free help.
+Ask for the reason in writing, address any documentation issues, and keep records. If you believe the refusal is unlawful, you can file a free complaint with the California Civil Rights Department. Local tenant organizations in San Francisco also provide free help.
 
 ## Psychiatric service dogs in San Francisco
 

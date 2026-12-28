@@ -14,7 +14,7 @@ The information on this website is meant to help California residents understand
 | Topic | Primary sources |
 |---|---|
 | ESA documentation in California | California Health and Safety Code sections 122317 and 122318 (AB 468) |
-| Housing rights | Federal Fair Housing Act; HUD notice FHEO-2020-01; California FEHA and its regulations |
+| Housing rights | California FEHA and its regulations; California Civil Rights Department legal alert (July 2026); federal Fair Housing Act and HUD guidance of May 22, 2026 |
 | Public access for service dogs | ADA regulations and Department of Justice guidance; California Civil Code 54.1 and 54.2 |
 | Criminal law | California Penal Code sections 365.5, 365.6 and 365.7 |
 | Air travel | U.S. Department of Transportation Air Carrier Access Act rule (effective January 11, 2021) |

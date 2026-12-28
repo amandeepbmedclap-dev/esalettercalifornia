@@ -103,7 +103,7 @@ Even though businesses cannot require paperwork, keeping your own records, such 
 | 28 CFR 36.104 and 36.302 | ADA Title III service animal definition and rules for businesses |
 | 28 CFR 35.104 and 35.136 | ADA Title II rules for state and local government |
 | 14 CFR Part 382 | DOT Air Carrier Access Act rules, including service animals on flights |
-| 24 CFR Part 100 and HUD FHEO-2020-01 | Fair Housing Act regulations and assistance animal guidance |
+| 24 CFR Part 100 and HUD guidance of May 22, 2026 | Fair Housing Act regulations and assistance animal enforcement |
 | California Civil Code 54.1 and 54.2 | Access rights for people with service dogs and trainers |
 | California Penal Code 365.5, 365.6 and 365.7 | Denial of access, interference and misrepresentation |
 

@@ -42,7 +42,7 @@ Los Angeles apartments can rent quickly. If you are apartment hunting with an em
 
 ## If a Los Angeles landlord refuses
 
-Ask for the reason in writing, check that your letter includes the required license details, and respond in writing. If you believe the refusal is unlawful, you can file a free complaint with the California Civil Rights Department or HUD. Local fair housing organizations in Los Angeles County also offer free help to tenants.
+Ask for the reason in writing, check that your letter includes the required license details, and respond in writing. If you believe the refusal is unlawful, you can file a free complaint with the California Civil Rights Department. Local fair housing organizations in Los Angeles County also offer free help to tenants.
 
 ## Psychiatric service dogs in LA
 

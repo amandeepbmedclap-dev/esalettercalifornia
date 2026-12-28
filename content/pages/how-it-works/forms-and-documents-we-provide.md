@@ -2,7 +2,7 @@
 - If you qualify, you receive documentation of your disability-related need from a California-licensed physician.
 - Letters for emotional support dogs include the license details California's AB 468 requires.
 - Your documentation does not name your diagnosis.
-- Landlords may offer their own forms, but under HUD guidance they cannot require them.
+- Landlords may offer their own forms, but under California's regulations they cannot refuse a request because you did not use them.
 :::
 
 ## Your ESA or PSD letter
@@ -26,7 +26,7 @@ Send your letter along with a short written request for a reasonable accommodati
 
 ## Landlord and housing office forms
 
-Some landlords, property managers, HOAs and colleges have their own verification forms. You can use them if you wish. Under HUD's 2020 guidance, a housing provider may not require a specific form, a notarized statement or a statement under penalty of perjury when you provide other reliable documentation.
+Some landlords, property managers, HOAs and colleges have their own verification forms. You can use them if you wish. Under California's regulations, a housing provider may ask you to use its form, but may not refuse your request because you did not, and its forms may not ask for information it is not allowed to request.
 
 :::callout Verification calls
 A landlord may contact the physician's office to confirm a letter is genuine. Confirmation is generally provided only with your permission, and your diagnosis and records are never shared.
@@ -76,7 +76,7 @@ A simple system saves time when you move, renew or travel:
 
 ## A worked example
 
-After qualifying, Alex receives a signed letter that includes the physician's license number, effective date, jurisdiction and license type. Alex's landlord offers its own verification form. Alex chooses to send the letter instead, with a short written request. Under HUD guidance, the landlord considers the letter as reliable documentation, verifies the physician's license online and approves the request.
+After qualifying, Alex receives a signed letter that includes the physician's license number, effective date, jurisdiction and license type. Alex's landlord offers its own verification form. Alex chooses to send the letter instead, with a short written request. As California's rules require, the landlord considers the letter as reliable documentation, verifies the physician's license online and approves the request.
 
 **Can I get a printed, signed copy?** Keep the digital copy you receive, and print it as needed. Most landlords accept a PDF sent by email.
 

@@ -86,10 +86,10 @@ const SERVICE_PATHWAYS: ServicePathway[] = [
     id: "esa",
     title: "Emotional Support Animal Letters",
     description:
-      "Clinical documentation for a companion animal whose presence eases a mental or emotional disability. Protected in California rental housing, campus dorms, and HOAs under the FHA and FEHA without pet rent or pet deposits.",
+      "Clinical documentation for a companion animal whose presence eases a mental or emotional disability. Protected in California rental housing, campus dorms, and HOAs under California's FEHA without pet rent or pet deposits.",
     href: "/esa-letter/",
     ctaLabel: "Read the ESA letter guide",
-    badge: "Housing Protected · FHA & FEHA",
+    badge: "Housing Protected · California FEHA",
     image: {
       src: "/images/photos/svc-esa.jpg",
       alt: "A woman smiling as she cuddles her cat",
@@ -197,9 +197,9 @@ const CARE_SCENARIOS: ScenarioSlide[] = [
     id: "renters",
     personLabel: "California Apartment Renters",
     roleLabel: "Fair Housing & FEHA Protection",
-    statuteLabel: "FHA & California FEHA",
+    statuteLabel: "California FEHA",
     quote:
-      "Under federal Fair Housing and California FEHA rules, an approved ESA is not a pet—landlords must consider a reasonable accommodation under no-pets policies without charging pet rent or pet deposits.",
+      "Under California's FEHA rules, an approved ESA is not a pet—landlords must consider a reasonable accommodation under no-pets policies without charging pet rent or pet deposits.",
     authorTitle: "Housing Accommodations",
     authorSubtitle: "No pet fees · No breed/weight bans",
     href: "/housing/",
@@ -212,7 +212,7 @@ const CARE_SCENARIOS: ScenarioSlide[] = [
     id: "campus",
     personLabel: "College & Campus Housing",
     roleLabel: "Dormitories & University Apartments",
-    statuteLabel: "HUD & Campus Guidelines",
+    statuteLabel: "FEHA & Campus Guidelines",
     quote:
       "University dorms and campus apartments must review ESA requests through disability services. Starting 30+ days before move-in ensures your AB 468 documentation is ready on time.",
     authorTitle: "Student Housing",

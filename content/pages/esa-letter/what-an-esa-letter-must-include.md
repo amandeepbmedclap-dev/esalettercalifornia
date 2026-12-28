@@ -30,7 +30,7 @@ Yes. Many letters name the species or the specific animal, which helps with mult
 
 ## What a letter should not include
 
-- **Your diagnosis.** HUD guidance and California's fair housing regulations do not require it, and a landlord cannot demand it.
+- **Your diagnosis.** California's fair housing regulations do not require it, and a landlord cannot demand it.
 - **Your medical records or treatment details.**
 - **Registration numbers or certificates.** These have no legal meaning.
 - **Promises about public access.** An ESA letter does not allow your animal into stores, restaurants or airplane cabins.
@@ -45,7 +45,7 @@ For an emotional support dog, a letter without the provider's license number and
 
 ## Format and delivery
 
-Letters are commonly provided as signed PDFs, which you can email to your landlord along with your written accommodation request. Keep the original and a printed copy. If your landlord offers its own verification form, you may use it, but under HUD guidance a landlord cannot require you or your provider to use a specific form.
+Letters are commonly provided as signed PDFs, which you can email to your landlord along with your written accommodation request. Keep the original and a printed copy. If your landlord offers its own verification form, you may use it, but under California's regulations a landlord cannot refuse your request because you or your provider did not use it.
 
 ## An example of a compliant structure
 

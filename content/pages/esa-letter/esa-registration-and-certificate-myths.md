@@ -7,7 +7,7 @@
 
 ## Myth 1: "You need to register your ESA"
 
-There is no official registry for emotional support animals in the United States or California. Websites that offer "registration" are private businesses selling entries in their own database. No landlord, court or agency is required to recognize them, and HUD has said that certificates or registrations purchased online are not, by themselves, sufficient to establish a disability-related need.
+There is no official registry for emotional support animals in the United States or California. Websites that offer "registration" are private businesses selling entries in their own database. No landlord, court or agency is required to recognize them, and California's fair housing regulations presume that an online certificate issued without an individualized assessment is not reliable.
 
 ## Myth 2: "A certificate or ID card makes it official"
 

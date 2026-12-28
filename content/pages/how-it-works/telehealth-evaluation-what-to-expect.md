@@ -51,7 +51,7 @@ A telehealth evaluation for an ESA or PSD letter is not emergency care. If you a
 
 ## Is telehealth as valid as an in-person visit?
 
-Yes. California law allows licensed providers to deliver care by telehealth, and AB 468 applies the same requirements to telehealth and in-person ESA documentation. HUD's guidance recognizes that many legitimate, licensed professionals provide services remotely. What matters is a genuine evaluation by a licensed provider, not whether you are in the same room.
+Yes. California law allows licensed providers to deliver care by telehealth, and AB 468 applies the same requirements to telehealth and in-person ESA documentation. What matters is a genuine evaluation by a licensed provider, not whether you are in the same room.
 
 ## Tips for a good telehealth visit
 

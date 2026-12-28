@@ -45,7 +45,7 @@ Airlines may require you to sign the DOT form attesting to your dog's training. 
 
 ## Your ESA letter still matters
 
-An ESA letter remains valuable where it applies: housing. It supports your right to live with your animal and protects you from pet fees under the Fair Housing Act and California's FEHA.
+An ESA letter remains valuable where it applies: housing. It supports your right to live with your animal and protects you from pet fees under California's FEHA.
 
 ## Flying with an ESA under a pet policy
 
