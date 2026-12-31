@@ -48,7 +48,7 @@
   {
     "path": "/esa-letter/california-esa-law-ab-468/",
     "question": "Is a same-day ESA letter valid in California?",
-    "answer": "Not for an emotional support dog. Since January 1, 2022, AB 468 (Health and Safety Code 122318) has required the provider to establish a client-provider relationship at least 30 days before issuing documentation. A same-day or instant ESA dog letter does not meet California law."
+    "answer": "Not for an emotional support dog. Since January 1, 2022, AB 468 (Health and Safety Code 122318) has required the provider to establish a client-provider relationship at least 30 days before issuing documentation. The only exception is for people verified as homeless. Otherwise, a same-day or instant ESA dog letter does not meet California law."
   },
   {
     "path": "/esa-letter/california-esa-law-ab-468/",
@@ -784,12 +784,12 @@
   {
     "path": "/how-it-works/",
     "question": "What if I need the letter urgently?",
-    "answer": "For an emotional support dog, California law does not allow the 30-day relationship to be skipped, even in urgent situations. Start as soon as possible and tell your landlord a request is in progress. Avoid any service offering instant letters, which do not comply with AB 468."
+    "answer": "For an emotional support dog, California law does not allow the 30-day relationship to be skipped for urgency alone; the only exception is for people verified as homeless. Start as soon as possible and tell your landlord a request is in progress. Avoid any service offering instant letters, which do not comply with AB 468."
   },
   {
     "path": "/how-it-works/the-30-day-ab-468-timeline/",
     "question": "Can the timeline be shortened?",
-    "answer": "Not for an emotional support dog. AB 468 requires a client-provider relationship of at least 30 days before a California provider issues documentation. If you already have a licensed therapist you have seen for 30 days or more, they may be able to provide a letter sooner."
+    "answer": "Generally not for an emotional support dog. AB 468 requires a client-provider relationship of at least 30 days before a California provider issues documentation, except for people verified as homeless. If you already have a licensed therapist you have seen for 30 days or more, they may be able to provide a letter sooner."
   },
   {
     "path": "/how-it-works/the-30-day-ab-468-timeline/",

@@ -88,6 +88,11 @@ Reputable training programs may give you records of your dog's training or a pub
 
 No certificate, registry, ID or vest makes a dog a service dog, and no business can require them. Training does. Gear can be a helpful signal to the public, and optional county tags are voluntary, but your rights come from the ADA and California law, not from paperwork you buy.
 
+## Official sources
+
+- [ADA.gov: Frequently asked questions about service animals](https://www.ada.gov/resources/service-animals-faqs/)
+- [ADA.gov: ADA requirements for service animals](https://www.ada.gov/resources/service-animals-2010-requirements/)
+
 ## Related guides
 
 - [ADA and California service dog law](/psychiatric-service-dog/ada-and-california-service-dog-law/)

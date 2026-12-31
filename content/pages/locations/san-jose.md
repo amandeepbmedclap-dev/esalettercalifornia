@@ -28,7 +28,7 @@ If you qualify, send your letter with a written accommodation request.
 
 | Situation | What applies |
 |---|---|
-| No-pets apartment | Reasonable accommodation under the FHA and FEHA |
+| No-pets apartment | Reasonable accommodation under FEHA |
 | Unit covered by the Apartment Rent Ordinance | Fair housing rights apply alongside the ordinance |
 | Pet fees and deposits | Not allowed for an approved ESA |
 | Breed and size limits | Do not apply to assistance animals |

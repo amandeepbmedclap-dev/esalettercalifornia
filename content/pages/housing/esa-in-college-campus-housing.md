@@ -7,7 +7,7 @@
 
 ## Your rights in campus housing
 
-Dorms, residence halls and university apartments are housing, so the Fair Housing Act and California's FEHA apply. Colleges must consider ESA requests as reasonable accommodations, just like any landlord, even if they have a no-pets policy.
+Dorms, residence halls and university apartments are housing, so the Fair Housing Act and California's FEHA apply. Under FEHA, colleges must consider ESA requests as reasonable accommodations, just like any landlord, even if they have a no-pets policy. Since May 22, 2026, HUD enforces federal pet-policy cases only for individually trained animals, but the California Civil Rights Department has [confirmed](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2026/07/Legal-Alert-Emotional-Support-Animals.pdf) that state protections for ESAs did not change.
 
 The ADA governs the rest of campus. Because emotional support animals are not ADA service animals, they generally are not allowed in classrooms, libraries, dining halls or other campus buildings. Trained service dogs are.
 

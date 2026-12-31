@@ -101,6 +101,11 @@ Pat has a small emotional support dog and is flying from San Francisco to Chicag
 
 Since January 2021, airlines treat emotional support animals as pets, with fees and carrier rules. Only trained service dogs fly in the cabin free. Your ESA letter still protects you in housing.
 
+## Official sources
+
+- [U.S. Department of Transportation: Service Animals](https://www.transportation.gov/resources/individuals/aviation-consumer-protection/service-animals)
+- [14 CFR Part 382, Air Carrier Access Act rules](https://www.ecfr.gov/current/title-14/chapter-II/subchapter-D/part-382)
+
 ## Related guides
 
 - [The DOT service animal air transportation form](/travel/dot-service-animal-air-transportation-form/)

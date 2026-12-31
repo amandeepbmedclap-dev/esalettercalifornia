@@ -2,7 +2,7 @@
 
 Our evaluations take place by telehealth, so you do not need to live near an office. A California-licensed physician can evaluate you wherever you are in the state, from large metro areas to rural counties. You just need to be located in California during your visits.
 
-The rules are the same statewide. California's AB 468 applies everywhere in the state, so a letter for an emotional support dog always requires a client relationship of at least 30 days, a clinical evaluation and full license details on the letter. Fair housing protections under the federal Fair Housing Act and California's FEHA also apply in every city and county.
+The rules are the same statewide. California's AB 468 applies everywhere in the state, so a letter for an emotional support dog requires a client relationship of at least 30 days (with an exception for people verified as homeless), a clinical evaluation and full license details on the letter. Fair housing protections under the federal Fair Housing Act and California's FEHA also apply in every city and county.
 
 :::takeaways
 - Telehealth evaluations are available to residents anywhere in California.

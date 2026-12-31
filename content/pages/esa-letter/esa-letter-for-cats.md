@@ -7,7 +7,7 @@
 
 ## Cats as emotional support animals
 
-Cats are among the most common emotional support animals. Their routines, affection and calm presence help many people manage anxiety, depression and loneliness, and they suit apartment living well. Under the Fair Housing Act and California's FEHA, an ESA can be any common household animal, including a cat.
+Cats are among the most common emotional support animals. Their routines, affection and calm presence help many people manage anxiety, depression and loneliness, and they suit apartment living well. Under California's FEHA, an ESA can be any common household animal, including a cat.
 
 ## How cat letters differ from dog letters
 

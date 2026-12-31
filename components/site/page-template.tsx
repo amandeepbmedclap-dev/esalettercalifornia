@@ -46,6 +46,16 @@ const formatDate = (iso: string) =>
 export const ctaHref = (to: string) =>
   (to === "/apply/" ? APPLY_HREF : to);
 
+/** Visible "Updated" line; matches dateModified in the JSON-LD and sitemap. */
+function UpdatedOn({ iso, className }: { iso?: string; className: string }) {
+  if (!iso) return null;
+  return (
+    <p className={`mt-3 text-xs ${className}`}>
+      Updated <time dateTime={iso}>{formatDate(iso)}</time>
+    </p>
+  );
+}
+
 /** Header + footer chrome shared by every page. */
 export function PageShell({ children, bleed = false }: { children: ReactNode; bleed?: boolean }) {
   return (
@@ -199,6 +209,7 @@ function InnerHero({
 
               <div className="max-w-md lg:pb-1">
                 <p className="text-[15px] leading-[1.5] text-white/85 md:text-[17px]">{page.seo.description}</p>
+                <UpdatedOn iso={content.dateModified} className="text-white/80" />
                 {(ctaLabel && cta) || showReview ? (
                   <div className="mt-6 flex flex-wrap items-center gap-4">
                     {ctaLabel && cta && (
@@ -387,6 +398,7 @@ function HeroCopy({
       >
         {page.seo.description}
       </p>
+      <UpdatedOn iso={content.dateModified} className={dark ? "text-white/75" : "text-[#4D4D4D]"} />
       {(ctaLabel && cta) || showReview ? (
         <div className={`mt-7 flex flex-wrap items-center gap-4 ${center ? "justify-center" : ""}`}>
           {ctaLabel && cta && (

@@ -100,6 +100,11 @@ Morgan books a flight from Sacramento to New York two weeks in advance with a tr
 
 Trained psychiatric service dogs fly in the cabin free under DOT rules, and airlines cannot require a doctor's letter. Be ready with the DOT Service Animal Air Transportation Form, plus the relief form for flights of eight hours or more, submitted up to 48 hours ahead if you booked earlier. Choose a seat with enough floor space, plan relief breaks during connections, and practice calm behavior in tight, noisy spaces before you fly. If something goes wrong, ask for the airline's Complaints Resolution Official and file a DOT complaint afterward.
 
+## Official sources
+
+- [U.S. Department of Transportation: Service Animals](https://www.transportation.gov/resources/individuals/aviation-consumer-protection/service-animals)
+- [14 CFR Part 382, Air Carrier Access Act rules](https://www.ecfr.gov/current/title-14/chapter-II/subchapter-D/part-382)
+
 ## Related guides
 
 - [ESA air travel rules after 2021](/travel/esa-air-travel-rules-after-2021/)

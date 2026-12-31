@@ -78,6 +78,11 @@ The DOT publishes the official form, and airlines link to it, or to their own ve
 
 You complete and sign the DOT form yourself; no doctor's signature is needed. Submit it early, answer honestly, and keep a copy for every trip.
 
+## Official sources
+
+- [U.S. Department of Transportation: Service Animals](https://www.transportation.gov/resources/individuals/aviation-consumer-protection/service-animals)
+- [14 CFR Part 382, Air Carrier Access Act rules](https://www.ecfr.gov/current/title-14/chapter-II/subchapter-D/part-382)
+
 ## Related guides
 
 - [Psychiatric service dog air travel](/travel/psychiatric-service-dog-air-travel/)

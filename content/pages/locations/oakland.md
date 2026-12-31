@@ -29,7 +29,7 @@ If you qualify, submit it with a written reasonable accommodation request.
 | Situation | What applies |
 |---|---|
 | Unit covered by Oakland's Rent Adjustment Program | Fair housing rights apply alongside local rent and eviction protections |
-| No-pets lease | Reasonable accommodation under the FHA and FEHA |
+| No-pets lease | Reasonable accommodation under FEHA |
 | Pet rent or pet deposit | Not allowed for an approved ESA |
 | Breed or size limits | Do not apply to assistance animals |
 | Damage | Your responsibility, under normal deposit rules |

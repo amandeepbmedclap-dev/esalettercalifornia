@@ -76,6 +76,11 @@ Allergies and fear of dogs are not valid reasons to deny access to a service dog
 
 Two questions, no paperwork, no fees and no demonstrations: those are the rules for businesses. Handlers keep their dogs under control, and staff let the dogs work.
 
+## Official sources
+
+- [ADA.gov: Frequently asked questions about service animals](https://www.ada.gov/resources/service-animals-faqs/)
+- [ADA.gov: ADA requirements for service animals](https://www.ada.gov/resources/service-animals-2010-requirements/)
+
 ## Related guides
 
 - [Public access rights in California](/psychiatric-service-dog/public-access-rights-california/)

@@ -7,7 +7,10 @@
  *   "/esa-letter/california-esa-law-ab-468/" -> content/pages/esa-letter/california-esa-law-ab-468.md
  * See lib/markdown.tsx for the supported syntax and designed blocks.
  *
- * Dates drive the visible "Last medically/legally reviewed" line, the sitemap
+ * Only change `dateModified` when a page's content really changes; never bump it
+ * just to look fresh. It is shown on the page as "Updated <date>".
+ *
+ * Dates drive the visible "Updated" and "Reviewed" lines, the sitemap
  * <lastmod>, and datePublished/dateModified/lastReviewed in JSON-LD. A page
  * without a `lastReviewed` date does not claim a medical review anywhere.
  * Add them in `pageDates` once the physician/counsel review is done.
@@ -58,6 +61,43 @@ export const pageDates: Record<string, Pick<PageContent, "datePublished" | "date
   "/housing/landlord-guide-to-esa-requests/": { dateModified: "2026-12-28" },
   "/housing/landlord-rejected-esa-letter/": { dateModified: "2026-12-28" },
   "/housing/reasonable-accommodation-request-letter/": { dateModified: "2026-12-28" },
+  // Legal references corrected in the same HUD revision.
+  "/esa-letter/": { dateModified: "2026-12-28" },
+  "/esa-letter/esa-letter-for-dogs/": { dateModified: "2026-12-28" },
+  "/esa-letter/esa-registration-and-certificate-myths/": { dateModified: "2026-12-28" },
+  "/esa-letter/how-to-get-an-esa-letter-in-california/": { dateModified: "2026-12-28" },
+  "/esa-letter/how-to-spot-a-fake-esa-letter/": { dateModified: "2026-12-28" },
+  "/esa-letter/what-an-esa-letter-must-include/": { dateModified: "2026-12-28" },
+  "/faq/": { dateModified: "2026-12-28" },
+  "/how-it-works/forms-and-documents-we-provide/": { dateModified: "2026-12-28" },
+  "/how-it-works/telehealth-evaluation-what-to-expect/": { dateModified: "2026-12-28" },
+  "/pricing/": { dateModified: "2026-12-28" },
+  "/qualifying-conditions/": { dateModified: "2026-12-28" },
+  "/locations/fresno/": { dateModified: "2026-12-28" },
+  "/locations/irvine/": { dateModified: "2026-12-28" },
+  "/locations/long-beach/": { dateModified: "2026-12-28" },
+  "/locations/riverside/": { dateModified: "2026-12-28" },
+  "/locations/sacramento/": { dateModified: "2026-12-28" },
+  "/locations/san-diego/": { dateModified: "2026-12-28" },
+  "/locations/san-francisco/": { dateModified: "2026-12-28" },
+  // SB 774 homelessness exception, remaining federal-law wording, official sources.
+  "/esa-letter/california-esa-law-ab-468/": { dateModified: "2026-12-31" },
+  "/esa-letter/esa-letter-for-cats/": { dateModified: "2026-12-31" },
+  "/esa-vs-psd/": { dateModified: "2026-12-31" },
+  "/how-it-works/": { dateModified: "2026-12-31" },
+  "/how-it-works/the-30-day-ab-468-timeline/": { dateModified: "2026-12-31" },
+  "/housing/esa-in-college-campus-housing/": { dateModified: "2026-12-31" },
+  "/locations/": { dateModified: "2026-12-31" },
+  "/locations/los-angeles/": { dateModified: "2026-12-31" },
+  "/locations/oakland/": { dateModified: "2026-12-31" },
+  "/locations/san-jose/": { dateModified: "2026-12-31" },
+  "/psychiatric-service-dog/ada-and-california-service-dog-law/": { dateModified: "2026-12-31" },
+  "/psychiatric-service-dog/service-dog-certification-and-id-myths/": { dateModified: "2026-12-31" },
+  "/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/": { dateModified: "2026-12-31" },
+  "/travel/dot-service-animal-air-transportation-form/": { dateModified: "2026-12-31" },
+  "/travel/esa-air-travel-rules-after-2021/": { dateModified: "2026-12-31" },
+  "/travel/esa-hotels-and-short-term-rentals/": { dateModified: "2026-12-31" },
+  "/travel/psychiatric-service-dog-air-travel/": { dateModified: "2026-12-31" },
 };
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "pages");

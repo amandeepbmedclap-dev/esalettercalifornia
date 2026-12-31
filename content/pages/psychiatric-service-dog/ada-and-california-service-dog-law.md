@@ -120,6 +120,11 @@ Federal law defines a service animal as a trained dog and guarantees public acce
 - Stay calm, ask for a manager, and document what happened
 - Report persistent problems to the appropriate agency rather than escalating on the spot
 
+## Official sources
+
+- [ADA.gov: Frequently asked questions about service animals](https://www.ada.gov/resources/service-animals-faqs/)
+- [ADA.gov: ADA requirements for service animals](https://www.ada.gov/resources/service-animals-2010-requirements/)
+
 ## Related guides
 
 - [What businesses can ask service dog handlers](/psychiatric-service-dog/what-businesses-can-ask-service-dog-handlers/)

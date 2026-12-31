@@ -28,7 +28,7 @@ Send it with a written accommodation request to your landlord or property manage
 
 | Situation | What applies |
 |---|---|
-| Apartment with a no-pets policy | Reasonable accommodation under the FHA and FEHA |
+| Apartment with a no-pets policy | Reasonable accommodation under FEHA |
 | Rent-stabilized unit (City of LA RSO) | Fair housing rights apply in addition to RSO protections |
 | Pet rent or pet deposit | Not allowed for an approved ESA |
 | Breed or weight limits | Do not apply to assistance animals |

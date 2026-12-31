@@ -190,7 +190,7 @@ export function getPageGraph(path: string) {
 
     if ("datePublished" in node && content.datePublished)
       node.datePublished = content.datePublished;
-    if ("dateModified" in node && content.dateModified)
+    if (content.dateModified && ("dateModified" in node || String(node["@id"] ?? "").endsWith("#webpage")))
       node.dateModified = content.dateModified;
     if ("lastReviewed" in node) {
       if (content.lastReviewed) node.lastReviewed = content.lastReviewed;

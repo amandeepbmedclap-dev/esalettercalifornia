@@ -16,7 +16,7 @@ Both emotional support animals (ESAs) and psychiatric service dogs (PSDs) help p
 | What it does | Provides comfort and companionship | Performs trained tasks related to a disability |
 | Species | Any common household animal | Dogs only (miniature horses in limited cases) |
 | Training required | No task training; must be well behaved | Individually trained tasks plus public behavior |
-| Housing (FHA and FEHA) | Protected; no pet fees | Protected; no pet fees |
+| Housing in California | Protected under FEHA; no pet fees | Protected under FEHA and the federal FHA; no pet fees |
 | Stores and restaurants | Not protected | Protected under the ADA and California law |
 | Flights | Treated as pets since 2021 | Fly in the cabin free; DOT form may be required |
 | Hotels | Pet policy applies | Must be admitted, no fees |

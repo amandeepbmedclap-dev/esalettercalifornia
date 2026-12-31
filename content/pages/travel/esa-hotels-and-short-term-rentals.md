@@ -30,7 +30,7 @@ Vacation rental platforms set their own policies. Major platforms generally requ
 
 ## When fair housing law applies
 
-Fair housing law protects your housing, not short vacation stays. Long-term rentals, such as a lease of a month or more, can be housing under the Fair Housing Act and California's FEHA, which means an ESA accommodation may be required. The line depends on the circumstances; extended corporate housing and month-to-month rentals are more likely to be covered than a weekend stay.
+Fair housing law protects your housing, not short vacation stays. Long-term rentals, such as a lease of a month or more, can be housing under California's FEHA, which means an ESA accommodation may be required. The line depends on the circumstances; extended corporate housing and month-to-month rentals are more likely to be covered than a weekend stay.
 
 :::callout Booking tips with an ESA
 Search for pet-friendly hotels, call ahead to confirm pet fees, size limits and room availability, and ask about nearby relief areas. Policies can change, so confirm close to your trip.
