@@ -110,7 +110,7 @@ export function SiteFooter() {
             {business.email ? ` · ${business.email}` : ""} · {business.hours}
           </p>
           <p className="font-medium text-[#0A0A0A]">
-            &copy; 2026 {SITE_NAME}. All rights reserved.
+            &copy; 2027 {SITE_NAME}. All rights reserved.
           </p>
           <p className="max-w-md md:text-right">
             Not legal advice. In crisis? Call or text 988 (Lifeline) or 911.
